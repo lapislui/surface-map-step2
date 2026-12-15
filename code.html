@@ -1,0 +1,1098 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concept: Obsidian Signal — Project Vision</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'success': '#4ADE80',
+            'on-success': '#052E16',
+            'success-container': '#14532D',
+            'on-success-container': '#BBF7D0',
+            'warning': '#FBBF24',
+            'on-warning': '#451A03',
+            'warning-container': '#78350F',
+            'on-warning-container': '#FEF3C7',
+            'info': '#22D3EE',
+            'on-info': '#083344',
+            'info-container': '#164E63',
+            'on-info-container': '#CFFAFE',
+            'light-primary': '#A3E635',
+            'light-on-primary': '#090C10',
+            'light-primary-container': '#365314',
+            'light-on-primary-container': '#ECFCCB',
+            'light-secondary': '#22D3EE',
+            'light-on-secondary': '#083344',
+            'light-secondary-container': '#1E293B',
+            'light-on-secondary-container': '#E2E8F0',
+            'light-error': '#F87171',
+            'light-on-error': '#450A0A',
+            'light-error-container': '#7F1D1D',
+            'light-on-error-container': '#FECACA',
+            'light-background': '#090C10',
+            'light-on-background': '#F1F5F9',
+            'light-surface': '#090C10',
+            'light-surface-container-lowest': '#11161D',
+            'light-surface-container-low': '#151C25',
+            'light-surface-container': '#1C2530',
+            'light-surface-container-high': '#24303F',
+            'light-on-surface': '#F1F5F9',
+            'light-on-surface-variant': '#94A3B8',
+            'light-outline': '#475569',
+            'light-outline-variant': '#263140'
+          },
+          borderRadius: { 'sm': '4px', 'DEFAULT': '6px', 'md': '8px', 'lg': '12px', 'full': '9999px' },
+          spacing: {
+            'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px',
+            'gutter-lg': '24px', 'gutter-xl': '32px', 'section': '40px', 'page-margin': '24px'
+          },
+          fontFamily: {
+            'headline': ['"Archivo"', 'sans-serif'],
+            'body': ['"Recursive"', 'sans-serif'],
+            'label': ['"Recursive"', 'sans-serif'],
+            'mono': ['"Source Code Pro"', 'monospace']
+          },
+          fontSize: {
+            'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+            'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+            'headline-sm': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['15px', { lineHeight: '22px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+            'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+            'mono-md': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+            'mono-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }]
+          },
+          transitionDuration: { 'state-change': '120ms', 'surface-enter': '180ms' },
+          transitionTimingFunction: { 'state-change': 'ease-out', 'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)' }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&amp;family=Recursive:wght@400;500;600&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Left Persistent Command Rail -->
+  <aside class="lg:w-80 shrink-0 bg-light-surface-container-lowest border-b lg:border-b-0 lg:border-r border-light-outline-variant flex flex-col justify-between p-gutter-lg gap-gutter-lg">
+    <div class="flex flex-col gap-gutter-lg">
+      <!-- Brand Header -->
+      <header class="flex flex-col gap-gutter-sm pb-gutter-md border-b border-light-outline-variant">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-md bg-light-primary/15 border border-light-primary/40 flex items-center justify-center text-light-primary shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">radar</span>
+            </span>
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Project Vision</span>
+          </div>
+          <span id="mode-badge" data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-sm bg-light-primary-container text-light-on-primary-container border border-light-primary/30">
+            Interactive setup
+          </span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Scope &amp; infrastructure reconnaissance console</p>
+      </header>
+
+      <!-- Vertical Step Timeline -->
+      <nav aria-label="Setup steps" class="flex flex-col gap-gutter-sm">
+        <ol class="flex flex-col gap-gutter-sm">
+          <li id="step-ind-1" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-primary/15 border border-light-primary/40 text-light-on-surface">
+            <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary font-label text-label-md inline-flex items-center justify-center shrink-0 tabular-nums">1</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Select scope</span>
+          </li>
+          <li id="step-ind-2" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md border border-transparent text-light-on-surface-variant">
+            <span class="w-6 h-6 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-label text-label-md inline-flex items-center justify-center shrink-0 tabular-nums">2</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Strict checking</span>
+          </li>
+          <li id="step-ind-3" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md border border-transparent text-light-on-surface-variant">
+            <span class="w-6 h-6 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-label text-label-md inline-flex items-center justify-center shrink-0 tabular-nums">3</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Output folder</span>
+          </li>
+          <li id="step-ind-4" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md border border-transparent text-light-on-surface-variant">
+            <span class="w-6 h-6 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-label text-label-md inline-flex items-center justify-center shrink-0 tabular-nums">4</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Review &amp; start</span>
+          </li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- Rail Footer Action -->
+    <div id="header-context" class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+      <button id="header-new-run-btn" type="button" hidden class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md hover:opacity-90 transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+        <span data-design-text-token="label-md">New run</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Right Main Workspace -->
+  <main class="flex-1 w-full p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg overflow-x-hidden">
+
+    <!-- Compact Run Summary Bar -->
+    <section id="run-summary-bar" hidden aria-label="Active run configuration" class="bg-light-surface-container-low border border-light-outline-variant rounded-md px-gutter-md py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex flex-wrap items-center gap-x-gutter-lg gap-y-gutter-xs">
+        <div class="flex items-center gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Scope:</span>
+          <span id="summary-bar-domain" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">—</span>
+        </div>
+        <div class="flex items-center gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Strict allowlist:</span>
+          <span id="summary-bar-allowlist" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">—</span>
+        </div>
+        <div class="flex items-center gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Run:</span>
+          <span id="summary-bar-run" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">—</span>
+        </div>
+      </div>
+      <span id="summary-bar-origin" data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-sm bg-info-container text-on-info-container">
+        Simulated demo
+      </span>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VIEW 1: RUN SETUP WIZARD (Steps 1-4)                                -->
+    <!-- =================================================================== -->
+    <section id="view-setup" class="flex-1 flex flex-col gap-gutter-lg">
+
+      <!-- STEP 1: Asymmetric Split Command Deck -->
+      <article id="setup-step-1" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex-1 flex flex-col justify-between gap-gutter-lg">
+        <header class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">1. Select scope</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Choose a <span class="font-mono text-mono-sm text-light-primary">scope.txt</span> file containing one root domain.
+          </p>
+        </header>
+
+        <!-- Asymmetric 7/5 Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg flex-1">
+          <!-- Left 7 cols: Hero File Drop Module -->
+          <div class="lg:col-span-7 bg-light-surface-container-lowest border-2 border-dashed border-light-outline hover:border-light-primary rounded-lg p-gutter-xl flex flex-col items-start justify-between gap-gutter-lg transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="w-12 h-12 rounded-md bg-light-surface-container flex items-center justify-center text-light-primary border border-light-outline-variant">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">upload_file</span>
+              </span>
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Load scope.txt</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-md">
+                Reads the first non-comment domain from your local text file.
+              </p>
+            </div>
+            <div>
+              <input id="scope-file-input" type="file" accept=".txt,text/plain" class="sr-only">
+              <label for="scope-file-input" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline hover:border-light-primary hover:text-light-primary cursor-pointer font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">upload_file</span>
+                <span data-design-text-token="label-lg">Choose scope.txt</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Right 5 cols: Telemetry Readout + Saved Run -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <div id="scope-preview-box" class="flex-1 bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Root domain read from scope</span>
+                <span id="scope-status-badge" data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant">
+                  Not selected
+                </span>
+              </div>
+              <p id="scope-domain-display" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary bg-light-surface p-gutter-md rounded border border-light-outline-variant">
+                No scope loaded yet.
+              </p>
+              <p id="scope-error" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-light-error" role="alert"></p>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <input id="saved-run-input" type="file" webkitdirectory directory multiple class="sr-only">
+                <label for="saved-run-input" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:border-light-secondary cursor-pointer font-label text-label-lg transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder_open</span>
+                  <span data-design-text-token="label-lg">Open saved run</span>
+                </label>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                Select <span class="font-mono text-mono-sm text-info">results/&lt;run-name&gt;/screen/</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Saved Run Error Banner -->
+        <div id="saved-run-error" hidden role="alert" class="bg-light-error-container text-light-on-error-container border border-light-error rounded p-gutter-md flex items-start justify-between gap-gutter-md">
+          <div class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">error</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Could not open saved run</span>
+              <p id="saved-run-error-text" data-design-text-token="body-sm" class="font-body text-body-sm"></p>
+            </div>
+          </div>
+          <button id="dismiss-saved-error" type="button" aria-label="Dismiss error" class="p-gutter-xs rounded hover:bg-light-surface-container-lowest">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <footer class="flex items-center justify-end gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+          <button id="step-1-next-btn" type="button" disabled data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Continue</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- STEP 2: Set strict hostname checking -->
+      <article id="setup-step-2" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+        <header class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">2. Set strict hostname checking</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            When enabled, only hostnames listed in <span class="font-mono text-mono-sm">inscope.txt</span> are accepted into DNS validation and infrastructure mapping.
+          </p>
+        </header>
+
+        <fieldset class="flex flex-col gap-gutter-sm">
+          <legend data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface mb-gutter-xs">
+            Enable strict hostname checking?
+          </legend>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex items-start gap-gutter-sm p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-low cursor-pointer hover:border-light-primary transition-colors duration-state-change">
+              <input type="radio" name="strict-checking" value="no" checked class="mt-1 text-light-primary focus:ring-light-primary bg-light-surface border-light-outline">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">No (Default)</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Accept all discovered hostnames under the root domain.</span>
+              </div>
+            </label>
+
+            <label class="flex items-start gap-gutter-sm p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-low cursor-pointer hover:border-light-primary transition-colors duration-state-change">
+              <input type="radio" name="strict-checking" value="yes" class="mt-1 text-light-primary focus:ring-light-primary bg-light-surface border-light-outline">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Yes — use allowlist</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Restrict accepted hostnames to exact entries in inscope.txt.</span>
+              </div>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Allowlist Controls -->
+        <div id="allowlist-panel" hidden class="border border-light-outline-variant rounded-md p-gutter-md bg-light-surface-container-low flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Allowlist entries (<span class="font-mono text-mono-sm">inscope.txt</span>)</span>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <input id="inscope-file-input" type="file" accept=".txt,text/plain" class="sr-only">
+              <label for="inscope-file-input" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:border-light-primary cursor-pointer font-label text-label-md transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">upload_file</span>
+                <span data-design-text-token="label-md">Choose inscope.txt</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="allowlist-preview" class="bg-light-surface border border-light-outline-variant rounded p-gutter-md">
+            <p id="allowlist-empty-msg" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              No allowlist entries loaded. Choose <span class="font-mono text-mono-sm">inscope.txt</span>.
+            </p>
+            <ul id="allowlist-entries-list" hidden class="flex flex-col gap-gutter-xs font-mono text-mono-sm text-light-on-surface"></ul>
+          </div>
+          <p id="allowlist-error" hidden role="alert" data-design-text-token="body-sm" class="font-body text-body-sm text-light-error"></p>
+        </div>
+
+        <footer class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+          <button id="step-2-back-btn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Back</span>
+          </button>
+
+          <button id="step-2-next-btn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Continue</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- STEP 3: Name the output folder -->
+      <article id="setup-step-3" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+        <header class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">3. Name the output folder</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Specify a run name to store stage artifacts and JSON outputs.
+          </p>
+        </header>
+
+        <div class="flex flex-col gap-gutter-md max-w-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="run-name-input" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">
+              Run name
+            </label>
+            <input id="run-name-input" type="text" value="demo-01" maxlength="64" autocomplete="off" spellcheck="false" class="w-full px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              Up to 64 characters. Must start with a letter or digit, followed by letters, digits, dots, underscores, or hyphens.
+            </p>
+            <p id="run-name-error" hidden role="alert" data-design-text-token="body-sm" class="font-body text-body-sm text-light-error"></p>
+          </div>
+
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Resulting output path</span>
+            <code id="run-path-preview" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">results/demo-01/</code>
+          </div>
+        </div>
+
+        <footer class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+          <button id="step-3-back-btn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Back</span>
+          </button>
+
+          <button id="step-3-next-btn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Continue</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- STEP 4: Review and start -->
+      <article id="setup-step-4" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+        <header class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">4. Review and start</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Confirm your run configuration before starting the simulated execution.
+          </p>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-md">
+          <div class="lg:col-span-2 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Run configuration</h2>
+            <dl class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <dt data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Root domain</dt>
+                <dd id="review-domain" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">—</dd>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <dt data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Strict hostname checking</dt>
+                <dd id="review-strict" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">—</dd>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <dt data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Destination folder</dt>
+                <dd id="review-folder" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">—</dd>
+              </div>
+              <div id="review-allowlist-row" class="flex flex-col gap-gutter-xs">
+                <dt data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Allowlist entries</dt>
+                <dd id="review-allowlist" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">—</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Preflight</h2>
+              <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-sm bg-info-container text-on-info-container">
+                Simulated checks
+              </span>
+            </div>
+            <ul class="flex flex-col gap-gutter-sm text-body-sm">
+              <li class="flex items-center justify-between gap-gutter-sm">
+                <span class="text-light-on-surface">Scope configuration</span>
+                <span class="font-label text-label-md text-success">Ready</span>
+              </li>
+              <li class="flex items-center justify-between gap-gutter-sm">
+                <span class="text-light-on-surface">Passive discovery</span>
+                <span class="font-label text-label-md text-success">Ready</span>
+              </li>
+              <li class="flex items-center justify-between gap-gutter-sm">
+                <span class="text-light-on-surface">DNS resolver</span>
+                <span class="font-label text-label-md text-success">Ready</span>
+              </li>
+              <li class="flex items-center justify-between gap-gutter-sm">
+                <span class="text-light-on-surface">TLS &amp; IP mapper</span>
+                <span class="font-label text-label-md text-success">Ready</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <footer class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+          <button id="step-4-back-btn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Back</span>
+          </button>
+
+          <button id="start-demo-run-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:opacity-90 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span>
+            <span data-design-text-token="label-lg">Start demo run</span>
+          </button>
+        </footer>
+      </article>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VIEW 2: RESULTS EXPLORER                                            -->
+    <!-- =================================================================== -->
+    <section id="view-results" hidden class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <h1 id="results-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Run results</h1>
+            <span id="results-source-badge" data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-sm bg-info-container text-on-info-container">
+              Simulated demo
+            </span>
+          </div>
+          <p id="results-subtitle" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">
+            results/demo-01/screen/
+          </p>
+        </div>
+
+        <button id="results-new-run-btn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:opacity-90 font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">New run</span>
+        </button>
+      </div>
+
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-md">
+        <div role="tablist" aria-label="Results sections" class="flex items-center gap-gutter-sm border-b border-light-outline-variant overflow-x-auto">
+          <button role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" tabindex="0" class="px-gutter-md py-gutter-sm border-b-2 border-light-primary text-light-primary font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Overview</span>
+          </button>
+          <button role="tab" id="tab-hosts" aria-selected="false" aria-controls="panel-hosts" tabindex="-1" class="px-gutter-md py-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Hosts</span>
+          </button>
+          <button role="tab" id="tab-infrastructure" aria-selected="false" aria-controls="panel-infrastructure" tabindex="-1" class="px-gutter-md py-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Infrastructure</span>
+          </button>
+        </div>
+
+        <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0" class="flex flex-col gap-gutter-md">
+          <div id="overview-metrics" class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md"></div>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-md">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Run metadata</h2>
+              <dl id="overview-metadata" class="flex flex-col gap-gutter-sm"></dl>
+            </article>
+            <article class="lg:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Stage summaries</h2>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">overview.json</span>
+              </div>
+              <div id="overview-stages" class="flex flex-col gap-gutter-sm"></div>
+            </article>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="panel-hosts" aria-labelledby="tab-hosts" tabindex="0" hidden class="flex flex-col gap-gutter-md">
+          <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+            <div class="p-gutter-md border-b border-light-outline-variant bg-light-surface-container-low flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex flex-wrap items-center gap-gutter-sm flex-1 min-w-[220px]">
+                <label for="hosts-search" class="sr-only">Search hostnames</label>
+                <input id="hosts-search" type="search" placeholder="Search hostname, source, or TLS..." class="w-full max-w-xs px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                <div id="hosts-filter-group" role="group" aria-label="Filter hosts by state" class="flex flex-wrap items-center gap-gutter-xs">
+                  <button type="button" data-host-filter="all" aria-pressed="true" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change">All</button>
+                  <button type="button" data-host-filter="accepted" aria-pressed="false" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-md bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant hover:text-light-on-surface transition-colors duration-state-change">Accepted</button>
+                  <button type="button" data-host-filter="excluded" aria-pressed="false" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-md bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant hover:text-light-on-surface transition-colors duration-state-change">Excluded</button>
+                  <button type="button" data-host-filter="resolved" aria-pressed="false" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-md bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant hover:text-light-on-surface transition-colors duration-state-change">Resolved</button>
+                </div>
+              </div>
+              <span id="hosts-count-label" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                0 hosts
+              </span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant whitespace-nowrap">
+                      <button type="button" data-sort-col="hostname" class="inline-flex items-center gap-gutter-xs hover:text-light-on-surface">
+                        <span>Hostname</span>
+                        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">unfold_more</span>
+                      </button>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant whitespace-nowrap">
+                      <button type="button" data-sort-col="scope" class="inline-flex items-center gap-gutter-xs hover:text-light-on-surface">
+                        <span>Scope</span>
+                        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">unfold_more</span>
+                      </button>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant whitespace-nowrap">Discovery sources</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant whitespace-nowrap">
+                      <button type="button" data-sort-col="dns_state" class="inline-flex items-center gap-gutter-xs hover:text-light-on-surface">
+                        <span>DNS state</span>
+                        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">unfold_more</span>
+                      </button>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant whitespace-nowrap">TLS observation</th>
+                  </tr>
+                </thead>
+                <tbody id="hosts-table-body" class="divide-y divide-light-outline-variant"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="panel-infrastructure" aria-labelledby="tab-infrastructure" tabindex="0" hidden class="flex flex-col gap-gutter-md">
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+            <div class="p-gutter-md border-b border-light-outline-variant bg-light-surface-container-low flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex flex-wrap items-center gap-gutter-sm flex-1 min-w-[220px]">
+                <label for="infra-search" class="sr-only">Filter infrastructure records</label>
+                <input id="infra-search" type="search" placeholder="Filter by IP, provider, CNAME, or host..." class="w-full max-w-xs px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              </div>
+              <span id="infra-count-label" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                0 records
+              </span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant whitespace-nowrap">IP address</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant whitespace-nowrap">Provider</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant whitespace-nowrap">CNAME targets</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant whitespace-nowrap">Associated hosts</th>
+                  </tr>
+                </thead>
+                <tbody id="infra-table-body" class="divide-y divide-light-outline-variant"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const state = {
+        step: 1,
+        domain: '',
+        scopeSource: '',
+        strictChecking: false,
+        allowlist: [],
+        allowlistSource: '',
+        runName: 'demo-01',
+        runOrigin: 'simulated',
+        savedFolderLabel: '',
+        isRunning: false,
+        hostFilter: 'all',
+        hostSort: { col: 'hostname', dir: 'asc' },
+        results: { overview: null, hosts: [], infrastructure: [] }
+      };
+
+      const DOMAIN_REGEX = /^(?=.{1,253}$)(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[a-zA-Z]{2,63}$/;
+      const RUN_NAME_REGEX = /^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/;
+
+      const el = {
+        modeBadge: document.getElementById('mode-badge'),
+        headerNewRunBtn: document.getElementById('header-new-run-btn'),
+        runSummaryBar: document.getElementById('run-summary-bar'),
+        summaryBarDomain: document.getElementById('summary-bar-domain'),
+        summaryBarAllowlist: document.getElementById('summary-bar-allowlist'),
+        summaryBarRun: document.getElementById('summary-bar-run'),
+        summaryBarOrigin: document.getElementById('summary-bar-origin'),
+        viewSetup: document.getElementById('view-setup'),
+        viewResults: document.getElementById('view-results'),
+        stepInds: [1, 2, 3, 4].map(n => document.getElementById('step-ind-' + n)),
+        stepPanels: [1, 2, 3, 4].map(n => document.getElementById('setup-step-' + n)),
+        scopeFileInput: document.getElementById('scope-file-input'),
+        scopeStatusBadge: document.getElementById('scope-status-badge'),
+        scopeDomainDisplay: document.getElementById('scope-domain-display'),
+        scopeError: document.getElementById('scope-error'),
+        step1NextBtn: document.getElementById('step-1-next-btn'),
+        savedRunInput: document.getElementById('saved-run-input'),
+        savedRunError: document.getElementById('saved-run-error'),
+        savedRunErrorText: document.getElementById('saved-run-error-text'),
+        dismissSavedError: document.getElementById('dismiss-saved-error'),
+        strictRadios: document.querySelectorAll('input[name="strict-checking"]'),
+        allowlistPanel: document.getElementById('allowlist-panel'),
+        inscopeFileInput: document.getElementById('inscope-file-input'),
+        allowlistEmptyMsg: document.getElementById('allowlist-empty-msg'),
+        allowlistEntriesList: document.getElementById('allowlist-entries-list'),
+        allowlistError: document.getElementById('allowlist-error'),
+        step2BackBtn: document.getElementById('step-2-back-btn'),
+        step2NextBtn: document.getElementById('step-2-next-btn'),
+        runNameInput: document.getElementById('run-name-input'),
+        runNameError: document.getElementById('run-name-error'),
+        runPathPreview: document.getElementById('run-path-preview'),
+        step3BackBtn: document.getElementById('step-3-back-btn'),
+        step3NextBtn: document.getElementById('step-3-next-btn'),
+        reviewDomain: document.getElementById('review-domain'),
+        reviewStrict: document.getElementById('review-strict'),
+        reviewFolder: document.getElementById('review-folder'),
+        reviewAllowlistRow: document.getElementById('review-allowlist-row'),
+        reviewAllowlist: document.getElementById('review-allowlist'),
+        step4BackBtn: document.getElementById('step-4-back-btn'),
+        startDemoRunBtn: document.getElementById('start-demo-run-btn'),
+        resultsTitle: document.getElementById('results-title'),
+        resultsSourceBadge: document.getElementById('results-source-badge'),
+        resultsSubtitle: document.getElementById('results-subtitle'),
+        resultsNewRunBtn: document.getElementById('results-new-run-btn'),
+        tabButtons: [
+          document.getElementById('tab-overview'),
+          document.getElementById('tab-hosts'),
+          document.getElementById('tab-infrastructure')
+        ],
+        tabPanels: [
+          document.getElementById('panel-overview'),
+          document.getElementById('panel-hosts'),
+          document.getElementById('panel-infrastructure')
+        ],
+        overviewMetrics: document.getElementById('overview-metrics'),
+        overviewMetadata: document.getElementById('overview-metadata'),
+        overviewStages: document.getElementById('overview-stages'),
+        hostsSearch: document.getElementById('hosts-search'),
+        hostsFilterButtons: document.querySelectorAll('[data-host-filter]'),
+        sortButtons: document.querySelectorAll('[data-sort-col]'),
+        hostsCountLabel: document.getElementById('hosts-count-label'),
+        hostsTableBody: document.getElementById('hosts-table-body'),
+        infraSearch: document.getElementById('infra-search'),
+        infraCountLabel: document.getElementById('infra-count-label'),
+        infraTableBody: document.getElementById('infra-table-body')
+      };
+
+      function escapeHtml(str) {
+        return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function parseLines(text) {
+        return text.split(/\r?\n/).map(line => line.trim()).filter(line => line.length > 0 && !line.startsWith('#'));
+      }
+
+      function setView(viewName) {
+        el.viewSetup.hidden = viewName !== 'setup';
+        el.viewResults.hidden = viewName !== 'results';
+        el.runSummaryBar.hidden = viewName !== 'results';
+        el.headerNewRunBtn.hidden = viewName !== 'results';
+        el.modeBadge.textContent = viewName === 'setup' ? 'Interactive setup' : (state.runOrigin === 'saved' ? 'Saved run' : 'Simulated demo');
+      }
+
+      function updateSummaryBar() {
+        el.summaryBarDomain.textContent = state.domain || '—';
+        el.summaryBarAllowlist.textContent = state.strictChecking
+          ? state.allowlist.length + ' entries (' + state.allowlist.slice(0, 2).join(', ') + (state.allowlist.length > 2 ? ', ...' : '') + ')'
+          : 'Disabled';
+        el.summaryBarRun.textContent = state.runName || '—';
+        if (state.runOrigin === 'saved') {
+          el.summaryBarOrigin.textContent = 'Saved run (local)';
+          el.summaryBarOrigin.className = 'font-label text-label-md px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container';
+        } else {
+          el.summaryBarOrigin.textContent = 'Simulated demo';
+          el.summaryBarOrigin.className = 'font-label text-label-md px-gutter-sm py-gutter-xs rounded-sm bg-info-container text-on-info-container';
+        }
+      }
+
+      function goToStep(stepNum) {
+        state.step = stepNum;
+        el.stepPanels.forEach((panel, idx) => { panel.hidden = (idx + 1) !== stepNum; });
+        el.stepInds.forEach((ind, idx) => {
+          const num = idx + 1;
+          const badge = ind.querySelector('span:first-child');
+          if (num === stepNum) {
+            ind.className = 'flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-primary/15 border border-light-primary/40 text-light-on-surface';
+            badge.className = 'w-6 h-6 rounded-full bg-light-primary text-light-on-primary font-label text-label-md inline-flex items-center justify-center shrink-0 tabular-nums';
+          } else if (num < stepNum) {
+            ind.className = 'flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md border border-light-outline-variant text-light-on-surface';
+            badge.className = 'w-6 h-6 rounded-full bg-success text-on-success font-label text-label-md inline-flex items-center justify-center shrink-0 tabular-nums';
+          } else {
+            ind.className = 'flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md border border-transparent text-light-on-surface-variant';
+            badge.className = 'w-6 h-6 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-label text-label-md inline-flex items-center justify-center shrink-0 tabular-nums';
+          }
+        });
+        if (stepNum === 4) populateReview();
+      }
+
+      function setScopeDomain(domain, source) {
+        const cleaned = (domain || '').trim().toLowerCase();
+        if (!DOMAIN_REGEX.test(cleaned)) {
+          state.domain = '';
+          el.scopeDomainDisplay.textContent = domain ? domain + ' (invalid domain format)' : 'No valid domain found in file.';
+          el.scopeStatusBadge.textContent = 'Invalid';
+          el.scopeStatusBadge.className = 'font-label text-label-md px-gutter-sm py-gutter-xs rounded-sm bg-light-error-container text-light-on-error-container';
+          el.scopeError.textContent = 'Provide a scope.txt with one valid root domain (for example, example.test).';
+          el.scopeError.hidden = false;
+          el.step1NextBtn.disabled = true;
+          return;
+        }
+        state.domain = cleaned;
+        state.scopeSource = source;
+        el.scopeDomainDisplay.textContent = cleaned;
+        el.scopeStatusBadge.textContent = source === 'demo' ? 'Demo scope confirmed' : 'Confirmed from file';
+        el.scopeStatusBadge.className = 'font-label text-label-md px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container';
+        el.scopeError.hidden = true;
+        el.step1NextBtn.disabled = false;
+      }
+
+      el.scopeFileInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          const lines = parseLines(String(reader.result || ''));
+          setScopeDomain(lines.length === 0 ? '' : lines[0], 'file');
+        };
+        reader.readAsText(file);
+      });
+
+      el.step1NextBtn.addEventListener('click', () => { if (state.domain) goToStep(2); });
+      el.dismissSavedError.addEventListener('click', () => { el.savedRunError.hidden = true; });
+
+      el.savedRunInput.addEventListener('change', async (e) => {
+        const files = Array.from(e.target.files || []);
+        el.savedRunError.hidden = true;
+        if (files.length === 0) return;
+        const required = ['overview.json', 'hosts.json', 'infrastructure.json'];
+        const found = {};
+        for (const f of files) {
+          if (required.includes(f.name) && !found[f.name]) found[f.name] = f;
+        }
+        const missing = required.filter(name => !found[name]);
+        if (missing.length > 0) {
+          el.savedRunErrorText.textContent = 'Missing required file(s): ' + missing.join(', ') + '. Select a results/<run-name>/screen/ folder containing overview.json, hosts.json, and infrastructure.json.';
+          el.savedRunError.hidden = false;
+          el.savedRunInput.value = '';
+          return;
+        }
+        try {
+          const [overviewRaw, hostsRaw, infraRaw] = await Promise.all([
+            found['overview.json'].text(),
+            found['hosts.json'].text(),
+            found['infrastructure.json'].text()
+          ]);
+          const overview = JSON.parse(overviewRaw);
+          const hostsJson = JSON.parse(hostsRaw);
+          const infraJson = JSON.parse(infraRaw);
+          const hostsArr = Array.isArray(hostsJson) ? hostsJson : (hostsJson.hosts || []);
+          const infraArr = Array.isArray(infraJson) ? infraJson : (infraJson.records || infraJson.infrastructure || []);
+          const relPath = found['overview.json'].webkitRelativePath || '';
+          const folderLabel = relPath ? relPath.replace(/\/overview\.json$/, '') + '/' : 'local-screen/';
+          state.runOrigin = 'saved';
+          state.domain = overview.domain || overview.root_domain || 'Unknown domain';
+          state.runName = overview.run_name || overview.run || folderLabel.replace(/\/$/, '');
+          state.strictChecking = Boolean(overview.strict_checking);
+          state.allowlist = Array.isArray(overview.allowlist) ? overview.allowlist : [];
+          state.savedFolderLabel = folderLabel;
+          state.results = { overview, hosts: hostsArr, infrastructure: infraArr };
+          updateSummaryBar();
+          renderResults();
+          setView('results');
+        } catch (err) {
+          el.savedRunErrorText.textContent = 'Failed to parse JSON from the selected folder: ' + (err && err.message ? err.message : 'Invalid JSON');
+          el.savedRunError.hidden = false;
+        } finally {
+          el.savedRunInput.value = '';
+        }
+      });
+
+      function updateStep2Validity() {
+        if (!state.strictChecking) {
+          el.step2NextBtn.disabled = false;
+          el.allowlistError.hidden = true;
+        } else {
+          el.step2NextBtn.disabled = state.allowlist.length === 0;
+        }
+      }
+
+      function renderAllowlistPreview() {
+        if (state.allowlist.length === 0) {
+          el.allowlistEmptyMsg.hidden = false;
+          el.allowlistEntriesList.hidden = true;
+          el.allowlistEntriesList.innerHTML = '';
+        } else {
+          el.allowlistEmptyMsg.hidden = true;
+          el.allowlistEntriesList.hidden = false;
+          el.allowlistEntriesList.innerHTML = state.allowlist
+            .map(entry => '<li class="px-gutter-sm py-gutter-xs bg-light-surface-container-low rounded-sm border border-light-outline-variant">' + escapeHtml(entry) + '</li>')
+            .join('');
+        }
+        updateStep2Validity();
+      }
+
+      el.strictRadios.forEach(radio => {
+        radio.addEventListener('change', (e) => {
+          state.strictChecking = e.target.value === 'yes';
+          el.allowlistPanel.hidden = !state.strictChecking;
+          updateStep2Validity();
+        });
+      });
+
+      el.inscopeFileInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          const lines = parseLines(String(reader.result || '')).map(h => h.toLowerCase()).filter(h => DOMAIN_REGEX.test(h));
+          if (lines.length === 0) {
+            state.allowlist = [];
+            el.allowlistError.textContent = 'No valid hostnames found in inscope.txt.';
+            el.allowlistError.hidden = false;
+          } else {
+            state.allowlist = Array.from(new Set(lines));
+            state.allowlistSource = 'file';
+            el.allowlistError.hidden = true;
+          }
+          renderAllowlistPreview();
+        };
+        reader.readAsText(file);
+      });
+
+      el.step2BackBtn.addEventListener('click', () => goToStep(1));
+      el.step2NextBtn.addEventListener('click', () => { if (!(state.strictChecking && state.allowlist.length === 0)) goToStep(3); });
+
+      function validateRunName() {
+        const val = el.runNameInput.value;
+        el.runPathPreview.textContent = 'results/' + (val || '<run-name>') + '/';
+        if (!RUN_NAME_REGEX.test(val)) {
+          el.runNameError.textContent = 'Run name must be 1–64 characters, start with a letter or digit, and contain only letters, digits, dots, underscores, or hyphens.';
+          el.runNameError.hidden = false;
+          el.step3NextBtn.disabled = true;
+          return false;
+        }
+        state.runName = val;
+        el.runNameError.hidden = true;
+        el.step3NextBtn.disabled = false;
+        return true;
+      }
+
+      el.runNameInput.addEventListener('input', validateRunName);
+      el.step3BackBtn.addEventListener('click', () => goToStep(2));
+      el.step3NextBtn.addEventListener('click', () => { if (validateRunName()) goToStep(4); });
+
+      function populateReview() {
+        el.reviewDomain.textContent = state.domain;
+        el.reviewStrict.textContent = state.strictChecking ? 'Yes (allowlist enforced)' : 'No (all subdomains accepted)';
+        el.reviewFolder.textContent = 'results/' + state.runName + '/';
+        if (state.strictChecking) {
+          el.reviewAllowlistRow.hidden = false;
+          el.reviewAllowlist.textContent = state.allowlist.join(', ');
+        } else {
+          el.reviewAllowlistRow.hidden = true;
+        }
+      }
+
+      el.step4BackBtn.addEventListener('click', () => goToStep(3));
+
+      function switchTab(index) {
+        el.tabButtons.forEach((btn, i) => {
+          const active = i === index;
+          btn.setAttribute('aria-selected', String(active));
+          btn.setAttribute('tabindex', active ? '0' : '-1');
+          btn.className = active
+            ? 'px-gutter-md py-gutter-sm border-b-2 border-light-primary text-light-primary font-label text-label-lg whitespace-nowrap transition-colors duration-state-change'
+            : 'px-gutter-md py-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg whitespace-nowrap transition-colors duration-state-change';
+        });
+        el.tabPanels.forEach((panel, i) => { panel.hidden = i !== index; });
+      }
+
+      el.tabButtons.forEach((btn, idx) => {
+        btn.addEventListener('click', () => switchTab(idx));
+        btn.addEventListener('keydown', (e) => {
+          let nextIdx = null;
+          if (e.key === 'ArrowRight') nextIdx = (idx + 1) % el.tabButtons.length;
+          else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + el.tabButtons.length) % el.tabButtons.length;
+          else if (e.key === 'Home') nextIdx = 0;
+          else if (e.key === 'End') nextIdx = el.tabButtons.length - 1;
+          if (nextIdx !== null) { e.preventDefault(); switchTab(nextIdx); el.tabButtons[nextIdx].focus(); }
+        });
+      });
+
+      function statusPill(text, tone) {
+        let cls = 'bg-light-surface-container text-light-on-surface-variant';
+        if (tone === 'success') cls = 'bg-success-container text-on-success-container';
+        else if (tone === 'info') cls = 'bg-info-container text-on-info-container';
+        else if (tone === 'warning') cls = 'bg-warning-container text-on-warning-container';
+        else if (tone === 'error') cls = 'bg-light-error-container text-light-on-error-container';
+        return '<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm font-label text-label-md ' + cls + '">' + escapeHtml(text) + '</span>';
+      }
+
+      function renderResults() {
+        const ov = state.results.overview || {};
+        const counts = ov.counts || {
+          discovered: state.results.hosts.length,
+          accepted: state.results.hosts.filter(h => (h.scope || '').toLowerCase() === 'accepted').length,
+          resolved: state.results.hosts.filter(h => (h.dns_state || '').toLowerCase() === 'resolved').length,
+          ips: state.results.infrastructure.length
+        };
+        if (state.runOrigin === 'saved') {
+          el.resultsSourceBadge.textContent = 'Saved run (local files)';
+          el.resultsSourceBadge.className = 'font-label text-label-md px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container';
+          el.resultsSubtitle.textContent = state.savedFolderLabel || ('results/' + state.runName + '/screen/');
+        } else {
+          el.resultsSourceBadge.textContent = 'Simulated demo';
+          el.resultsSourceBadge.className = 'font-label text-label-md px-gutter-sm py-gutter-xs rounded-sm bg-info-container text-on-info-container';
+          el.resultsSubtitle.textContent = 'results/' + state.runName + '/screen/';
+        }
+        const metricItems = [
+          { label: 'Discovered hosts', value: counts.discovered ?? state.results.hosts.length },
+          { label: 'Accepted in scope', value: counts.accepted ?? 0 },
+          { label: 'Resolved via DNS', value: counts.resolved ?? 0 },
+          { label: 'Mapped IP addresses', value: counts.ips ?? state.results.infrastructure.length }
+        ];
+        el.overviewMetrics.innerHTML = metricItems.map(m => `
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant">${escapeHtml(m.label)}</span>
+            <span class="font-headline text-headline-lg text-light-primary tabular-nums">${escapeHtml(m.value)}</span>
+          </div>
+        `).join('');
+        const metaRows = [
+          { k: 'Root domain', v: ov.domain || state.domain, mono: true },
+          { k: 'Run status', v: ov.status || 'Completed', mono: false },
+          { k: 'Strict checking', v: ov.strict_checking ? 'Enabled' : 'Disabled', mono: false },
+          { k: 'Run name', v: ov.run_name || state.runName, mono: true }
+        ];
+        el.overviewMetadata.innerHTML = metaRows.map(r => `
+          <div class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-light-outline-variant last:border-b-0">
+            <dt class="font-label text-label-md text-light-on-surface-variant">${escapeHtml(r.k)}</dt>
+            <dd class="${r.mono ? 'font-mono text-mono-sm' : 'font-body text-body-md'} text-light-on-surface">${escapeHtml(r.v)}</dd>
+          </div>
+        `).join('');
+        const stages = Array.isArray(ov.stages) ? ov.stages : [];
+        el.overviewStages.innerHTML = stages.length > 0
+          ? stages.map(s => {
+              const st = (s.status || 'Completed');
+              const tone = st === 'Completed' ? 'success' : (st === 'Skipped' ? 'warning' : 'info');
+              return `
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-headline text-headline-sm text-light-on-surface">${escapeHtml((s.id ? s.id + ' — ' : '') + (s.name || 'Stage'))}</span>
+                    ${statusPill(st, tone)}
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(s.summary || '')}</p>
+                </div>
+              `;
+            }).join('')
+          : '<p class="font-body text-body-sm text-light-on-surface-variant">No stage summary entries in overview.json.</p>';
+        el.hostsSearch.value = '';
+        if (el.infraSearch) el.infraSearch.value = '';
+        setHostFilter('all');
+        renderInfraTable();
+        switchTab(0);
+      }
+
+      function setHostFilter(filterKey) {
+        state.hostFilter = filterKey;
+        el.hostsFilterButtons.forEach(btn => {
+          const active = btn.getAttribute('data-host-filter') === filterKey;
+          btn.setAttribute('aria-pressed', String(active));
+          btn.className = active
+            ? 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change'
+            : 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-md bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant hover:text-light-on-surface transition-colors duration-state-change';
+        });
+        renderHostsTable();
+      }
+
+      el.hostsFilterButtons.forEach(btn => btn.addEventListener('click', () => setHostFilter(btn.getAttribute('data-host-filter') || 'all')));
+      el.sortButtons.forEach(btn => btn.addEventListener('click', () => {
+        const col = btn.getAttribute('data-sort-col');
+        state.hostSort = state.hostSort.col === col ? { col, dir: state.hostSort.dir === 'asc' ? 'desc' : 'asc' } : { col, dir: 'asc' };
+        renderHostsTable();
+      }));
+
+      function renderHostsTable() {
+        const query = (el.hostsSearch.value || '').trim().toLowerCase();
+        const filterKey = state.hostFilter;
+        const filtered = state.results.hosts.filter(h => {
+          const scopeLow = (h.scope || '').toLowerCase();
+          const dnsLow = (h.dns_state || '').toLowerCase();
+          if (filterKey === 'accepted' && scopeLow !== 'accepted') return false;
+          if (filterKey === 'excluded' && scopeLow !== 'excluded') return false;
+          if (filterKey === 'resolved' && dnsLow !== 'resolved') return false;
+          if (!query) return true;
+          return [h.hostname || '', h.scope || '', Array.isArray(h.sources) ? h.sources.join(' ') : (h.sources || ''), h.dns_state || '', h.tls || ''].join(' ').toLowerCase().includes(query);
+        });
+        const { col, dir } = state.hostSort;
+        filtered.sort((a, b) => {
+          const va = String(a[col] || '').toLowerCase(), vb = String(b[col] || '').toLowerCase();
+          return va < vb ? (dir === 'asc' ? -1 : 1) : (va > vb ? (dir === 'asc' ? 1 : -1) : 0);
+        });
+        el.hostsCountLabel.textContent = filtered.length + ' of ' + state.results.hosts.length + ' hosts';
+        if (filtered.length === 0) {
+          el.hostsTableBody.innerHTML = '<tr><td colspan="5" class="px-gutter-md py-gutter-lg text-center font-body text-body-md text-light-on-surface-variant">No matching hostnames found.</td></tr>';
+          return;
+        }
+        el.hostsTableBody.innerHTML = filtered.map(h => {
+          const scopeVal = h.scope || 'Accepted';
+          const scopeTone = scopeVal.toLowerCase() === 'accepted' ? 'success' : 'warning';
+          const dnsVal = h.dns_state || 'Unresolved';
+          const dnsTone = dnsVal.toLowerCase() === 'resolved' ? 'info' : (dnsVal.toLowerCase() === 'skipped' ? 'neutral' : 'error');
+          const sourcesText = Array.isArray(h.sources) ? h.sources.join(', ') : (h.sources || '—');
+          return `
+            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface whitespace-nowrap">${escapeHtml(h.hostname || '—')}</td>
+              <td class="px-gutter-md py-gutter-sm whitespace-nowrap">${statusPill(scopeVal, scopeTone)}</td>
+              <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface-variant whitespace-nowrap">${escapeHtml(sourcesText)}</td>
+              <td class="px-gutter-md py-gutter-sm whitespace-nowrap">${statusPill(dnsVal, dnsTone)}</td>
+              <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface-variant whitespace-nowrap">${escapeHtml(h.tls || '—')}</td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      el.hostsSearch.addEventListener('input', renderHostsTable);
+
+      function renderInfraTable() {
+        const query = (el.infraSearch ? el.infraSearch.value : '').trim().toLowerCase();
+        const rows = state.results.infrastructure.filter(r => {
+          if (!query) return true;
+          return [r.ip || '', r.provider || '', Array.isArray(r.cname_targets) ? r.cname_targets.join(' ') : (r.cname_targets || ''), Array.isArray(r.hosts) ? r.hosts.join(' ') : (r.hosts || '')].join(' ').toLowerCase().includes(query);
+        });
+        el.infraCountLabel.textContent = rows.length + ' of ' + state.results.infrastructure.length + ' record' + (state.results.infrastructure.length === 1 ? '' : 's');
+        if (rows.length === 0) {
+          el.infraTableBody.innerHTML = '<tr><td colspan="4" class="px-gutter-md py-gutter-lg text-center font-body text-body-md text-light-on-surface-variant">No infrastructure records matched.</td></tr>';
+          return;
+        }
+        el.infraTableBody.innerHTML = rows.map(r => {
+          const cnames = Array.isArray(r.cname_targets) ? (r.cname_targets.length ? r.cname_targets.join(', ') : '—') : (r.cname_targets || '—');
+          const hostList = Array.isArray(r.hosts) ? r.hosts : (r.hosts ? [r.hosts] : []);
+          const hostsHtml = hostList.length > 0
+            ? hostList.map(hn => `<button type="button" data-inspect-host="${escapeHtml(hn)}" class="font-mono text-mono-sm text-light-primary underline hover:opacity-80 mr-gutter-sm">${escapeHtml(hn)}</button>`).join('')
+            : '—';
+          return `
+            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface tabular-nums whitespace-nowrap">${escapeHtml(r.ip || '—')}</td>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface whitespace-nowrap">${escapeHtml(r.provider || '—')}</td>
+              <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface-variant whitespace-nowrap">${escapeHtml(cnames)}</td>
+              <td class="px-gutter-md py-gutter-sm whitespace-nowrap">${hostsHtml}</td>
+            </tr>
+          `;
+        }).join('');
+        el.infraTableBody.querySelectorAll('[data-inspect-host]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            el.hostsSearch.value = btn.getAttribute('data-inspect-host') || '';
+            setHostFilter('all');
+            switchTab(1);
+          });
+        });
+      }
+
+      if (el.infraSearch) el.infraSearch.addEventListener('input', renderInfraTable);
+
+      function resetToSetup() {
+        state.step = 1;
+        state.runOrigin = 'simulated';
+        el.savedRunError.hidden = true;
+        goToStep(1);
+        setView('setup');
+      }
+
+      el.headerNewRunBtn.addEventListener('click', resetToSetup);
+      el.resultsNewRunBtn.addEventListener('click', resetToSetup);
+
+      goToStep(1);
+      setView('setup');
+    })();
+  </script>
+
+
+</body></html>

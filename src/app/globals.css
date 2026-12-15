@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+/* Surface Map: a night-chart look. Ink background, paper text, one signal
+   colour for interaction and a fixed hazard scale for severities. */
+:root {
+  --ink: #0a0c0b;
+  --ink-2: #101311;
+  --panel: #141815;
+  --line: #242a25;
+  --line-2: #323a33;
+  --paper: #ebe8dd;
+  --muted: #8d9389;
+  --faint: #5b625a;
+  --signal: #c6f36b;
+
+  --sev-critical: #ff4f5e;
+  --sev-high: #ff8a3d;
+  --sev-medium: #f3c443;
+  --sev-low: #6cb2ff;
+  --sev-info: #9aa598;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-panel: var(--panel);
+  --color-line: var(--line);
+  --color-line-2: var(--line-2);
+  --color-paper: var(--paper);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-signal: var(--signal);
+  --color-critical: var(--sev-critical);
+  --color-high: var(--sev-high);
+  --color-medium: var(--sev-medium);
+  --color-low: var(--sev-low);
+  --color-info: var(--sev-info);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-display);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--signal);
+  color: var(--ink);
+}
+
+/* Faint chart grid behind the whole page. */
+.chart-grid {
+  background-image:
+    linear-gradient(to right, rgb(235 232 221 / 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(235 232 221 / 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.thin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-2) transparent;
+}
+
+@keyframes ping-ring {
+  0% { transform: scale(1); opacity: 0.7; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+.ping-ring {
+  animation: ping-ring 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes sweep {
+  to { transform: rotate(360deg); }
+}
+.radar-sweep {
+  animation: sweep 9s linear infinite;
+  transform-origin: 50% 50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ping-ring, .radar-sweep { animation: none; }
+}
+
+/* React Flow, restyled for the chart. */
+.react-flow {
+  --xy-background-color: transparent;
+  --xy-edge-stroke: var(--line-2);
+  --xy-controls-button-background-color: var(--panel);
+  --xy-controls-button-background-color-hover: var(--line);
+  --xy-controls-button-color: var(--paper);
+  --xy-controls-button-color-hover: var(--signal);
+  --xy-controls-button-border-color: var(--line);
+  --xy-minimap-background-color: var(--ink-2);
+  --xy-minimap-mask-background-color: rgb(10 12 11 / 0.7);
+  --xy-attribution-background-color: transparent;
+}
+.react-flow__controls {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: none;
+}
+.react-flow__minimap {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.react-flow__attribution a {
+  color: var(--faint);
+}
+.react-flow__node:focus-visible {
+  outline: none;
+}
+.react-flow__node:focus-visible > * {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+}
+
+/* Surface graph nodes */
+@keyframes asset-in {
+  from { opacity: 0; transform: scale(0.2); }
+  to { opacity: 1; transform: scale(1); }
+}
+.asset-in {
+  animation: asset-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.react-flow__node {
+  transition: opacity 0.3s ease;
+}
+.react-flow__node.is-dim {
+  opacity: 0.12;
+}
+.react-flow__node.is-near {
+  z-index: 6 !important;
+}
+.asset-label {
+  transition: opacity 0.2s ease;
+  background: rgb(10 12 11 / 0.6);
+}
+.zoom-far .asset-label:not(.always),
+.zoom-far.view-grouped .asset-label {
+  opacity: 0;
+}
+.react-flow__node:hover .asset-label,
+.react-flow__node.is-near .asset-label {
+  opacity: 1 !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .asset-in { animation: none; }
+}
+/* Constant-width lines at every zoom; marks scale back up when zoomed out (--inv set by the map). */
+.react-flow__edge-path {
+  vector-effect: non-scaling-stroke;
+}
+.asset-dot {
+  transform: scale(var(--inv, 1));
+  transition: transform 0.25s ease;
+}
+
+/* Switching between the grouped and network views glides every node to its new place. */
+.morph .react-flow__node {
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+}
+/* Region and column titles of the grouped view stay readable when zoomed out (--z = zoom). */
+.region-title {
+  font-size: clamp(17px, calc(12px / var(--z, 1)), 96px);
+  line-height: 1.1;
+}
+.region-hint {
+  font-size: 12px;
+  transition: opacity 0.2s ease;
+}
+.zoom-far .region-hint {
+  opacity: 0;
+}
+.section-title {
+  font-size: clamp(44px, calc(20px / var(--z, 1)), 150px);
+  line-height: 1;
+}
+.react-flow__node-region,
+.react-flow__node-section {
+  cursor: zoom-in;
+}
+.react-flow__node.is-faded {
+  opacity: 0.45;
+}

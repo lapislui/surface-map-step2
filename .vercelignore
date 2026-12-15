@@ -1,0 +1,6 @@
+# Local-only files: never uploaded to Vercel.
+.claude
+.next
+node_modules
+*.tsbuildinfo
+Surface-map-platform-sha256
