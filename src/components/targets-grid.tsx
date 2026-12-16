@@ -25,7 +25,7 @@ export function TargetsGrid({ targets }: { targets: TargetSummary[] }) {
         transition={{ duration: 0.6, delay: 0.08 * targets.length, ease: EASE }}
       >
         <Link
-          href="/targets/new"
+          href="/"
           className="group grid h-full min-h-[300px] place-items-center rounded-2xl border border-dashed border-line-2 p-8 text-center transition-colors hover:border-signal"
         >
           <div>

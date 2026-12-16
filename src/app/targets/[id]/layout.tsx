@@ -29,7 +29,7 @@ async function TargetHeader({ params }: Pick<LayoutProps<"/targets/[id]">, "para
   return (
     <>
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1 pt-5">
-        <Link href="/" className="font-mono text-xs text-faint transition-colors hover:text-paper">
+        <Link href="/targets" className="font-mono text-xs text-faint transition-colors hover:text-paper">
           Targets /
         </Link>
         <h2 className="font-mono text-base">{t.model.meta.target}</h2>
