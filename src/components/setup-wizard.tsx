@@ -532,27 +532,19 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
 
                     <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
                       <div className="flex flex-wrap items-center justify-between gap-gutter-sm">
-                        <input
-                          ref={savedRunInputRef}
-                          id="saved-run-input"
-                          type="file"
-                          webkitdirectory=""
-                          multiple
-                          className="sr-only"
-                          onChange={handleSavedRunFolder}
-                        />
-                        <label
-                          htmlFor="saved-run-input"
+                        <button
+                          type="button"
+                          onClick={() => router.push("/targets")}
                           className="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:border-light-secondary cursor-pointer font-label text-label-lg transition-colors"
                         >
                           <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                             folder_open
                           </span>
                           <span>Open saved run</span>
-                        </label>
+                        </button>
                       </div>
                       <span className="font-body text-body-sm text-light-on-surface-variant">
-                        Select <span className="font-mono text-mono-sm text-info">results/&lt;run-name&gt;/screen/</span>
+                        Browse scanned targets and open an existing map
                       </span>
                     </div>
                   </div>

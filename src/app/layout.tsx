@@ -71,11 +71,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 <span className="font-display text-xl italic">Surface Map</span>
               </Link>
               <nav className="ml-auto flex items-center gap-2">
+                <Link
+                  href="/targets"
+                  className="rounded-full px-3 py-1.5 text-sm text-muted transition-colors hover:bg-panel hover:text-paper"
+                >
+                  Targets
+                </Link>
                 <Suspense fallback={null}>
                   <ApiKeysNav />
                 </Suspense>
                 <Link
-                  href="/targets/new"
+                  href="/"
                   className="rounded-full bg-signal px-3.5 py-1.5 text-sm font-medium text-ink transition-transform hover:-translate-y-0.5"
                 >
                   + Add target
