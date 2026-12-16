@@ -1,6 +1,9 @@
 import { mkdir, writeFile } from "node:fs/promises";
+import os from "node:os";
 import path from "node:path";
+import { put } from "@vercel/blob";
 import { NextResponse } from "next/server";
+import { blobEnabled } from "@/lib/surface/blob";
 
 const RUN_NAME_REGEX = /^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/;
 
@@ -22,14 +25,8 @@ export async function POST(req: Request) {
     const runName = (body.runName || "").trim();
 
     if (!RUN_NAME_REGEX.test(runName)) {
-      return NextResponse.json(
-        { error: "Invalid run name." },
-        { status: 400 }
-      );
+      return NextResponse.json({ error: "Invalid run name." }, { status: 400 });
     }
-
-    const outDir = path.join(process.cwd(), "results", runName);
-    await mkdir(outDir, { recursive: true });
 
     const config = {
       domain: (body.domain || "").trim(),
@@ -43,12 +40,33 @@ export async function POST(req: Request) {
       },
     };
 
-    const configPath = path.join(outDir, "config.json");
-    await writeFile(configPath, `${JSON.stringify(config, null, 2)}\n`, "utf8");
+    const jsonText = `${JSON.stringify(config, null, 2)}\n`;
+    const relPath = `results/${runName}/config.json`;
+
+    if (blobEnabled()) {
+      await put(relPath, jsonText, {
+        access: "private",
+        contentType: "application/json",
+        addRandomSuffix: false,
+        allowOverwrite: true,
+      });
+    }
+
+    const baseDir = process.env.VERCEL ? os.tmpdir() : process.cwd();
+    const outDir = path.join(baseDir, "results", runName);
+    try {
+      await mkdir(outDir, { recursive: true });
+      await writeFile(path.join(outDir, "config.json"), jsonText, "utf8");
+    } catch {
+      // Fallback to OS temp dir if workspace is read-only
+      const tmpDir = path.join(os.tmpdir(), "results", runName);
+      await mkdir(tmpDir, { recursive: true });
+      await writeFile(path.join(tmpDir, "config.json"), jsonText, "utf8");
+    }
 
     return NextResponse.json({
       ok: true,
-      path: `results/${runName}/config.json`,
+      path: relPath,
     });
   } catch (err) {
     return NextResponse.json(
