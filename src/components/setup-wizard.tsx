@@ -74,7 +74,7 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
   const savedRunInputRef = useRef<HTMLInputElement>(null);
 
   const [view, setView] = useState<"setup" | "results">("setup");
-  const [step, setStep] = useState<1 | 2 | 3 | 4>(1);
+  const [step, setStep] = useState<1 | 2 | 3 | 4 | 5>(1);
   const [domain, setDomain] = useState("");
   const [scopeDisplay, setScopeDisplay] = useState("No scope loaded yet.");
   const [scopeStatus, setScopeStatus] = useState<"none" | "invalid" | "valid">("none");
@@ -86,6 +86,19 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
 
   const [runName, setRunName] = useState("demo-01");
   const [runNameError, setRunNameError] = useState("");
+
+  const [apiKeys, setApiKeys] = useState({
+    VT_API_KEY: "",
+    CERTSPOTTER_API_KEY: "",
+    GITHUB_TOKEN: "",
+  });
+  const [showApiKeys, setShowApiKeys] = useState({
+    VT_API_KEY: false,
+    CERTSPOTTER_API_KEY: false,
+    GITHUB_TOKEN: false,
+  });
+  const [isStarting, setIsStarting] = useState(false);
+  const [startError, setStartError] = useState("");
 
   const [runOrigin, setRunOrigin] = useState<"simulated" | "saved">("simulated");
   const [savedFolderLabel, setSavedFolderLabel] = useState("");
@@ -212,11 +225,33 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
     }
   };
 
-  const handleStartDemoRun = () => {
-    const targetId = availableTargets.includes(domain)
-      ? domain
-      : availableTargets[0] ?? "gujaratuniversity.ac.in";
-    router.push(`/targets/${encodeURIComponent(targetId)}`);
+  const handleStartDemoRun = async () => {
+    setIsStarting(true);
+    setStartError("");
+    try {
+      const res = await fetch("/api/run-config", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          domain,
+          strictChecking,
+          allowlist,
+          runName,
+          apiKeys,
+        }),
+      });
+      if (!res.ok) {
+        const data = (await res.json().catch(() => ({}))) as { error?: string };
+        throw new Error(data.error || "Failed to save config.json");
+      }
+      const targetId = availableTargets.includes(domain)
+        ? domain
+        : availableTargets[0] ?? "gujaratuniversity.ac.in";
+      router.push(`/targets/${encodeURIComponent(targetId)}`);
+    } catch (err) {
+      setStartError(err instanceof Error ? err.message : "Failed to save config.json");
+      setIsStarting(false);
+    }
   };
 
   const resetToSetup = () => {
@@ -281,7 +316,7 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
     ips: results.infrastructure.length,
   };
 
-  const stepLabels = ["Select scope", "Strict checking", "Output folder", "Review & start"];
+  const stepLabels = ["Select scope", "Strict checking", "Output folder", "API keys", "Review & start"];
 
   return (
     <div className="bg-light-surface text-light-on-surface font-body flex-1 flex flex-col lg:flex-row">
@@ -312,7 +347,7 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
           <nav aria-label="Setup steps" className="flex flex-col gap-gutter-sm">
             <ol className="flex flex-col gap-gutter-sm">
               {stepLabels.map((label, idx) => {
-                const num = (idx + 1) as 1 | 2 | 3 | 4;
+                const num = (idx + 1) as 1 | 2 | 3 | 4 | 5;
                 const isCurrent = num === step;
                 const isDone = num < step;
                 return (
@@ -756,13 +791,135 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
               </article>
             )}
 
-            {/* STEP 4 */}
+            {/* STEP 4: API KEYS */}
             {step === 4 && (
               <article className="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
                 <header className="flex flex-col gap-gutter-xs">
-                  <h1 className="font-headline text-headline-lg text-light-on-surface">4. Review and start</h1>
+                  <h1 className="font-headline text-headline-lg text-light-on-surface">4. Configure API keys</h1>
                   <p className="font-body text-body-md text-light-on-surface-variant">
-                    Confirm your run configuration before starting the simulated execution.
+                    Provide optional API keys to save in{" "}
+                    <span className="font-mono text-mono-sm text-light-primary">results/{runName}/config.json</span>{" "}
+                    under <span className="font-mono text-mono-sm">api_keys</span>.
+                  </p>
+                </header>
+
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+                  <div className="lg:col-span-7 flex flex-col gap-gutter-md">
+                    {(
+                      [
+                        {
+                          key: "VT_API_KEY",
+                          label: "VirusTotal API Key",
+                          placeholder: "Enter VT_API_KEY (optional)",
+                        },
+                        {
+                          key: "CERTSPOTTER_API_KEY",
+                          label: "CertSpotter API Key",
+                          placeholder: "Enter CERTSPOTTER_API_KEY (optional)",
+                        },
+                        {
+                          key: "GITHUB_TOKEN",
+                          label: "GitHub Token",
+                          placeholder: "Enter GITHUB_TOKEN (optional)",
+                        },
+                      ] as const
+                    ).map((field) => {
+                      const visible = showApiKeys[field.key];
+                      return (
+                        <div key={field.key} className="flex flex-col gap-gutter-xs">
+                          <div className="flex items-center justify-between gap-gutter-sm">
+                            <label
+                              htmlFor={`api-key-${field.key}`}
+                              className="font-label text-label-lg text-light-on-surface"
+                            >
+                              {field.label}{" "}
+                              <span className="font-mono text-mono-sm text-light-on-surface-variant">({field.key})</span>
+                            </label>
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setShowApiKeys((prev) => ({ ...prev, [field.key]: !prev[field.key] }))
+                              }
+                              className="font-label text-label-md text-light-on-surface-variant hover:text-light-primary cursor-pointer"
+                            >
+                              {visible ? "Hide" : "Show"}
+                            </button>
+                          </div>
+                          <input
+                            id={`api-key-${field.key}`}
+                            type={visible ? "text" : "password"}
+                            value={apiKeys[field.key]}
+                            autoComplete="off"
+                            spellCheck={false}
+                            placeholder={field.placeholder}
+                            onChange={(e) =>
+                              setApiKeys((prev) => ({ ...prev, [field.key]: e.target.value }))
+                            }
+                            className="w-full px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-light-primary"
+                          />
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  <aside className="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+                    <div className="flex items-center justify-between gap-gutter-xs">
+                      <span className="font-headline text-headline-sm text-light-on-surface">config.json preview</span>
+                      <span className="font-mono text-mono-sm text-light-primary">
+                        results/{runName}/config.json
+                      </span>
+                    </div>
+                    <pre className="bg-light-surface border border-light-outline-variant rounded p-gutter-md font-mono text-mono-sm text-light-on-surface-variant overflow-x-auto">
+                      {JSON.stringify(
+                        {
+                          api_keys: {
+                            VT_API_KEY: apiKeys.VT_API_KEY ? "••••••••" : "",
+                            CERTSPOTTER_API_KEY: apiKeys.CERTSPOTTER_API_KEY ? "••••••••" : "",
+                            GITHUB_TOKEN: apiKeys.GITHUB_TOKEN ? "••••••••" : "",
+                          },
+                        },
+                        null,
+                        2
+                      )}
+                    </pre>
+                  </aside>
+                </div>
+
+                <footer className="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                  <button
+                    type="button"
+                    onClick={() => setStep(3)}
+                    className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high font-label text-label-lg transition-colors cursor-pointer"
+                  >
+                    <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                      arrow_back
+                    </span>
+                    <span>Back</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setStep(5)}
+                    className="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:opacity-90 font-label text-label-lg transition-colors cursor-pointer"
+                  >
+                    <span>Continue</span>
+                    <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                      arrow_forward
+                    </span>
+                  </button>
+                </footer>
+              </article>
+            )}
+
+            {/* STEP 5 */}
+            {step === 5 && (
+              <article className="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+                <header className="flex flex-col gap-gutter-xs">
+                  <h1 className="font-headline text-headline-lg text-light-on-surface">5. Review and start</h1>
+                  <p className="font-body text-body-md text-light-on-surface-variant">
+                    Confirm your run configuration before writing{" "}
+                    <span className="font-mono text-mono-sm text-light-primary">config.json</span> and starting the
+                    simulated execution.
                   </p>
                 </header>
 
@@ -786,8 +943,16 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
                         <dt className="font-label text-label-md text-light-on-surface-variant">Destination folder</dt>
                         <dd className="font-mono text-mono-md text-light-on-surface">results/{runName}/</dd>
                       </div>
+                      <div className="flex flex-col gap-gutter-xs">
+                        <dt className="font-label text-label-md text-light-on-surface-variant">API keys</dt>
+                        <dd className="font-mono text-mono-sm text-light-on-surface">
+                          {(["VT_API_KEY", "CERTSPOTTER_API_KEY", "GITHUB_TOKEN"] as const)
+                            .filter((k) => apiKeys[k].trim().length > 0)
+                            .join(", ") || "None configured"}
+                        </dd>
+                      </div>
                       {strictChecking && (
-                        <div className="flex flex-col gap-gutter-xs">
+                        <div className="flex flex-col gap-gutter-xs sm:col-span-2">
                           <dt className="font-label text-label-md text-light-on-surface-variant">Allowlist entries</dt>
                           <dd className="font-mono text-mono-sm text-light-on-surface">{allowlist.join(", ")}</dd>
                         </div>
@@ -813,11 +978,18 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
                   </aside>
                 </div>
 
+                {startError && (
+                  <p role="alert" className="font-body text-body-sm text-light-error">
+                    {startError}
+                  </p>
+                )}
+
                 <footer className="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
                   <button
                     type="button"
-                    onClick={() => setStep(3)}
-                    className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high font-label text-label-lg transition-colors cursor-pointer"
+                    disabled={isStarting}
+                    onClick={() => setStep(4)}
+                    className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high disabled:opacity-40 font-label text-label-lg transition-colors cursor-pointer"
                   >
                     <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                       arrow_back
@@ -827,13 +999,14 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
 
                   <button
                     type="button"
+                    disabled={isStarting}
                     onClick={handleStartDemoRun}
-                    className="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:opacity-90 font-label text-label-lg transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:opacity-90 disabled:opacity-60 font-label text-label-lg transition-colors cursor-pointer"
                   >
                     <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                       play_arrow
                     </span>
-                    <span>Start demo run</span>
+                    <span>{isStarting ? "Saving config..." : "Start demo run"}</span>
                   </button>
                 </footer>
               </article>
