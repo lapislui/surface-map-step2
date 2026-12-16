@@ -2,8 +2,8 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
-
-const API_KEYS_STORAGE_KEY = "surface-map:api-keys";
+import { API_KEYS_UPDATED_EVENT, OPEN_API_KEYS_EVENT } from "@/components/api-keys-nav";
+import { isApiKeysConfigured, loadStoredApiKeys, type UserApiKeys } from "@/lib/api-keys";
 
 const DOMAIN_REGEX = /^(?=.{1,253}$)(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[a-zA-Z]{2,63}$/;
 const RUN_NAME_REGEX = /^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/;
@@ -75,8 +75,9 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
   const router = useRouter();
   const savedRunInputRef = useRef<HTMLInputElement>(null);
 
+  const [ready, setReady] = useState(false);
   const [view, setView] = useState<"setup" | "results">("setup");
-  const [step, setStep] = useState<1 | 2 | 3 | 4 | 5>(1);
+  const [step, setStep] = useState<1 | 2 | 3 | 4>(1);
   const [domain, setDomain] = useState("");
   const [scopeDisplay, setScopeDisplay] = useState("No scope loaded yet.");
   const [scopeStatus, setScopeStatus] = useState<"none" | "invalid" | "valid">("none");
@@ -89,52 +90,25 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
   const [runName, setRunName] = useState("demo-01");
   const [runNameError, setRunNameError] = useState("");
 
-  const [apiKeys, setApiKeys] = useState({
+  const [apiKeys, setApiKeys] = useState<UserApiKeys>({
     VT_API_KEY: "",
     GITHUB_TOKEN: "",
-  });
-  const [showApiKeys, setShowApiKeys] = useState({
-    VT_API_KEY: false,
-    GITHUB_TOKEN: false,
   });
   const [isStarting, setIsStarting] = useState(false);
   const [startError, setStartError] = useState("");
 
   useEffect(() => {
-    try {
-      const raw = window.localStorage.getItem(API_KEYS_STORAGE_KEY);
-      if (!raw) return;
-      const parsed = JSON.parse(raw) as Partial<typeof apiKeys>;
-      setApiKeys({
-        VT_API_KEY: typeof parsed.VT_API_KEY === "string" ? parsed.VT_API_KEY : "",
-        GITHUB_TOKEN: typeof parsed.GITHUB_TOKEN === "string" ? parsed.GITHUB_TOKEN : "",
-      });
-    } catch {
-      // Ignore malformed localStorage entries
+    if (!isApiKeysConfigured()) {
+      router.replace("/api-keys");
+      return;
     }
-  }, []);
+    setApiKeys(loadStoredApiKeys());
+    setReady(true);
 
-  const updateApiKey = (key: "VT_API_KEY" | "GITHUB_TOKEN", value: string) => {
-    setApiKeys((prev) => {
-      const next = { ...prev, [key]: value };
-      try {
-        window.localStorage.setItem(API_KEYS_STORAGE_KEY, JSON.stringify(next));
-      } catch {
-        // Ignore storage quota errors
-      }
-      return next;
-    });
-  };
-
-  const clearSavedApiKeys = () => {
-    const empty = { VT_API_KEY: "", GITHUB_TOKEN: "" };
-    setApiKeys(empty);
-    try {
-      window.localStorage.removeItem(API_KEYS_STORAGE_KEY);
-    } catch {
-      // Ignore storage errors
-    }
-  };
+    const onUpdated = () => setApiKeys(loadStoredApiKeys());
+    window.addEventListener(API_KEYS_UPDATED_EVENT, onUpdated);
+    return () => window.removeEventListener(API_KEYS_UPDATED_EVENT, onUpdated);
+  }, [router]);
 
   const [runOrigin, setRunOrigin] = useState<"simulated" | "saved">("simulated");
   const [savedFolderLabel, setSavedFolderLabel] = useState("");
@@ -352,7 +326,11 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
     ips: results.infrastructure.length,
   };
 
-  const stepLabels = ["Select scope", "Strict checking", "Output folder", "API keys", "Review & start"];
+  const stepLabels = ["Select scope", "Strict checking", "Output folder", "Review & start"];
+
+  if (!ready) {
+    return null;
+  }
 
   return (
     <div className="bg-light-surface text-light-on-surface font-body flex-1 flex flex-col lg:flex-row">
@@ -383,7 +361,7 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
           <nav aria-label="Setup steps" className="flex flex-col gap-gutter-sm">
             <ol className="flex flex-col gap-gutter-sm">
               {stepLabels.map((label, idx) => {
-                const num = (idx + 1) as 1 | 2 | 3 | 4 | 5;
+                const num = (idx + 1) as 1 | 2 | 3 | 4;
                 const isCurrent = num === step;
                 const isDone = num < step;
                 return (
@@ -827,133 +805,11 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
               </article>
             )}
 
-            {/* STEP 4: API KEYS */}
+            {/* STEP 4: REVIEW AND START */}
             {step === 4 && (
               <article className="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
-                <header className="flex flex-wrap items-start justify-between gap-gutter-md">
-                  <div className="flex flex-col gap-gutter-xs">
-                    <h1 className="font-headline text-headline-lg text-light-on-surface">4. Default API keys</h1>
-                    <p className="font-body text-body-md text-light-on-surface-variant">
-                      Saved per user in this browser so you don&apos;t have to re-enter them for future runs, and applied to{" "}
-                      <span className="font-mono text-mono-sm text-light-primary">results/{runName}/config.json</span>.
-                    </p>
-                  </div>
-                  {(apiKeys.VT_API_KEY || apiKeys.GITHUB_TOKEN) && (
-                    <button
-                      type="button"
-                      onClick={clearSavedApiKeys}
-                      className="px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container text-light-on-surface-variant hover:text-light-error hover:border-light-error font-label text-label-md transition-colors cursor-pointer"
-                    >
-                      Clear saved keys
-                    </button>
-                  )}
-                </header>
-
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
-                  <div className="lg:col-span-7 flex flex-col gap-gutter-md">
-                    {(
-                      [
-                        {
-                          key: "VT_API_KEY",
-                          label: "VirusTotal API Key",
-                          placeholder: "Enter VT_API_KEY (optional)",
-                        },
-                        {
-                          key: "GITHUB_TOKEN",
-                          label: "GitHub Token",
-                          placeholder: "Enter GITHUB_TOKEN (optional)",
-                        },
-                      ] as const
-                    ).map((field) => {
-                      const visible = showApiKeys[field.key];
-                      return (
-                        <div key={field.key} className="flex flex-col gap-gutter-xs">
-                          <div className="flex items-center justify-between gap-gutter-sm">
-                            <label
-                              htmlFor={`api-key-${field.key}`}
-                              className="font-label text-label-lg text-light-on-surface"
-                            >
-                              {field.label}{" "}
-                              <span className="font-mono text-mono-sm text-light-on-surface-variant">({field.key})</span>
-                            </label>
-                            <button
-                              type="button"
-                              onClick={() =>
-                                setShowApiKeys((prev) => ({ ...prev, [field.key]: !prev[field.key] }))
-                              }
-                              className="font-label text-label-md text-light-on-surface-variant hover:text-light-primary cursor-pointer"
-                            >
-                              {visible ? "Hide" : "Show"}
-                            </button>
-                          </div>
-                          <input
-                            id={`api-key-${field.key}`}
-                            type={visible ? "text" : "password"}
-                            value={apiKeys[field.key]}
-                            autoComplete="off"
-                            spellCheck={false}
-                            placeholder={field.placeholder}
-                            onChange={(e) => updateApiKey(field.key, e.target.value)}
-                            className="w-full px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-light-primary"
-                          />
-                        </div>
-                      );
-                    })}
-                  </div>
-
-                  <aside className="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
-                    <div className="flex items-center justify-between gap-gutter-xs">
-                      <span className="font-headline text-headline-sm text-light-on-surface">config.json preview</span>
-                      <span className="font-mono text-mono-sm text-light-primary">
-                        results/{runName}/config.json
-                      </span>
-                    </div>
-                    <pre className="bg-light-surface border border-light-outline-variant rounded p-gutter-md font-mono text-mono-sm text-light-on-surface-variant overflow-x-auto">
-                      {JSON.stringify(
-                        {
-                          api_keys: {
-                            VT_API_KEY: apiKeys.VT_API_KEY ? "••••••••" : "",
-                            GITHUB_TOKEN: apiKeys.GITHUB_TOKEN ? "••••••••" : "",
-                          },
-                        },
-                        null,
-                        2
-                      )}
-                    </pre>
-                  </aside>
-                </div>
-
-                <footer className="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
-                  <button
-                    type="button"
-                    onClick={() => setStep(3)}
-                    className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high font-label text-label-lg transition-colors cursor-pointer"
-                  >
-                    <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
-                      arrow_back
-                    </span>
-                    <span>Back</span>
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => setStep(5)}
-                    className="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:opacity-90 font-label text-label-lg transition-colors cursor-pointer"
-                  >
-                    <span>Continue</span>
-                    <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
-                      arrow_forward
-                    </span>
-                  </button>
-                </footer>
-              </article>
-            )}
-
-            {/* STEP 5 */}
-            {step === 5 && (
-              <article className="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
                 <header className="flex flex-col gap-gutter-xs">
-                  <h1 className="font-headline text-headline-lg text-light-on-surface">5. Review and start</h1>
+                  <h1 className="font-headline text-headline-lg text-light-on-surface">4. Review and start</h1>
                   <p className="font-body text-body-md text-light-on-surface-variant">
                     Confirm your run configuration before writing{" "}
                     <span className="font-mono text-mono-sm text-light-primary">config.json</span> and starting the
@@ -983,10 +839,19 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
                       </div>
                       <div className="flex flex-col gap-gutter-xs">
                         <dt className="font-label text-label-md text-light-on-surface-variant">API keys</dt>
-                        <dd className="font-mono text-mono-sm text-light-on-surface">
-                          {(["VT_API_KEY", "GITHUB_TOKEN"] as const)
-                            .filter((k) => apiKeys[k].trim().length > 0)
-                            .join(", ") || "None configured"}
+                        <dd className="font-mono text-mono-sm text-light-on-surface flex items-center gap-gutter-sm">
+                          <span>
+                            {(["VT_API_KEY", "GITHUB_TOKEN"] as const)
+                              .filter((k) => apiKeys[k].trim().length > 0)
+                              .join(", ") || "None configured"}
+                          </span>
+                          <button
+                            type="button"
+                            onClick={() => window.dispatchEvent(new Event(OPEN_API_KEYS_EVENT))}
+                            className="text-light-primary underline hover:opacity-80 cursor-pointer"
+                          >
+                            Change
+                          </button>
                         </dd>
                       </div>
                       {strictChecking && (
@@ -1026,7 +891,7 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
                   <button
                     type="button"
                     disabled={isStarting}
-                    onClick={() => setStep(4)}
+                    onClick={() => setStep(3)}
                     className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high disabled:opacity-40 font-label text-label-lg transition-colors cursor-pointer"
                   >
                     <span className="material-symbols-outlined text-[18px]" aria-hidden="true">

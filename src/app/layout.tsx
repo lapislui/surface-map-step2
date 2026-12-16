@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Suspense } from "react";
 import { Archivo, Geist, Geist_Mono, Instrument_Serif, Recursive, Source_Code_Pro } from "next/font/google";
 import { Logo, Providers } from "@/components/ui";
+import { ApiKeysNav } from "@/components/api-keys-nav";
 import "@xyflow/react/dist/style.css";
 import "./globals.css";
 
@@ -68,7 +70,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 <Logo />
                 <span className="font-display text-xl italic">Surface Map</span>
               </Link>
-              <nav className="ml-auto flex items-center gap-1">
+              <nav className="ml-auto flex items-center gap-2">
+                <Suspense fallback={null}>
+                  <ApiKeysNav />
+                </Suspense>
                 <Link
                   href="/targets/new"
                   className="rounded-full bg-signal px-3.5 py-1.5 text-sm font-medium text-ink transition-transform hover:-translate-y-0.5"
