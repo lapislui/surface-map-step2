@@ -1,0 +1,7 @@
+[15:51:31] Run folder: /mnt/tool/Vision/Project-Vision/results/ganpat
+[15:51:31] Target domain: ganpatuniversity.ac.in
+[15:51:31] Strict hostname checking: disabled
+[15:51:31] Tools checked: cdncheck, dnsx, github-subdomains, subfinder, tlsx
+[15:53:41] Run finished: completed - Finished and produced results
+[15:53:41] Dashboard data: /mnt/tool/Vision/Project-Vision/results/ganpat/screen
+[15:53:41] Handoff files: /mnt/tool/Vision/Project-Vision/results/ganpat/handoff

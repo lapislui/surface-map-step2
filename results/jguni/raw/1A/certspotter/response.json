@@ -1,0 +1,1066 @@
+[
+  [
+    {
+      "cert_sha256": "0b48c2b74a3d3762ccaf53506fec1626d781bfd8f36853322498c7b67d87e9be",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17176401327",
+      "not_after": "2026-12-13T15:52:45Z",
+      "not_before": "2026-09-14T15:52:46Z",
+      "pubkey_sha256": "31a6e135c46c4798a7af980d0477f5e680d176609f95d43674596cab49c0c07b",
+      "revoked": false,
+      "tbs_sha256": "ffec8689ccb6d9df3c95c2b7cc17cd93b035e8ccb4b97b92a7033db2f2473298"
+    },
+    {
+      "cert_sha256": "80cba97a3352d33326ccdb57487145d12c16551649812ecccc9c54481d7d5644",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17202721129",
+      "not_after": "2026-12-15T00:51:16Z",
+      "not_before": "2026-09-16T00:51:17Z",
+      "pubkey_sha256": "06adddf90d36e358c41317ec5d0bb39eee091f1375b856444613c1af04e4165d",
+      "revoked": false,
+      "tbs_sha256": "917ad5958d232ac9d93b4814e3a4dbdd2a4769593e826acd355567fc738ff959"
+    },
+    {
+      "cert_sha256": "37d73ccacefea8f1bac7faf5eba81fc666e7ed0ab1a12ce4cbc0a4c7e71c9fc2",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17231438850",
+      "not_after": "2026-12-16T09:51:42Z",
+      "not_before": "2026-09-17T09:51:43Z",
+      "pubkey_sha256": "ab77f77b7cb9e34719f1208c311573650a1f7103edb00e8af6856441f0eaa065",
+      "revoked": false,
+      "tbs_sha256": "d8f91252e29dbc6ed4f8c8ce1f8ad5670fd0cbefc8878713fda9e53871ff0a87"
+    },
+    {
+      "cert_sha256": "561e11c1430b5775c125068c337dbacb92d843a6de1706085be428531f4b5e0e",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17262665521",
+      "not_after": "2026-12-17T18:47:05Z",
+      "not_before": "2026-09-18T18:47:06Z",
+      "pubkey_sha256": "1b1234afff109be1e8b3c06d26baae1eaa314d6ff5a7ec5a3b33cfb3e15ca2d5",
+      "revoked": false,
+      "tbs_sha256": "2f3e6bd89173aee0cd68c35f1869c243086d85dc4d1a2b9b7f3257f6bf5826c4"
+    },
+    {
+      "cert_sha256": "67fd1f29b6b2f9777c0db3f910eb0a591c8394decd64071248191119a2ed8c73",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17291122347",
+      "not_after": "2026-12-19T03:47:48Z",
+      "not_before": "2026-09-20T03:47:49Z",
+      "pubkey_sha256": "3d90442b40407069bb0956f33e103ac4e1182165a23fe62e1c5e57dad149a4f1",
+      "revoked": false,
+      "tbs_sha256": "bc97f766a1d9c473f9149371d84e642466cc6bd7fbbb2e0e688f8ceeb31ac4d4"
+    },
+    {
+      "cert_sha256": "4c920db8f205f46a9ed95199307dcf46aef77242176f152e2eec8617a9fa82b6",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17323566093",
+      "not_after": "2026-12-20T16:02:34Z",
+      "not_before": "2026-09-21T16:02:35Z",
+      "pubkey_sha256": "047f5191c1d0029adf8eb5fffc073927a206fbf0a01a6c0b4c156e46325ff079",
+      "revoked": false,
+      "tbs_sha256": "4ac59265c6844395ee1ddb66d30c0a33e49683df5de27dba79bc0e6e67f491b0"
+    },
+    {
+      "cert_sha256": "0f6abe50632e1885c3027bb3339171b627d46267e259de9cb75ec16c0d3cfa4d",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17354616463",
+      "not_after": "2026-12-22T00:54:19Z",
+      "not_before": "2026-09-23T00:54:20Z",
+      "pubkey_sha256": "17442ca5d3c84d48357099944fee9c6c13642bad879d7d8c4e1c53c56394df54",
+      "revoked": false,
+      "tbs_sha256": "b9a2e28bc2e072d0dbe2c9ee5418276dede23042cf5caa89577835abd6107ea2"
+    },
+    {
+      "cert_sha256": "5c82b64ee82f9f1e0e53a01cf0c2534d4b5ee6568ab7afe4f800b71294c01aa5",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17384380332",
+      "not_after": "2026-12-23T09:58:13Z",
+      "not_before": "2026-09-24T09:58:14Z",
+      "pubkey_sha256": "b71e8f0b6b7a064ea7d8fba100fca0432d71dea7a5660fccb2f7360ee3de4bc8",
+      "revoked": false,
+      "tbs_sha256": "cbc4024bedb4dcc3a76cbff441503ca523a73401cd7a9809c55ba0f9817f7a9a"
+    },
+    {
+      "cert_sha256": "d1006b4f9deba5a59cd161f26de4ac339d982993f79e691161d1b0c1762945aa",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17412565897",
+      "not_after": "2026-12-24T18:46:45Z",
+      "not_before": "2026-09-25T18:46:46Z",
+      "pubkey_sha256": "22ea40652682b9aa8dcaa685e6416486e50f89b43a247fbdadbbcfd830c22227",
+      "revoked": false,
+      "tbs_sha256": "1af3347ad53ddd86d0bf51e8f891b4173d217bcdf1c40c8877515fe04916d165"
+    },
+    {
+      "cert_sha256": "b32adb9a5ec1441083b6297bb78b8abe51e8ade4183ce81f9869d83aea5a1d4f",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17437493476",
+      "not_after": "2026-12-26T03:50:55Z",
+      "not_before": "2026-09-27T03:50:56Z",
+      "pubkey_sha256": "d07bc342d19e1f4160d2976bfdbbe2f556e8eec12f1d8a691d8c887ab4c756be",
+      "revoked": false,
+      "tbs_sha256": "590535b9baf2741068fce31d393879dc8a01ffab848e644cc2f286ac8bc2fc82"
+    },
+    {
+      "cert_sha256": "f23eafa0548c6524ef4ecedd74a915f5757dee2709f791ef4a94c09d373c0064",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17465090312",
+      "not_after": "2026-12-27T15:49:29Z",
+      "not_before": "2026-09-28T15:49:30Z",
+      "pubkey_sha256": "a6a08fcd1e4595886a5b85dab4700b80afa8197157bc4d32409bc61e8af3f7c5",
+      "revoked": false,
+      "tbs_sha256": "3d9b29c55d4389cd8ddf4a9baa6cc9b08a227a03ff68e6a193c64e6211cec2e4"
+    },
+    {
+      "cert_sha256": "1714c71aad46d5ab86f89391872016fc26e97a417317c01eaa0a4dca085d2893",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17491313091",
+      "not_after": "2026-12-29T00:58:22Z",
+      "not_before": "2026-09-30T00:58:23Z",
+      "pubkey_sha256": "e7f51350784f2a13b68d3529bdac8de746e0402ea94af96826fe090056bdd422",
+      "revoked": false,
+      "tbs_sha256": "fa7385fd81e750f0d63e4fa59b8ee514024ff22ea055d9361b96766ad7e9397a"
+    },
+    {
+      "cert_sha256": "07479d9e130ffe794c5243942bfb146fccb36b0f84bdb49c4d98a546b4e9a924",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17518994609",
+      "not_after": "2026-12-30T10:01:38Z",
+      "not_before": "2026-10-01T10:01:39Z",
+      "pubkey_sha256": "4cc3012245be180783b89f24c7f00874b7764dbfa0122db4322070b41afbea88",
+      "revoked": false,
+      "tbs_sha256": "a7a82a99291b8b84409a19bdaa1969efbc33c678baf090ec137c38d69a1797fa"
+    },
+    {
+      "cert_sha256": "763564b577b5cb53e0abb8f00b206dde4c16d1c5afac1ecb1628a5cd5aebebf5",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17547707109",
+      "not_after": "2026-12-31T18:46:53Z",
+      "not_before": "2026-10-02T18:46:54Z",
+      "pubkey_sha256": "af72a6b622f4d52f7d40fc6ae411d434cb39e1892b3aabcffb79e0508e0548e3",
+      "revoked": false,
+      "tbs_sha256": "77ed694fa9046a8e8b1a61ce4af62defb3850b6b44d68050be04422c09ab20e9"
+    },
+    {
+      "cert_sha256": "48b4ca407d9620c767fb5832c82c55e1f9d2cda1c21b2f069ecb3cf9ed57bc53",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17573036736",
+      "not_after": "2027-01-02T04:12:41Z",
+      "not_before": "2026-10-04T04:12:42Z",
+      "pubkey_sha256": "8d27c8331dde6b71bcdbfcd1d604464b0a321b1fc6ba95bc296cbdf5c4067fbd",
+      "revoked": false,
+      "tbs_sha256": "8aabdf3433d0620ebdab44f7fc0a84930751dd9fbb37a11d6ece705f4d368e00"
+    },
+    {
+      "cert_sha256": "85840b024e34d19093500a4fe0362a01f0f117da5c9ecaf1790060e40b1523e7",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17602979131",
+      "not_after": "2027-01-03T15:58:09Z",
+      "not_before": "2026-10-05T15:58:10Z",
+      "pubkey_sha256": "98ec4e90666ce0a435b11a208ae4a41fadf2b37e2445762476d7ffdac150d81a",
+      "revoked": false,
+      "tbs_sha256": "caaa557f81bebf1a16a623162dedfc6770ebe50fc031088795d7932c95b5c2c8"
+    },
+    {
+      "cert_sha256": "264e1e2d2b50937789478db3ec4152d589449a88e85a77312a58699e6024091c",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17631130031",
+      "not_after": "2027-01-05T00:44:17Z",
+      "not_before": "2026-10-07T00:44:18Z",
+      "pubkey_sha256": "d61bf3a164aa11dad950cd8b8fa4c338f9516d80773ebbaa702dbe5ccfbf79b8",
+      "revoked": false,
+      "tbs_sha256": "6a5b5d3330207636017747406d681a1467804a667ec34b6f9948b0e9902f79f1"
+    },
+    {
+      "cert_sha256": "e3e859381ff990d26c330db4b20886d11f5b731ec573d0afb10dbed359d22f7f",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17659742855",
+      "not_after": "2027-01-06T09:46:15Z",
+      "not_before": "2026-10-08T09:46:16Z",
+      "pubkey_sha256": "fb76d2635bf23b4eab383c7b0dcd4c5f4a1170a333935a9f70aa159fcb4774cd",
+      "revoked": false,
+      "tbs_sha256": "bdd82b702f607afc3cfeb9fdde089ba19363b4bb0f3745f7619f95f11a694599"
+    },
+    {
+      "cert_sha256": "8da1e0b45704060296ba4c98c81496ea9c7aa937aca6458f6af7da6f1a26efeb",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17690073830",
+      "not_after": "2027-01-07T18:48:21Z",
+      "not_before": "2026-10-09T18:48:22Z",
+      "pubkey_sha256": "dbfd98a4b9dd83f17bccb66c986cb46864fddc1bbc64f64055fea6c7fb7efc80",
+      "revoked": false,
+      "tbs_sha256": "ee409f175c2c12936d8727587ebea080617cc7f9bbef0c1e7a120d69d9c46f78"
+    },
+    {
+      "cert_sha256": "2cc7bb6c77246f661d9f800862756d16776368d8914a2a10a1d08cdd23345854",
+      "dns_names": [
+        "*.jguni.edu.in",
+        "jguni.edu.in"
+      ],
+      "id": "17700905728",
+      "not_after": "2027-01-08T08:16:22Z",
+      "not_before": "2026-10-10T08:28:04Z",
+      "pubkey_sha256": "4ed370e431ff1c9133576d7c37425cd912554a4ae2cc7cf9130ba0b8e369a2b6",
+      "revoked": false,
+      "tbs_sha256": "a82c57d7fb0e889028e878d640a443d0a4fe416aa335a0c806ef3cac8d5f4f13"
+    },
+    {
+      "cert_sha256": "de9e535cec70403e9cd8fb16ee55f511db067dba8282807c63b3e17557157476",
+      "dns_names": [
+        "*.jguni.edu.in",
+        "jguni.edu.in"
+      ],
+      "id": "17704568793",
+      "not_after": "2027-01-08T13:27:19Z",
+      "not_before": "2026-10-10T12:29:50Z",
+      "pubkey_sha256": "cf3deb66682882f88531e43814ed2643d68e8bd3b92e16e0edffd23d47829e74",
+      "revoked": false,
+      "tbs_sha256": "035ef9628b39a730aa01b7fc4c202a948552f3a8690d9a729371c6fd21dd721a"
+    },
+    {
+      "cert_sha256": "83cec0db29b424c4f70b6453df442e8c052ee66a79fd3ff7fdb4453e2bb797d7",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17704778482",
+      "not_after": "2027-01-08T12:47:44Z",
+      "not_before": "2026-10-10T12:47:45Z",
+      "pubkey_sha256": "b581bbe3c687ba49087b4087fa835a0bd8d8a31c9f28a8367e871eb83f1706a8",
+      "revoked": false,
+      "tbs_sha256": "5f227f29e496d86a91b97655eb11cb0dcf7afbc7c2f7d1e8c4b8761f9b387798"
+    },
+    {
+      "cert_sha256": "3187eb358197874f7e1ca8f9a9283d2bed9d8ef2746d5b2b50917789d871b801",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17713586261",
+      "not_after": "2027-01-09T00:42:38Z",
+      "not_before": "2026-10-11T00:42:39Z",
+      "pubkey_sha256": "925937be387d96bf6b8b568934842e49868641964bef935a0bf35da6c83959d5",
+      "revoked": false,
+      "tbs_sha256": "674b848ae48a260b8fc5ed24d1bb1fe4fdfc0ac5b1216ca6ed246c42afd5f9e6"
+    },
+    {
+      "cert_sha256": "8d4817b8df57c6af510c2c92a5caa470cb9a454db86a2b0204edecf2d3d41de6",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17726984484",
+      "not_after": "2027-01-09T18:43:24Z",
+      "not_before": "2026-10-11T18:43:25Z",
+      "pubkey_sha256": "6f6118525f836a9a324bda44e672517c3fcf80da9d9b7163fd68d37107e027a8",
+      "revoked": false,
+      "tbs_sha256": "c531e04f0d81bb5acd1f08ce76696a7e4fb3b862eef692ec92f9121549ee0ac8"
+    },
+    {
+      "cert_sha256": "6dda52c056e6315be4225ddaf89d0c5dcb93d5757267cb00cc3ed50fe459bc9a",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17738736425",
+      "not_after": "2027-01-10T09:55:13Z",
+      "not_before": "2026-10-12T09:55:14Z",
+      "pubkey_sha256": "5f6c280e1d2d6f4302df4b55326985beaf76025e36f828c177b2f32b0684f6d8",
+      "revoked": false,
+      "tbs_sha256": "d1e13600d77cdeb746bf5557935c72f7b0da8718be61bd7f7eef5c5279766e7f"
+    },
+    {
+      "cert_sha256": "4f46d0b5ddec90dba275831c7bb5bb666d92e37e4f276f6f09dd8740664f3553",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17751488491",
+      "not_after": "2027-01-11T00:46:03Z",
+      "not_before": "2026-10-13T00:46:04Z",
+      "pubkey_sha256": "190940493d1da2f294ceb6ed56fec29a294aa5614c2fb819377961e119b7f46e",
+      "revoked": false,
+      "tbs_sha256": "19e7484e9549ba49a957b45c8de0077bb2e7b7dd91eace24bff1397825af20ad"
+    },
+    {
+      "cert_sha256": "a466b7d5abe6496cec2e0067136462bbeb58a28649d520acdcf5ac955be74c14",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17767057594",
+      "not_after": "2027-01-11T18:46:26Z",
+      "not_before": "2026-10-13T18:46:27Z",
+      "pubkey_sha256": "aa49fd85bcce7aa8fb9f608ee304771ccfe207b73751d5af51b34ef194dd796f",
+      "revoked": false,
+      "tbs_sha256": "54760edfda7fd74cdd94a328c34ebf19b68f1f8f6675a6614b1d6ac52edf45f1"
+    },
+    {
+      "cert_sha256": "c9873fb814a80628f352061b53bd96cbf024f75aac1dd9c8f1a918e78ea385f0",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17779049789",
+      "not_after": "2027-01-12T09:48:13Z",
+      "not_before": "2026-10-14T09:48:14Z",
+      "pubkey_sha256": "003f84bb9af94916c5325ea2bed245c097a72daabef85aff8fd625c07d81ed3e",
+      "revoked": false,
+      "tbs_sha256": "ea44ee95fcec76776a34654fd66259b9e5dffc675e8ca8212ef9e10251e173f5"
+    },
+    {
+      "cert_sha256": "5c0e09d6a4dfd5ec1b8a0d0c9cb19edcbcc2c9478875e934a26210c460e32bb9",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17793463053",
+      "not_after": "2027-01-13T03:44:11Z",
+      "not_before": "2026-10-15T03:44:12Z",
+      "pubkey_sha256": "f29848f009adf60f9bb632e278acc4fae25542ae1ebe473f1e4780a4918c6928",
+      "revoked": false,
+      "tbs_sha256": "cacfd2657b3cb6e0b699bdd23cf93a544442e17fad050ef233c1b2bbc56205a9"
+    },
+    {
+      "cert_sha256": "e3d0928e648c1a354d3b7499060369ce9834e54d449e464227c25092b3800be7",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17805639459",
+      "not_after": "2027-01-13T18:46:44Z",
+      "not_before": "2026-10-15T18:46:45Z",
+      "pubkey_sha256": "9e9b40c075f97836564ca08316f178ebeccda872b3fbaa09eca9d96c72f72ef0",
+      "revoked": false,
+      "tbs_sha256": "ff36bce015a475f7b43509ca693752932ca0bbe21c8a67cf99fb836964ed2e47"
+    },
+    {
+      "cert_sha256": "64a0c140281114876ffc4c4271579d1a2d9906446aea208e8e88e7cdbe8e6e31",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17817061734",
+      "not_after": "2027-01-14T09:52:12Z",
+      "not_before": "2026-10-16T09:52:13Z",
+      "pubkey_sha256": "b5faee7e355831ad1fc8264233db849b8f70e895a41ef1df0712d28cf44c392b",
+      "revoked": false,
+      "tbs_sha256": "f4c998ad66dfd0325ced3e731f27f1578f296eb45559059b1a19e0ed6be323b5"
+    },
+    {
+      "cert_sha256": "2f8506831201dc405dc7e6a92ab75e5f69a5715531a44fe729688ca3e3b19d1f",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17830428776",
+      "not_after": "2027-01-15T03:54:26Z",
+      "not_before": "2026-10-17T03:54:27Z",
+      "pubkey_sha256": "1756cbe14cd0a03de2a460265b040ef6f0d0b2ba02e7d7d4ae5113c10b74dfba",
+      "revoked": false,
+      "tbs_sha256": "55f06191bd71f62c0694ad744e75d519e86ace7c033694aad0e9a7e32814f75b"
+    },
+    {
+      "cert_sha256": "05406c397f1e01c69c63677f4281fca14cba4df43718d8df46f8de84736151ba",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17840223703",
+      "not_after": "2027-01-15T18:49:38Z",
+      "not_before": "2026-10-17T18:49:39Z",
+      "pubkey_sha256": "ccacd536d1c579445d6a3dad008862dcc39ea29813b535c1fdaab8a4cbb45613",
+      "revoked": false,
+      "tbs_sha256": "9814a3f0af1c9e6b4dd555d60c21d9079110718e535e688f38c1fb1bd133d59a"
+    },
+    {
+      "cert_sha256": "fb843f8bac76a14bd8a22747e6552659d8f6df02e7f6e633899e7d06c2bed3eb",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17852073541",
+      "not_after": "2027-01-16T12:57:33Z",
+      "not_before": "2026-10-18T12:57:34Z",
+      "pubkey_sha256": "893d592e021fef79c98261e21bc51cd2620fa2080ad8c2897346dc504cfc3e01",
+      "revoked": false,
+      "tbs_sha256": "402b5c28d3097db1b6e77daa5bf09db62baa6a237a225e97c3f543522d485cea"
+    },
+    {
+      "cert_sha256": "f487af9e17ee0273b91578e34af311b97b156bbb49b09c2cd84855de1e80ce77",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17862377553",
+      "not_after": "2027-01-17T03:49:56Z",
+      "not_before": "2026-10-19T03:49:57Z",
+      "pubkey_sha256": "db5fb2834168b5767b1a4eeed04764aab3f8434cc3ee831c882b31e558cca383",
+      "revoked": false,
+      "tbs_sha256": "f83f9b2fd5e5869d0fde3a520bcab89c8601ae87759f2da47613ea8c4ad7e345"
+    },
+    {
+      "cert_sha256": "c1668e95cd775d3e953941f4cdb6b288f8b868ea412f20dd6d6aee12cfb92dc4",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17873840364",
+      "not_after": "2027-01-17T18:45:47Z",
+      "not_before": "2026-10-19T18:45:48Z",
+      "pubkey_sha256": "298b38a329033451a7acd3ad7b5285ab0cce9891661a20626f9bd9ef120acd10",
+      "revoked": false,
+      "tbs_sha256": "d444044e4701d1839f7a7ee9cf0f0a2785142fbf082d66231e0ee000fba69bc7"
+    },
+    {
+      "cert_sha256": "68ddc67644c3848c9e69841b19ee72e2862f3f3b4eced96903a6172b09e4cb14",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17892424446",
+      "not_after": "2027-01-18T18:47:18Z",
+      "not_before": "2026-10-20T18:47:19Z",
+      "pubkey_sha256": "8559610ad8162a716a6315efb0a030f1c16cb64b95cb13d29b7f3761e2e059f3",
+      "revoked": false,
+      "tbs_sha256": "8f7849b2e6b066fc2bf03303fef77e4c787cd205a7e1d6e7cb959549324cd7ba"
+    },
+    {
+      "cert_sha256": "b81121b83f31993e40288d6fcf45960b3ca872349c87a4a24a8b8ad5c8003adb",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17917272405",
+      "not_after": "2027-01-20T03:45:29Z",
+      "not_before": "2026-10-22T03:45:30Z",
+      "pubkey_sha256": "2c525134b60f8424d6c21b3d4cbec0ffe7319e7bd8715a31a410d980ad867a85",
+      "revoked": false,
+      "tbs_sha256": "655a5eeef5996684d719e4e9cb5d71b488fd8266f4fce9b4161cc4633a169a72"
+    },
+    {
+      "cert_sha256": "0c2701231aeffc51c5bd3613f87cc3a3ca2fd498dfffd057fb679b910d896b70",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17933596024",
+      "not_after": "2027-01-21T00:59:53Z",
+      "not_before": "2026-10-23T00:59:54Z",
+      "pubkey_sha256": "61188fe5c25f1619fd2c4ede29dfec1da705e49908c130479e0523fc70a5f673",
+      "revoked": false,
+      "tbs_sha256": "d3db72ac972385e83e042741c8ad12c19367f9c0722003c282249a6f6f1ced1a"
+    },
+    {
+      "cert_sha256": "7b5c2456d78439d5902fff69086eb24b5215192564e3b73fb6263e6cb461a86a",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17947931571",
+      "not_after": "2027-01-21T18:47:47Z",
+      "not_before": "2026-10-23T18:47:48Z",
+      "pubkey_sha256": "c13d892909b9a78a5661dabcb24865714c03c742bf47a7a64449e2fad5f85af8",
+      "revoked": false,
+      "tbs_sha256": "e8a7743952092505044511da8bdd9d215da64faf2262f81b16f04d04a1d3244a"
+    },
+    {
+      "cert_sha256": "6452c867bf67aed55afc790c12e48a8648e4a9c0d68d504f9e568612d2c2d155",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17958623579",
+      "not_after": "2027-01-22T09:46:47Z",
+      "not_before": "2026-10-24T09:46:48Z",
+      "pubkey_sha256": "0c084b9d5093a2c272e527c68712441d298a1c28a2f69ac665b89b3221887e11",
+      "revoked": false,
+      "tbs_sha256": "ce0fe24df87dea0ca2e098321e974f9c99f99fcf20ea554660bd2744de08f5a8"
+    },
+    {
+      "cert_sha256": "89421c8e90e758936de3dc0ffcc341176a8a56f36c8d0d722f3fc4d0cc43af03",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17969180426",
+      "not_after": "2027-01-23T00:46:03Z",
+      "not_before": "2026-10-25T00:46:04Z",
+      "pubkey_sha256": "9c84f53156028b85f3e1496714aae888bebbabda461ade7d175d6f589408c9fa",
+      "revoked": false,
+      "tbs_sha256": "ffeb7e0390c278b9a9aa620957e52031237a717f1bd7969a4d94fd77b2316f14"
+    },
+    {
+      "cert_sha256": "819f1c4a8b12e500d04c422148ba17a50fdd1f7a81375bab797c3c9e06db6401",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "17993063945",
+      "not_after": "2027-01-24T09:48:13Z",
+      "not_before": "2026-10-26T09:48:14Z",
+      "pubkey_sha256": "10a966878b58007d17089de53ff52069c6a9df09cb51cf76e7c7a4d6a641473d",
+      "revoked": false,
+      "tbs_sha256": "12698600d484fc3a36626407d4a9126dfa96a79330e1a450ec051b7c8c7d2765"
+    },
+    {
+      "cert_sha256": "9c76629d15d069a5b742925eb7eaae36943017406c4d0573e0e395411d5251c8",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18007392227",
+      "not_after": "2027-01-25T03:44:24Z",
+      "not_before": "2026-10-27T03:44:25Z",
+      "pubkey_sha256": "114a9a107f5d72e5b2697a4face66e7ee70adba3d478b58ecd16db5305537a4b",
+      "revoked": false,
+      "tbs_sha256": "1fd8130688ece4375d505e4061dc1a2148c5964b30e63ae20201bfd38579887f"
+    },
+    {
+      "cert_sha256": "79539fda2fc5574004c8de3661013c6e05d55f5233ea1ac3a2697037b454b4bb",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18017196163",
+      "not_after": "2027-01-25T15:44:24Z",
+      "not_before": "2026-10-27T15:44:25Z",
+      "pubkey_sha256": "fa46f23ac0581747233ff3da2fcef04ba5020cda22962fb97c7f5d20315b3130",
+      "revoked": false,
+      "tbs_sha256": "c3d47c2e9cb6c285e90da6d52d9871b9f1f9bc4f5445babd6c822ba6cda6260f"
+    },
+    {
+      "cert_sha256": "0ec74d4b840d6027c6a17a97b23d3e600f2e1b270654740e818bff4561f0af23",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18031397757",
+      "not_after": "2027-01-26T09:44:14Z",
+      "not_before": "2026-10-28T09:44:15Z",
+      "pubkey_sha256": "2ca931379c47202c1851758028c77e972805bb431a1c2a0548747f89b7b471b1",
+      "revoked": false,
+      "tbs_sha256": "fd8c48b170ee54d28c81df2b00fb938e901f704eacc3bf3bf3db298c86cc153b"
+    },
+    {
+      "cert_sha256": "42099011cc5480d88a8d424f8d5269ccf55c2081b87b31596f6516873557a762",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18045638746",
+      "not_after": "2027-01-27T03:43:53Z",
+      "not_before": "2026-10-29T03:43:54Z",
+      "pubkey_sha256": "7e415e70f9030638720f674d874cac9884e046e8af327d8af4e5b0b5eb5ea940",
+      "revoked": false,
+      "tbs_sha256": "702e6e8a1d1d80b6b61c55d675bcd25a7da5e90b02f5334859a4d66c9fa461c8"
+    },
+    {
+      "cert_sha256": "17e9d9b598362aac627889b2c072e59b50d4a28b2ee689c23195a70c0eb23683",
+      "dns_names": [
+        "jguni.edu.in",
+        "www.jguni.edu.in"
+      ],
+      "id": "18053881908",
+      "not_after": "2027-01-27T13:43:42Z",
+      "not_before": "2026-10-29T13:43:43Z",
+      "pubkey_sha256": "b5e30f6f42a732b4029b34f949064c808265e2b1cf8c2d1c60a593912670f1a8",
+      "revoked": false,
+      "tbs_sha256": "d92972c93eedd9a42f7d530b67215c593a2077874b4332ff7e55d733e626d918"
+    },
+    {
+      "cert_sha256": "ea59087ed2a59e0f49f65f12b41ec0401b5f18943934fad350e0bee1fac68198",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18064513388",
+      "not_after": "2027-01-28T03:43:04Z",
+      "not_before": "2026-10-30T03:43:05Z",
+      "pubkey_sha256": "bee94c1e1da72e1164296fc4566126376b74547caa5e9bf82696fe1a39da869a",
+      "revoked": false,
+      "tbs_sha256": "e53d4a82d12dfc7de5f9f5f00b18f9bd2fb839b8b537e5c29f3b877aa4fc229f"
+    },
+    {
+      "cert_sha256": "84532efe9ed0b3f95d4edbaafa17c03a0e67d577093273b03efc0c99306a5279",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18090379753",
+      "not_after": "2027-01-29T12:44:07Z",
+      "not_before": "2026-10-31T12:44:08Z",
+      "pubkey_sha256": "77937ae386bfda7e398ab987b627f7ef2d4c5da85f05a38c30391c770c8fede5",
+      "revoked": false,
+      "tbs_sha256": "97b883ef70a935ece73514cb26f95fe9de6d7e603c7a81a98d9cb5c697ae119c"
+    },
+    {
+      "cert_sha256": "2c30210fe1aaedbf8e70abebe01548b242128e55dafc10ddaf61dc8584be354b",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18116860334",
+      "not_after": "2027-01-30T22:43:15Z",
+      "not_before": "2026-11-01T22:43:16Z",
+      "pubkey_sha256": "58ab241efdc64176b62b18bb934afec0b68576efdd48bf3d8124bb373f365472",
+      "revoked": false,
+      "tbs_sha256": "15ee088de8ab98fb5adade6153c96dad316f7ed5f47011013505315a9ca5dbfa"
+    },
+    {
+      "cert_sha256": "ac4b69c5cb644863f552540b7a74f64c72009c1306d93b0e2ed861c399fe4cac",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18144846275",
+      "not_after": "2027-02-01T07:43:40Z",
+      "not_before": "2026-11-03T07:43:41Z",
+      "pubkey_sha256": "af6d63531c06d3b80236db80587a5da76d63dc3e6369adf87c6056efeea32a63",
+      "revoked": false,
+      "tbs_sha256": "0ed566ef94d9eeb1432228916ecc748bb4a0d6aafa6fba92b565ae2f72d63e50"
+    },
+    {
+      "cert_sha256": "7a1377c7fd432eeb94a779672f842189bd8dcac6313334499b2a0e03c6299186",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18173093891",
+      "not_after": "2027-02-02T16:43:21Z",
+      "not_before": "2026-11-04T16:43:22Z",
+      "pubkey_sha256": "ba348ba7b7c8331b5e1853c3246d75a6a4049380410e46f18718ebd9a2bb37ce",
+      "revoked": false,
+      "tbs_sha256": "fb0d46456bd4f2f791d8a55561641f20e2eaee2b56171c346186e3b25fdd828f"
+    },
+    {
+      "cert_sha256": "927408fdfaf1f35ed6fd572311dfe85bbcc02ba5c2dde0f97954d35c9f89b278",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18200625522",
+      "not_after": "2027-02-04T01:44:06Z",
+      "not_before": "2026-11-06T01:44:07Z",
+      "pubkey_sha256": "17b971630090aea5edd3cbdf1b47e3c9c107944b55109232ec35ca52825c0dbe",
+      "revoked": false,
+      "tbs_sha256": "a575b299b6629becf7997685d7f2cb705c5973e8c818e3afd6832d125ce210be"
+    },
+    {
+      "cert_sha256": "97904e9c099590fcc721e8f07056b2da70e534e4fd0e26c93860ce4b75955eae",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18226522597",
+      "not_after": "2027-02-05T10:41:38Z",
+      "not_before": "2026-11-07T10:41:39Z",
+      "pubkey_sha256": "236fa359ab93dc5c8f57dbecec95af75ab6724b0aba32b0f49fce70661f239ae",
+      "revoked": false,
+      "tbs_sha256": "54303cbb7f498f0675de7604b9e22a048e003d17d9de9d73ac6c7156859e5eb2"
+    },
+    {
+      "cert_sha256": "73f9af211b02d447fe396d4353fd5110403712ba454b71430440ba1787cdc5f7",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18256219494",
+      "not_after": "2027-02-06T22:41:22Z",
+      "not_before": "2026-11-08T22:41:23Z",
+      "pubkey_sha256": "bd626d9772bfdebdadc75b6b13f9682cc96d24b9aac7bbb92fb844615e2123f9",
+      "revoked": false,
+      "tbs_sha256": "0aa779d1507014a440529ea8fd0a3c9dbd1c843c84606dcde47dbae9739b496d"
+    },
+    {
+      "cert_sha256": "884c6f1630c781ec8ea2d6060286a326c45bda7422e97a8e545bf12427ba7572",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18286636160",
+      "not_after": "2027-02-08T07:42:26Z",
+      "not_before": "2026-11-10T07:42:27Z",
+      "pubkey_sha256": "90321a45e51f5a4d53564cb2d8302e6a7ea1370f33f52912d2d507ba44c59579",
+      "revoked": false,
+      "tbs_sha256": "aaf670c479c6ddf9e6869cb421773b7a27267b6ce42d843b42d32001f175bd26"
+    },
+    {
+      "cert_sha256": "c633d7994c61e8ee329074aea7c62c155ed207cb6edd7556f8b6f5fca9fb6cbc",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18315356139",
+      "not_after": "2027-02-09T16:43:57Z",
+      "not_before": "2026-11-11T16:43:58Z",
+      "pubkey_sha256": "1cd0fca4886e98f7d4b18c154c14be447798bf8b28949b90ca43d6434cbcf50c",
+      "revoked": false,
+      "tbs_sha256": "80ea5abe4d194e92d72f13c269bec22c2076fe28e57ceb042118cd7c1bbf4b2e"
+    },
+    {
+      "cert_sha256": "14e3dc8a5a8e737e61f3ceaea3c4b6f66d02d31a7366743e80cc25894b302500",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18344634713",
+      "not_after": "2027-02-11T01:44:02Z",
+      "not_before": "2026-11-13T01:44:03Z",
+      "pubkey_sha256": "4ada41dbb1d663690afc7a3fc8568676c279402ce18f7521bf54d617a0bb8e13",
+      "revoked": false,
+      "tbs_sha256": "4d70cea29e884d48b48cbbe54230cb226dc577ef88c6cfe6690d1213318a1020"
+    },
+    {
+      "cert_sha256": "201e0ecabfea0091057797e17625f7fbccf0a79609e34a9bd2e4e7ae59d836d5",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18373673157",
+      "not_after": "2027-02-12T10:45:48Z",
+      "not_before": "2026-11-14T10:45:49Z",
+      "pubkey_sha256": "ddae79c8c60a0c3028eaedfcb0076a455496230c3d27c9096fba9156472b3e1f",
+      "revoked": false,
+      "tbs_sha256": "cd205cb2f0a842f6c19340aee5128b8fa07ab9bded818ea8602ba320c33f389f"
+    },
+    {
+      "cert_sha256": "245b2194757b164db0a5a7262485cc81ae4732f8ae2cc083b6da71db5c00c830",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18405675124",
+      "not_after": "2027-02-13T22:44:19Z",
+      "not_before": "2026-11-15T22:44:20Z",
+      "pubkey_sha256": "dfaaba7149be56699211f1fa706d5e26d65447ea04c2da0fd514d61440a0c97b",
+      "revoked": false,
+      "tbs_sha256": "e6cdb397b7b8e20efd501518765a2b22f3cf39046119c3be00fae88055e10d74"
+    },
+    {
+      "cert_sha256": "197d3c0c4bda4d8ae21e20a0363748e017916613a7631c212949f3a62f4af5f9",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18437709182",
+      "not_after": "2027-02-15T07:57:36Z",
+      "not_before": "2026-11-17T07:57:37Z",
+      "pubkey_sha256": "0c9f7b6f132a111582abe9247dfa5ed6d17f6dc6a5ebbcced35f8fd5d0daa0bc",
+      "revoked": false,
+      "tbs_sha256": "6e05fed1f2cf43b3d493eeb2d5a51ee25c6cab4cb4cdcfa01d1892166dbf1661"
+    },
+    {
+      "cert_sha256": "ccce4eac8462f63a5fdd340de68f411c020b58e6fe2d8add86aa7169fec58244",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18469678185",
+      "not_after": "2027-02-16T16:46:06Z",
+      "not_before": "2026-11-18T16:46:07Z",
+      "pubkey_sha256": "073160b8f3af3286ef3b45898e18a040249d02e9a1859145d3ccf0c1fca2f9cf",
+      "revoked": false,
+      "tbs_sha256": "028a429eea2d0ff92b59406a0968c19e35aa0af0580d8d0ebacb584857812ea7"
+    },
+    {
+      "cert_sha256": "a5dcafaa47748a4bfae10e3d231ff8170c8a2c9db71b47d342a4e5c181401e9f",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18501905913",
+      "not_after": "2027-02-18T01:48:20Z",
+      "not_before": "2026-11-20T01:48:21Z",
+      "pubkey_sha256": "68d47b6032ccc34a01fa021c4e9ea19d9301bce4f5ed5ccf817807c004784b31",
+      "revoked": false,
+      "tbs_sha256": "b25521110507e7fbf9a9eac11f13ba6f0e86dff70743cd53606c57046d789987"
+    },
+    {
+      "cert_sha256": "7624688cea0928ec3a9fb9e1b8dbeb6a2e41ddebc8c2057d176a678eccc4901b",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18531635787",
+      "not_after": "2027-02-19T10:48:36Z",
+      "not_before": "2026-11-21T10:48:37Z",
+      "pubkey_sha256": "ffeb59efa02fefcb64ef4f87367fe6bc169f880d618747b85d2fd61015c7bf6b",
+      "revoked": false,
+      "tbs_sha256": "5f88dd4f214c5d5450074bdd0c2d2e888ae37b247ad4c13ca1b9011df20416d8"
+    },
+    {
+      "cert_sha256": "3f07bd436116ae59c585b20a5f0f4d8634faa23da932714aeb1024354f900a17",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18562897203",
+      "not_after": "2027-02-20T22:46:09Z",
+      "not_before": "2026-11-22T22:46:10Z",
+      "pubkey_sha256": "8f5fa326ee0f66226f03293c2b0b88c834d30453e517ac10301a33de77fa110a",
+      "revoked": false,
+      "tbs_sha256": "a3af70b280b07092e6ff6b41d989536b91aca6696823b78ab43d0d01ffb10710"
+    },
+    {
+      "cert_sha256": "a7ee97d26ae271409aa9598b496d67d953fc2ebd2ea19cd65410f749de5543c1",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18589345361",
+      "not_after": "2027-02-22T04:45:19Z",
+      "not_before": "2026-11-24T04:45:20Z",
+      "pubkey_sha256": "df60dabcaae1c7362b4aa324c0e6cb163eae57e171b79bab58257d0c824b64fc",
+      "revoked": false,
+      "tbs_sha256": "919aa629747e9a2df9f8cca63796ed9a41e262192086d2aa53adcae31033b811"
+    },
+    {
+      "cert_sha256": "a16823046e0d02284ab7fd77fc54a17e4b35f98564efc9add5779197f576bf38",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18595067984",
+      "not_after": "2027-02-22T10:47:41Z",
+      "not_before": "2026-11-24T10:47:42Z",
+      "pubkey_sha256": "674ab01590dbebd9772add55433c5b87dc5cd2ce528e077a01dbf7198084a171",
+      "revoked": false,
+      "tbs_sha256": "3ba784fff2c9b448afd2bd8be8f6119f77541faa1d44b9999345b96f48318094"
+    },
+    {
+      "cert_sha256": "017e9221bc50fd9de6054831885afdef30c8eba24b0585434bff42070f022c0e",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18608397213",
+      "not_after": "2027-02-23T01:47:27Z",
+      "not_before": "2026-11-25T01:47:28Z",
+      "pubkey_sha256": "0dfb4e34200a162bff464f3ebfa8c3f74dfa48c80c57469ac3478f83c40a680d",
+      "revoked": false,
+      "tbs_sha256": "b7219ec5fde82414dd60fe51c9a7b92e8d42aa50d436741e3d255c5a9d490120"
+    },
+    {
+      "cert_sha256": "dda5293a76f2d028e864ac1b83a54b52f6ff8dbe6bffc87c86753f24bd798cbf",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18619068273",
+      "not_after": "2027-02-23T14:15:06Z",
+      "not_before": "2026-11-25T14:15:07Z",
+      "pubkey_sha256": "5a2e380efb28bef970e2739d23ae3daac52c05f0b3ac25551ccef09c6f1c2da2",
+      "revoked": false,
+      "tbs_sha256": "d208c2c422ed591cf74129b1f859833bc3feabfbdfb9aae8e2be4ae7b79a9f8c"
+    },
+    {
+      "cert_sha256": "140d50347a3f757b547eb7319d50a022f74dffadbac464563b18e0bc3efcde2f",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18632339399",
+      "not_after": "2027-02-24T04:44:23Z",
+      "not_before": "2026-11-26T04:44:24Z",
+      "pubkey_sha256": "f891b9f01a2f81e9e64c16f362583a8ddce6a50f3f1a7cfdaae4135c71da09cb",
+      "revoked": false,
+      "tbs_sha256": "ff10a48dd87f5ae6efb86693cdfb66cb1eb53cf4b7eb6c800d8835b278c31e80"
+    },
+    {
+      "cert_sha256": "9c056742b3f68d3b3a26fff6511e3e0aa1ce91de91baaeaf8aa11d9a8afc9f10",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18648939189",
+      "not_after": "2027-02-24T22:46:06Z",
+      "not_before": "2026-11-26T22:46:07Z",
+      "pubkey_sha256": "c480a9f2a74a47d916c8dac10964706a7f6a7ada3eabb59f217022ac3f70d2e8",
+      "revoked": false,
+      "tbs_sha256": "745266ec657bf1b9e3925374b5d19e447b56cbee1347d49931ca8e321eac7404"
+    },
+    {
+      "cert_sha256": "95655d25a5de8912130e7888d52b8b6c2def6103838b601864c5472f6394ac85",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18661846556",
+      "not_after": "2027-02-25T13:47:06Z",
+      "not_before": "2026-11-27T13:47:07Z",
+      "pubkey_sha256": "65081473b4d2702dac5fa0ef7cf2abab0dfd0c5413a5bcdaad27ac02659a26e0",
+      "revoked": false,
+      "tbs_sha256": "993223cdbe031ca6c88fc5762ab4304a427c171fab4fb8a449c0840ddbd53847"
+    },
+    {
+      "cert_sha256": "9e1158055159287c39d84d1b8cfb594efc89f7fb6a90b5398afba4de1a40a1d2",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18674462617",
+      "not_after": "2027-02-26T04:42:12Z",
+      "not_before": "2026-11-28T04:42:13Z",
+      "pubkey_sha256": "e2fa680785015ebe3310b616a65daddded56f4378ac511a6eb25c16b062d8a1b",
+      "revoked": false,
+      "tbs_sha256": "75dfd9cbc45113ed41caf6f705eabeda57083cb669a8d195e73a913b36d5c30b"
+    },
+    {
+      "cert_sha256": "9d3298840b7722b3a28cb3a699ccd73d32b677ebff51e81d27e707def16fa110",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18690144836",
+      "not_after": "2027-02-26T22:43:14Z",
+      "not_before": "2026-11-28T22:43:15Z",
+      "pubkey_sha256": "b837325478b412490913ba885dc3190737cfc68ff995990d62112bb2128c8326",
+      "revoked": false,
+      "tbs_sha256": "86ffa5e11b1c43b3e36e7b21ff2198a5abc02397f0cb84b3f190e64a6a35c346"
+    },
+    {
+      "cert_sha256": "0aec14c02349cd529db4a4a13dd6655ba5440c66df476a6e09b3ea5cab14c3a6",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18702236444",
+      "not_after": "2027-02-27T13:44:14Z",
+      "not_before": "2026-11-29T13:44:15Z",
+      "pubkey_sha256": "827e27b12333315f86e2fdb7f830c8aaf2e76ce129dc3d333bbf6fbb5d5cc215",
+      "revoked": false,
+      "tbs_sha256": "028518d68c382779996735995e332acf8d0ee34b0365fd39181c4487c0ccbb84"
+    },
+    {
+      "cert_sha256": "fd06463e5c721d0ba94f4ad6573d4037f5b8a1363e2e69622e3a0ed39dbb8c7d",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18727082479",
+      "not_after": "2027-02-28T16:45:52Z",
+      "not_before": "2026-11-30T16:45:53Z",
+      "pubkey_sha256": "b2ad7de958755274948f361b6f436bab46c0b17db93d9c819941a95b4c5ef029",
+      "revoked": false,
+      "tbs_sha256": "0fc8cb9b0559daecbc082a071920e57a95b3b80bc7c0be58fe21a592a3443529"
+    },
+    {
+      "cert_sha256": "fb9ba1ba51a5cf8e5702882f44a0624ec8d8fa00446ae20e0d57f02361886a9b",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18760229959",
+      "not_after": "2027-03-02T04:45:39Z",
+      "not_before": "2026-12-02T04:45:40Z",
+      "pubkey_sha256": "ce2ec8e3850447bc73f10f278f8e75cf57167b99c6e6e84bff36e5295668d509",
+      "revoked": false,
+      "tbs_sha256": "48152bc4e773bb871bc6f5c40a5799ab3a091ea8fb5857f000c2f158c750f3c9"
+    },
+    {
+      "cert_sha256": "48c7154fe8f68d32a4da7bc9cdf8073e4fdb5bafebea61d7af81a40d993e2297",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18790771677",
+      "not_after": "2027-03-03T13:46:01Z",
+      "not_before": "2026-12-03T13:46:02Z",
+      "pubkey_sha256": "181076e3ba7257ac73650fe0c49fd618e3cdbf312324c196eda19145282fa192",
+      "revoked": false,
+      "tbs_sha256": "a30ffbd6349a75cd78d95272524b7ba2de3075eaf036b11a47bbc6589979ab53"
+    },
+    {
+      "cert_sha256": "df8028bf745e13db524a8c9ab5c6f74b1a15d6b29ec22d6bb59e99ec51c55d3b",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18820767461",
+      "not_after": "2027-03-04T22:43:15Z",
+      "not_before": "2026-12-04T22:43:16Z",
+      "pubkey_sha256": "3f4313e2dca82141ddb44808e36460dbdeca2033074f46a186461a6a7936f535",
+      "revoked": false,
+      "tbs_sha256": "77c876a3c258662cd1795a94d0df36ca4f0ab32e050f0d953fccb600ed084a54"
+    },
+    {
+      "cert_sha256": "abbf1cb9c315fc12b33f5ba005483aaf7e930d6a92ca25cfc08fd85813467d4f",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18848600430",
+      "not_after": "2027-03-06T07:42:52Z",
+      "not_before": "2026-12-06T07:42:53Z",
+      "pubkey_sha256": "6457ef688833c4354076d3bfd8d7de4a986f2140de513ade204a8b23b8fc52db",
+      "revoked": false,
+      "tbs_sha256": "b8b3d3ddc65ae121577c7af75e5fabaf46f8043e92f9cb43cd45377a7129fda8"
+    },
+    {
+      "cert_sha256": "85d65420f6b7e82943abe18ef085095614c01402295e67920e3cc742f95ecff8",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18878128282",
+      "not_after": "2027-03-07T16:45:22Z",
+      "not_before": "2026-12-07T16:45:23Z",
+      "pubkey_sha256": "a825f0647eee0fa8304046e47f5515bb32fbe0159559b1f579cc7b49fd690fe8",
+      "revoked": false,
+      "tbs_sha256": "f31b27de70b8d14228f0e46dd934a16f8437264da4f7aa2b8b77da61b5411c28"
+    },
+    {
+      "cert_sha256": "5da24e99144744a6dd0d4177442f8c21bfe54cc7f1cb99635c65c68f2e37fa2d",
+      "dns_names": [
+        "*.jguni.edu.in",
+        "jguni.edu.in"
+      ],
+      "id": "18891264802",
+      "not_after": "2027-03-08T08:56:12Z",
+      "not_before": "2026-12-08T08:48:41Z",
+      "pubkey_sha256": "7bf7cf47447fa855175f26239deea9e48b564f5b17bfd6f8c1825232056f0b0c",
+      "revoked": false,
+      "tbs_sha256": "883702ca87fe468c7a30503bf529175e51e8286f616f1241a73ecb2dcb382d20"
+    },
+    {
+      "cert_sha256": "a4d2d6bba028e1cbbf20021ebd04c67ff5cb7b0e3a305dd9e1d1d5c7953794b7",
+      "dns_names": [
+        "*.jguni.edu.in",
+        "jguni.edu.in"
+      ],
+      "id": "18898810672",
+      "not_after": "2027-03-08T17:13:39Z",
+      "not_before": "2026-12-08T16:15:18Z",
+      "pubkey_sha256": "150f8edfa0de0e216dd3660cd9219069d43c1da1058425aacacad2287a570c2f",
+      "revoked": false,
+      "tbs_sha256": "abed8599f47c95cf90c2e798f7052a4a309b62116ff5dc0b847fa4ef06a7dfc7"
+    },
+    {
+      "cert_sha256": "162f194489d5c1d9c7753ed5ae3160f737eedcde178f6de7381784d9d1a24e6c",
+      "dns_names": [
+        "*.jguni.edu.in",
+        "jguni.edu.in"
+      ],
+      "id": "18902477743",
+      "not_after": "2027-03-08T21:37:23Z",
+      "not_before": "2026-12-08T20:37:37Z",
+      "pubkey_sha256": "c20a72915c7ca7ad98967ec49c5704d2d9ed4723656231758afa37e296592c06",
+      "revoked": false,
+      "tbs_sha256": "7c8646e2674f1d5ec3e54499f0cf02d764333cce2ad039a1c2075a6b8ebcd224"
+    },
+    {
+      "cert_sha256": "5375b8bf01570ff0b4e512eafc58bbee7c9bd66d09af149dcff625549fcfdf30",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18908701625",
+      "not_after": "2027-03-09T04:45:50Z",
+      "not_before": "2026-12-09T04:45:51Z",
+      "pubkey_sha256": "a9ce02949cddc15939b17ee34dcd632ce6cea1207723d387101cf93abfe0b0ce",
+      "revoked": false,
+      "tbs_sha256": "dcdbf5d2dafbb0bbc2c2961189855c738101573aa7bde7040c7ac7fab7df764b"
+    },
+    {
+      "cert_sha256": "f814d61e4db9f68c0ba5f41734125f58bb8fdcda8092cf073a9292444c548b20",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18936131344",
+      "not_after": "2027-03-10T13:48:19Z",
+      "not_before": "2026-12-10T13:48:20Z",
+      "pubkey_sha256": "3f7ea11c7bb14efef9d0b31f1b415e78fbaacf00bbce653ab0d835e8d35a64a0",
+      "revoked": false,
+      "tbs_sha256": "7f1e5fb9405b5113be6225534eb99e6d906be0974179f5a39a7e118fa32d1ef0"
+    },
+    {
+      "cert_sha256": "cc5b78a10208ae3161f4f144fe741fe7898c7ba91773a301381607df590973d8",
+      "dns_names": [
+        "autoconfig.jguni.edu.in"
+      ],
+      "id": "18964721245",
+      "not_after": "2027-03-11T22:42:43Z",
+      "not_before": "2026-12-11T22:42:44Z",
+      "pubkey_sha256": "e6cbbd1095716f1ccd978dfa99f3a51f3e2adef74d9371e35d973ae050c04149",
+      "revoked": false,
+      "tbs_sha256": "3ec69c5068616c588cb7d9d59c498b360cb2e2ce5a94882268d7144ed3f92800"
+    }
+  ]
+]

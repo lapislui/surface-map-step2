@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "github-subdomains",
+    "-d",
+    "gujaratuniversity.ac.in",
+    "-t",
+    "<redacted>",
+    "-o",
+    "/mnt/tool/Vision/Project-Vision/results/real2/raw/1A/github/names.txt"
+  ],
+  "finished_at": "2026-12-12T14:22:28+05:30",
+  "returncode": 0,
+  "seconds": 3.95,
+  "status": "completed",
+  "tool": "github-subdomains"
+}

@@ -1,0 +1,3 @@
+autoconfig.jguni.edu.in
+jguni.edu.in
+www.jguni.edu.in

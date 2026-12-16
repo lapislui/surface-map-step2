@@ -1,0 +1,145 @@
+{"data": {"cdn_type": "cloud", "provider": "azure"}, "host": "adm.ganpatuniversity.ac.in", "ip": "52.172.10.250", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "admission.ganpatuniversity.ac.in", "ip": "15.252.32.78", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "admission.ganpatuniversity.ac.in", "ip": "35.154.18.53", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "admission.ganpatuniversity.ac.in", "ip": "65.1.119.25", "kind": "ip"}
+{"data": {}, "host": "admission.ganpatuniversity.ac.in", "kind": "cname", "target": "ganpatuni.nopaperforms.com"}
+{"data": {}, "host": "admission.ganpatuniversity.ac.in", "kind": "cname", "target": "prodvpc-web-lb4-593721465.ap-south-1.elb.amazonaws.com"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "admissiongoa.ganpatuniversity.ac.in", "ip": "13.201.213.101", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "admissiongoa.ganpatuniversity.ac.in", "ip": "13.207.218.154", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "admissiongoa.ganpatuniversity.ac.in", "ip": "13.233.202.159", "kind": "ip"}
+{"data": {}, "host": "admissiongoa.ganpatuniversity.ac.in", "kind": "cname", "target": "ganpatuniversity-6743.in6.nopaperforms.com"}
+{"data": {}, "host": "admissiongoa.ganpatuniversity.ac.in", "kind": "cname", "target": "prod-frontend-in6-lb5-1963570838.ap-south-1.elb.amazonaws.com"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "alumni.ganpatuniversity.ac.in", "ip": "52.74.41.140", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "betaict.ganpatuniversity.ac.in", "ip": "13.232.181.30", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "betaion.ganpatuniversity.ac.in", "ip": "13.232.181.30", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "betauvpce.ganpatuniversity.ac.in", "ip": "13.232.181.30", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "blog.ganpatuniversity.ac.in", "ip": "18.161.125.109", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "blog.ganpatuniversity.ac.in", "ip": "18.161.125.116", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "blog.ganpatuniversity.ac.in", "ip": "18.161.125.27", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "blog.ganpatuniversity.ac.in", "ip": "18.161.125.8", "kind": "ip"}
+{"data": {}, "host": "blog.ganpatuniversity.ac.in", "kind": "cname", "target": "d22mbzray301u.cloudfront.net"}
+{"data": {"cdn_type": "cdn", "provider": "google"}, "host": "calendar.ganpatuniversity.ac.in", "ip": "142.251.175.121", "kind": "ip"}
+{"data": {}, "host": "calendar.ganpatuniversity.ac.in", "kind": "cname", "target": "ghs.google.com"}
+{"data": {"cdn_type": "", "provider": ""}, "host": "cce.ganpatuniversity.ac.in", "ip": "74.208.34.142", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "convocation.ganpatuniversity.ac.in", "ip": "18.66.57.129", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "convocation.ganpatuniversity.ac.in", "ip": "18.66.57.42", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "convocation.ganpatuniversity.ac.in", "ip": "18.66.57.45", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "convocation.ganpatuniversity.ac.in", "ip": "18.66.57.49", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "google"}, "host": "delivery.ganpatuniversity.ac.in", "ip": "107.178.250.77", "kind": "ip"}
+{"data": {}, "host": "delivery.ganpatuniversity.ac.in", "kind": "cname", "target": "eapi.sslind.netcorecloud.net"}
+{"data": {"cdn_type": "cloud", "provider": "azure"}, "host": "demo-erp.ganpatuniversity.ac.in", "ip": "52.172.10.250", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "dev-api-goa.ganpatuniversity.ac.in", "ip": "3.6.153.194", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "dev-goa-admin.ganpatuniversity.ac.in", "ip": "3.6.153.194", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "dev-goa.ganpatuniversity.ac.in", "ip": "3.6.153.194", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "google"}, "host": "docs.ganpatuniversity.ac.in", "ip": "192.178.174.121", "kind": "ip"}
+{"data": {}, "host": "docs.ganpatuniversity.ac.in", "kind": "cname", "target": "ghs.google.com"}
+{"data": {"cdn_type": "waf", "provider": "cloudflare"}, "host": "enrol.ganpatuniversity.ac.in", "ip": "104.18.38.43", "kind": "ip"}
+{"data": {"cdn_type": "waf", "provider": "cloudflare"}, "host": "enrol.ganpatuniversity.ac.in", "ip": "172.64.149.213", "kind": "ip"}
+{"data": {}, "host": "enrol.ganpatuniversity.ac.in", "kind": "cname", "target": "secure.pageserve.co"}
+{"data": {"cdn_type": "cloud", "provider": "azure"}, "host": "erp.ganpatuniversity.ac.in", "ip": "52.172.10.250", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "azure"}, "host": "esat.ganpatuniversity.ac.in", "ip": "52.172.10.250", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "azure"}, "host": "event.ganpatuniversity.ac.in", "ip": "52.172.10.250", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "gams.ganpatuniversity.ac.in", "ip": "35.154.251.128", "kind": "ip"}
+{"data": {}, "host": "gams.ganpatuniversity.ac.in", "kind": "cname", "target": "ec2-35-154-251-128.ap-south-1.compute.amazonaws.com"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "ganpatuniversity.ac.in", "ip": "108.159.91.118", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "ganpatuniversity.ac.in", "ip": "108.159.91.123", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "ganpatuniversity.ac.in", "ip": "108.159.91.35", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "ganpatuniversity.ac.in", "ip": "108.159.91.59", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "google"}, "host": "groups.ganpatuniversity.ac.in", "ip": "142.251.106.121", "kind": "ip"}
+{"data": {}, "host": "groups.ganpatuniversity.ac.in", "kind": "cname", "target": "ghs.google.com"}
+{"data": {"cdn_type": "", "provider": ""}, "host": "gsc2020.ganpatuniversity.ac.in", "ip": "161.97.93.107", "kind": "ip"}
+{"data": {"cdn_type": "", "provider": ""}, "host": "host.ganpatuniversity.ac.in", "ip": "135.125.243.194", "kind": "ip"}
+{"data": {"cdn_type": "", "provider": ""}, "host": "icrfcs.ganpatuniversity.ac.in", "ip": "195.201.60.111", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "ict.ganpatuniversity.ac.in", "ip": "65.9.168.125", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "ict.ganpatuniversity.ac.in", "ip": "65.9.168.33", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "ict.ganpatuniversity.ac.in", "ip": "65.9.168.44", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "ict.ganpatuniversity.ac.in", "ip": "65.9.168.61", "kind": "ip"}
+{"data": {"cdn_type": "", "provider": ""}, "host": "idp.ganpatuniversity.ac.in", "ip": "202.131.113.178", "kind": "ip"}
+{"data": {"cdn_type": "", "provider": ""}, "host": "inquiry.ganpatuniversity.ac.in", "ip": "195.201.60.111", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "international.ganpatuniversity.ac.in", "ip": "108.159.91.118", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "international.ganpatuniversity.ac.in", "ip": "108.159.91.123", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "international.ganpatuniversity.ac.in", "ip": "108.159.91.35", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "international.ganpatuniversity.ac.in", "ip": "108.159.91.59", "kind": "ip"}
+{"data": {}, "host": "international.ganpatuniversity.ac.in", "kind": "cname", "target": "d1f99o7jsput09.cloudfront.net"}
+{"data": {"cdn_type": "waf", "provider": "cloudflare"}, "host": "join.ganpatuniversity.ac.in", "ip": "104.18.38.43", "kind": "ip"}
+{"data": {"cdn_type": "waf", "provider": "cloudflare"}, "host": "join.ganpatuniversity.ac.in", "ip": "172.64.149.213", "kind": "ip"}
+{"data": {}, "host": "join.ganpatuniversity.ac.in", "kind": "cname", "target": "secure.pageserve.co"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "library.ganpatuniversity.ac.in", "ip": "35.154.251.128", "kind": "ip"}
+{"data": {}, "host": "library.ganpatuniversity.ac.in", "kind": "cname", "target": "ec2-35-154-251-128.ap-south-1.compute.amazonaws.com"}
+{"data": {"cdn_type": "cdn", "provider": "google"}, "host": "mail.ganpatuniversity.ac.in", "ip": "74.125.200.121", "kind": "ip"}
+{"data": {}, "host": "mail.ganpatuniversity.ac.in", "kind": "cname", "target": "ghs.google.com"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "ncsp.ganpatuniversity.ac.in", "ip": "35.154.251.128", "kind": "ip"}
+{"data": {}, "host": "ncsp.ganpatuniversity.ac.in", "kind": "cname", "target": "ec2-35-154-251-128.ap-south-1.compute.amazonaws.com"}
+{"data": {"cdn_type": "cloud", "provider": "azure"}, "host": "newbeta.ganpatuniversity.ac.in", "ip": "52.237.72.57", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "azure"}, "host": "newict.ganpatuniversity.ac.in", "ip": "52.237.72.57", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "azure"}, "host": "npf.ganpatuniversity.ac.in", "ip": "52.172.10.250", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "google"}, "host": "portal.ganpatuniversity.ac.in", "ip": "34.166.72.251", "kind": "ip"}
+{"data": {}, "host": "portal.ganpatuniversity.ac.in", "kind": "cname", "target": "odoo-guni-beyond-guni.odoo.com"}
+{"data": {"cdn_type": "cloud", "provider": "azure"}, "host": "result.ganpatuniversity.ac.in", "ip": "52.172.10.250", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "google"}, "host": "sites.ganpatuniversity.ac.in", "ip": "192.178.211.121", "kind": "ip"}
+{"data": {}, "host": "sites.ganpatuniversity.ac.in", "kind": "cname", "target": "ghs.google.com"}
+{"data": {"cdn_type": "cloud", "provider": "google"}, "host": "skill.ganpatuniversity.ac.in", "ip": "34.111.248.157", "kind": "ip"}
+{"data": {}, "host": "skill.ganpatuniversity.ac.in", "kind": "cname", "target": "exam.thinkexam.in"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "study.ganpatuniversity.ac.in", "ip": "108.159.91.118", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "study.ganpatuniversity.ac.in", "ip": "108.159.91.123", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "study.ganpatuniversity.ac.in", "ip": "108.159.91.35", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "study.ganpatuniversity.ac.in", "ip": "108.159.91.59", "kind": "ip"}
+{"data": {}, "host": "study.ganpatuniversity.ac.in", "kind": "cname", "target": "d1f99o7jsput09.cloudfront.net"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "support.ganpatuniversity.ac.in", "ip": "35.154.251.128", "kind": "ip"}
+{"data": {"cdn_type": "", "provider": ""}, "host": "ujr.ganpatuniversity.ac.in", "ip": "161.97.93.107", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "www.ganpatuniversity.ac.in", "ip": "108.158.46.3", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "www.ganpatuniversity.ac.in", "ip": "108.158.46.42", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "www.ganpatuniversity.ac.in", "ip": "108.158.46.75", "kind": "ip"}
+{"data": {"cdn_type": "cdn", "provider": "cloudfront"}, "host": "www.ganpatuniversity.ac.in", "ip": "108.158.46.96", "kind": "ip"}
+{"data": {}, "host": "www.goa.ganpatuniversity.ac.in", "kind": "cname", "target": "d3sd0cqknmbs78.cloudfront.net"}
+{"data": {"cdn_type": "", "provider": ""}, "host": "www.icrfcs.ganpatuniversity.ac.in", "ip": "195.201.60.111", "kind": "ip"}
+{"data": {"cdn_type": "cloud", "provider": "aws"}, "host": "www.library.ganpatuniversity.ac.in", "ip": "35.154.251.128", "kind": "ip"}
+{"data": {}, "host": "www.library.ganpatuniversity.ac.in", "kind": "cname", "target": "ec2-35-154-251-128.ap-south-1.compute.amazonaws.com"}
+{"host": "adm.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "adm.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "admission.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "admission.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "admissiongoa.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "admissiongoa.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "alumni.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "alumni.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "betaict.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "betaict.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "betaion.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "betaion.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "betauvpce.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "betauvpce.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "blog.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "blog.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "convocation.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "convocation.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "delivery.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "delivery.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "demo-erp.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "demo-erp.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "erp.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "erp.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "esat.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "esat.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "event.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "event.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "host.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "host.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "ict.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "ict.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "idp.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "idp.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "international.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "international.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "npf.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "npf.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "portal.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "portal.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "result.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "result.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "study.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "study.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "www.ganpatuniversity.ac.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "www.ganpatuniversity.ac.in", "kind": "tls", "source": "tlsx", "status": "observed"}

@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "tlsx",
+    "-san",
+    "-cn",
+    "-silent"
+  ],
+  "finished_at": "2026-12-12T15:14:09+05:30",
+  "returncode": 0,
+  "seconds": 16.33,
+  "status": "completed",
+  "tool": "tlsx"
+}

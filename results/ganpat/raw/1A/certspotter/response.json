@@ -1,0 +1,241 @@
+[
+  [
+    {
+      "cert_sha256": "00b08186b44671ff931fa5601fd00944ab881708ce8af3a040a371d12e61adae",
+      "dns_names": [
+        "admission.ganpatuniversity.ac.in"
+      ],
+      "id": "13345218338",
+      "not_after": "2027-02-04T23:59:59Z",
+      "not_before": "2026-01-07T00:00:00Z",
+      "pubkey_sha256": "aea2a3063d9ae660008c6abe23c456f4f189eb304ee52ce48b37912c8f1882d8",
+      "revoked": false,
+      "tbs_sha256": "85931fdcec77267f3648974137016298beb4ed161e6412e3d1d53a9799943f96"
+    },
+    {
+      "cert_sha256": "86220b9e91c4db3026cf187b9d83bbbe1f008771ca6761f1cc289ff6edadf1c9",
+      "dns_names": [
+        "admissiongoa.ganpatuniversity.ac.in"
+      ],
+      "id": "15167969290",
+      "not_after": "2026-12-16T23:59:59Z",
+      "not_before": "2026-06-02T00:00:00Z",
+      "pubkey_sha256": "14da9430bcceac54bcf655e4db2c89e14c37795cd80cb25cc4c44969fff94958",
+      "revoked": false,
+      "tbs_sha256": "a668c94c8102152814ce7202ce6658047f738fb87ae9665d65b0d854c5369531"
+    },
+    {
+      "cert_sha256": "369bf853cea821a91c5353ae31ae290a870db603f72189461401d85be49cc8c6",
+      "dns_names": [
+        "*.ganpatuniversity.ac.in",
+        "ganpatuniversity.ac.in"
+      ],
+      "id": "15386620193",
+      "not_after": "2026-12-28T23:59:59Z",
+      "not_before": "2026-06-14T00:00:00Z",
+      "pubkey_sha256": "d0ae5ec1c4418c528d2edbd6a9425bb194d52f845f4154fe2c025520c20fe4e5",
+      "revoked": false,
+      "tbs_sha256": "11a13db4e53d68061a643cf1acb40c66856e59272d84a230059ec5fbdb5a8b92"
+    },
+    {
+      "cert_sha256": "76ebf544e0e99e452cdba88a18f757bf26453712ac2364b2ef72fb90c7028753",
+      "dns_names": [
+        "*.ganpatuniversity.ac.in",
+        "ganpatuniversity.ac.in"
+      ],
+      "id": "15405506918",
+      "not_after": "2026-12-30T23:59:59Z",
+      "not_before": "2026-06-15T00:00:00Z",
+      "pubkey_sha256": "7ca6008cde5a38da1e2e9ad986d345125839671388d5ea3d9a459432526f253c",
+      "revoked": false,
+      "tbs_sha256": "327113c5bd526ec1540e788dfe5fe2fe5f30261fedca36e0c81f63399f4e42cd"
+    },
+    {
+      "cert_sha256": "c064c79a017ebbf9c1c30438ce7427cdd0517ac8a24a58b0d2716bdc73643118",
+      "dns_names": [
+        "*.ganpatuniversity.ac.in",
+        "ganpatuniversity.ac.in"
+      ],
+      "id": "15405708981",
+      "not_after": "2026-12-30T23:59:59Z",
+      "not_before": "2026-06-15T00:00:00Z",
+      "pubkey_sha256": "64e09f335e8c35f17d74023af4ca9227f71d1237e1e6aa275d8c4f36d5cae455",
+      "revoked": false,
+      "tbs_sha256": "8778ce0878e1de807c7d8982e0b4420deecda50ce34342038c9efc3793d65b6c"
+    },
+    {
+      "cert_sha256": "fc911fbaa3cd486f94e5e4de42d0880a5a7e44a622b676e740a00616d413ab8b",
+      "dns_names": [
+        "*.ganpatuniversity.ac.in",
+        "ganpatuniversity.ac.in"
+      ],
+      "id": "15405837262",
+      "not_after": "2026-12-30T23:59:59Z",
+      "not_before": "2026-06-15T00:00:00Z",
+      "pubkey_sha256": "5ac0044b0cf9ea43d3cbc37da334e8b1d7e6070e4150ed5fedcb3b8c1cf28fde",
+      "revoked": false,
+      "tbs_sha256": "4bb43c1578645b75cb9657fb90262f3e0f06e018d42cc83a4fe38461b01d62fb"
+    },
+    {
+      "cert_sha256": "369bf853cea821a91c5353ae31ae290a870db603f72189461401d85be49cc8c6",
+      "dns_names": [
+        "*.ganpatuniversity.ac.in",
+        "ganpatuniversity.ac.in"
+      ],
+      "id": "16246558184",
+      "not_after": "2026-12-28T23:59:59Z",
+      "not_before": "2026-06-14T00:00:00Z",
+      "pubkey_sha256": "d0ae5ec1c4418c528d2edbd6a9425bb194d52f845f4154fe2c025520c20fe4e5",
+      "revoked": false,
+      "tbs_sha256": "11a13db4e53d68061a643cf1acb40c66856e59272d84a230059ec5fbdb5a8b92"
+    },
+    {
+      "cert_sha256": "61ef84953219509a62cb9824f7294edccefe77f6fe297c8df3989ad811fd339a",
+      "dns_names": [
+        "*.ganpatuniversity.ac.in",
+        "*.ganpatuniversitygoa.in",
+        "ganpatuniversity.ac.in",
+        "ganpatuniversitygoa.in"
+      ],
+      "id": "16597747883",
+      "not_after": "2027-03-04T23:59:59Z",
+      "not_before": "2026-08-19T00:00:00Z",
+      "pubkey_sha256": "fc02c1867c5b8da1361dd1ac31cd84431b7dea38f79d919208e0fb958b05e7ea",
+      "revoked": false,
+      "tbs_sha256": "fb04e437f9c29b1c0c3af81e2bdb6272ae60a53ebf84bf1b39ee8ef40fcafe65"
+    },
+    {
+      "cert_sha256": "72c649678b1f0a351ce0c7c9374bb38ed991df73c502e6a8daf446e5d89065ee",
+      "dns_names": [
+        "delivery.ganpatuniversity.ac.in"
+      ],
+      "id": "17313833614",
+      "not_after": "2026-12-20T06:52:25Z",
+      "not_before": "2026-09-21T05:58:51Z",
+      "pubkey_sha256": "19fef88977f3e2db0ed6c9ac4a67880e7279b4c3bbf319df446cb4303b79ade9",
+      "revoked": false,
+      "tbs_sha256": "07f6bbd6c677956735848905425e4b7965292b8f3042b8a8e121371cffe1ef79"
+    },
+    {
+      "cert_sha256": "a80ec8f66282b46712aa1c50ef3b0eb533a99363b40e957d842525f1084ad5bf",
+      "dns_names": [
+        "host.ganpatuniversity.ac.in"
+      ],
+      "id": "17466582386",
+      "not_after": "2026-12-27T17:32:17Z",
+      "not_before": "2026-09-28T17:32:18Z",
+      "pubkey_sha256": "707a0589266cb31c1a43ea8e106c7e0196b7d96bf60a82dfc9d94ce7b46a2e33",
+      "revoked": false,
+      "tbs_sha256": "35d985c43614a93aa8a9b0010f06489d634ddc270c1b76b3ab4ddc7f149872b0"
+    },
+    {
+      "cert_sha256": "df593a800d948768964cffb123bd8c45b5d7435c257dd90d7f8b786649705c18",
+      "dns_names": [
+        "skill.ganpatuniversity.ac.in"
+      ],
+      "id": "17569431487",
+      "not_after": "2027-04-19T23:59:59Z",
+      "not_before": "2026-10-04T00:00:00Z",
+      "pubkey_sha256": "f5182930400cfd8f589046a9c805e786211a4f0b61263e01f85e47883d5a7d19",
+      "revoked": false,
+      "tbs_sha256": "4a75b59fa0e0c13ff9b05c02581ce3bc45896159035bcbee8d6fa2eb7f68ff87"
+    },
+    {
+      "cert_sha256": "a6d7e19216eff4943eb01eef46ef74cb7482e042ab3723289b58f71a84ff812b",
+      "dns_names": [
+        "*.goa.ganpatuniversity.ac.in"
+      ],
+      "id": "17623157260",
+      "not_after": "2027-04-21T23:59:59Z",
+      "not_before": "2026-10-06T00:00:00Z",
+      "pubkey_sha256": "8887c049926dc810e60aa96f1dc3223f75cdabb144a7fe6eea494c56039c68d7",
+      "revoked": false,
+      "tbs_sha256": "37b4cb6c98c22653a6beb9bc44f6f737daed4c4d0ddd85684087102a78b0da10"
+    },
+    {
+      "cert_sha256": "b4a4a6cd44f0bb76c22f460a3ffea3cfb4990a3c1f4b264c5226929d1fa37335",
+      "dns_names": [
+        "alumni.ganpatuniversity.ac.in"
+      ],
+      "id": "17807139338",
+      "not_after": "2027-01-13T20:50:45Z",
+      "not_before": "2026-10-15T20:50:46Z",
+      "pubkey_sha256": "ee1660617355550c56fea3af849871d78a56a391140ef11cc3d8b321cc99fd90",
+      "revoked": false,
+      "tbs_sha256": "d53f0d41db501b1b74be9af67401c5219722aeec7c6110002df4c64ce0374f55"
+    },
+    {
+      "cert_sha256": "f7867b9e4536c93cab335af229f8dd92ca690a65a482286bfbc59584cbedd067",
+      "dns_names": [
+        "portal.ganpatuniversity.ac.in"
+      ],
+      "id": "17826977915",
+      "not_after": "2027-01-14T22:46:16Z",
+      "not_before": "2026-10-16T22:46:17Z",
+      "pubkey_sha256": "f40c258e722b8bd6178033f54cf7c99ae53d131e8f094cdcd00f5ac0fcf2d7d7",
+      "revoked": false,
+      "tbs_sha256": "4c07534ee5aef79f08d772c565a553fa3478be5b961f63b07d07369c69b70a12"
+    },
+    {
+      "cert_sha256": "93571123a7085902d9aeaa7721c449d9c336074991fca6f18c09e7a8f7babf7a",
+      "dns_names": [
+        "admissiongoa.ganpatuniversity.ac.in"
+      ],
+      "id": "18117355588",
+      "not_after": "2027-05-18T23:59:59Z",
+      "not_before": "2026-11-02T00:00:00Z",
+      "pubkey_sha256": "126e0b7db1b653dc6895f51e835d3a0694f6af785dd79f4c483a882a55ae3cd2",
+      "revoked": false,
+      "tbs_sha256": "d536a4fa54813410cdfc6e6e1a412fe172670fbedef12d1c0833297176ff6f91"
+    },
+    {
+      "cert_sha256": "45b3b642e0836048317a330b791d127b46dd227f8cc928f1bf4779a6420a6142",
+      "dns_names": [
+        "delivery.ganpatuniversity.ac.in"
+      ],
+      "id": "18349489753",
+      "not_after": "2027-02-11T08:11:26Z",
+      "not_before": "2026-11-13T07:19:35Z",
+      "pubkey_sha256": "a7142a3f235d16eeb17da48bc36da68e1910ce3f2f1231c61dd4bfc7ce5832b8",
+      "revoked": false,
+      "tbs_sha256": "6b11ed87abdfb61b188bcde3552dccfddc2532761265b00fab8c4f36e84b1f5d"
+    },
+    {
+      "cert_sha256": "caa2963b293f23d4174965225e8a8dfdf366d47f895af7bfdf425e1193171dcc",
+      "dns_names": [
+        "*.ganpatuniversity.ac.in",
+        "ganpatuniversity.ac.in"
+      ],
+      "id": "18368592762",
+      "not_after": "2027-05-31T05:54:19Z",
+      "not_before": "2026-11-14T04:54:19Z",
+      "pubkey_sha256": "723cc9dba3feff15d6b7e5743188e9446008f27d1a0238db853bc71a2707d18a",
+      "revoked": false,
+      "tbs_sha256": "06c8604731a4fa62dbe6994afbcc58797447adbfbe58ab511eefbae116959e9a"
+    },
+    {
+      "cert_sha256": "37585f0540c23687aa287483a0fdc8dceb2a2bb37e569133b8ab194a0b2baf7c",
+      "dns_names": [
+        "host.ganpatuniversity.ac.in"
+      ],
+      "id": "18665621557",
+      "not_after": "2027-02-25T17:35:29Z",
+      "not_before": "2026-11-27T17:35:30Z",
+      "pubkey_sha256": "707a0589266cb31c1a43ea8e106c7e0196b7d96bf60a82dfc9d94ce7b46a2e33",
+      "revoked": false,
+      "tbs_sha256": "052822dc11372eea50d65c84777ee7bac9f0dfe04cc99df34c02dd19af8f23dc"
+    },
+    {
+      "cert_sha256": "1cb31fa8af67e8935dcfe1d0db106daec16d4ce596cf4f116c88ef8e031f26c7",
+      "dns_names": [
+        "admission.ganpatuniversity.ac.in"
+      ],
+      "id": "18862002341",
+      "not_after": "2027-06-23T00:15:31Z",
+      "not_before": "2026-12-06T23:15:31Z",
+      "pubkey_sha256": "018ea20155f3478eaa13e2e5ed0e5607bbecd7c5f10f804442f009e23d860fdc",
+      "revoked": false,
+      "tbs_sha256": "3f96143813cb53fda26fa1bf5280963a6b0ec2cbf84d38e103d7e4a166e9ce9b"
+    }
+  ]
+]

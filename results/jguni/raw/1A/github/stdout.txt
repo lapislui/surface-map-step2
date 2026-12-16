@@ -1,0 +1,17 @@
+
+
+	   ▗▐  ▌     ▌          ▌    ▌          ▗
+	▞▀▌▄▜▀ ▛▀▖▌ ▌▛▀▖  ▞▀▘▌ ▌▛▀▖▞▀▌▞▀▖▛▚▀▖▝▀▖▄ ▛▀▖▞▀▘
+	▚▄▌▐▐ ▖▌ ▌▌ ▌▌ ▌  ▝▀▖▌ ▌▌ ▌▌ ▌▌ ▌▌▐ ▌▞▀▌▐ ▌ ▌▝▀▖
+	▗▄▘▀▘▀ ▘ ▘▝▀▘▀▀   ▀▀ ▝▀▘▀▀ ▝▀▘▝▀ ▘▝ ▘▝▀▘▀▘▘ ▘▀▀
+	       by @gwendallecoguic                          
+
+[1;37m[15:38:51] Domain:jguni.edu.in, Output:/mnt/tool/Vision/Project-Vision/results/jguni/raw/1A/github/names.txt[0m
+[1;37m[15:38:51] Tokens:1, Delay:2200ms[0m
+[1;37m[15:38:51] Token rehab:true, Quick mode:false[0m
+[1;37m[15:38:51] Languages:20, Noise:7[0m
+[1;38;5;245m[15:38:51] keyword:%22jguni.edu.in%22, sort:indexed, order:desc, language:, noise:[][0m
+[1;38;5;245m[15:38:53] https://api.github.com/search/code?per_page=100&s=indexed&type=Code&o=desc&q=%22jguni.edu.in%22&page=1[0m
+[1;38;5;245m[15:38:53] current search returned 0 results[0m
+[1;37m[15:38:53] 1 searches performed[0m
+[1;37m[15:38:53] 0 subdomains found[0m

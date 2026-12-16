@@ -1,0 +1,133 @@
+{
+  "config": {
+    "api_keys": {
+      "CERTSPOTTER_API_KEY": "not set",
+      "GITHUB_TOKEN": "set",
+      "VT_API_KEY": "set"
+    },
+    "phase1a": {
+      "max_pages": 200,
+      "pace_seconds": 16,
+      "pause_seconds": 1,
+      "sources": [
+        "subfinder",
+        "crtsh",
+        "certspotter",
+        "github",
+        "virustotal"
+      ]
+    },
+    "phase1b": {
+      "rate_limit": 20,
+      "resolvers": "",
+      "retries": 2,
+      "threads": 10
+    },
+    "phase1c": {
+      "cdncheck": true,
+      "tls": true
+    },
+    "timeouts": {
+      "http_seconds": 60,
+      "subprocess_seconds": 3600
+    }
+  },
+  "created_at": "2026-12-12T15:11:58+05:30",
+  "domain": "gujaratuniversity.ac.in",
+  "run_status": "completed",
+  "schema": 1,
+  "scope": "disabled",
+  "stages": {
+    "1A": {
+      "description": "Finished and produced results",
+      "detail": "Discovered 177 in-scope hostnames",
+      "ended_at": "2026-12-12T15:13:20+05:30",
+      "id": "1A",
+      "label": "Passive discovery",
+      "parts": {},
+      "started_at": "2026-12-12T15:11:59+05:30",
+      "status": "completed",
+      "summary": {
+        "host_count": 177,
+        "source_count": 5
+      }
+    },
+    "1B": {
+      "description": "Finished and produced results",
+      "detail": "Resolved 88 of 177 hostnames",
+      "ended_at": "2026-12-12T15:13:52+05:30",
+      "id": "1B",
+      "label": "DNS validation",
+      "parts": {
+        "dnsx": {
+          "description": "Finished and produced results",
+          "status": "completed",
+          "summary": {
+            "input": 177,
+            "parse_errors": 0,
+            "resolved": 88
+          }
+        }
+      },
+      "started_at": "2026-12-12T15:13:20+05:30",
+      "status": "completed",
+      "summary": {
+        "input_count": 177,
+        "resolved_count": 88
+      }
+    },
+    "1C": {
+      "description": "Finished and produced results",
+      "detail": "Mapped infrastructure for 88 resolved hostnames",
+      "ended_at": "2026-12-12T15:14:09+05:30",
+      "id": "1C",
+      "label": "Infrastructure mapping",
+      "parts": {
+        "cdncheck": {
+          "description": "Finished and produced results",
+          "status": "completed",
+          "summary": {
+            "ips": 8
+          }
+        },
+        "tlsx": {
+          "description": "Finished and produced results",
+          "status": "completed",
+          "summary": {
+            "discovered": 49,
+            "out_of_scope": 0
+          }
+        }
+      },
+      "started_at": "2026-12-12T15:13:52+05:30",
+      "status": "completed",
+      "summary": {
+        "observation_count": 197,
+        "resolved_hosts": 88
+      }
+    }
+  },
+  "tools": {
+    "cdncheck": {
+      "path": "/root/go/bin/cdncheck",
+      "version": "__           __              __  "
+    },
+    "dnsx": {
+      "path": "/usr/bin/dnsx",
+      "version": "_             __  __"
+    },
+    "github-subdomains": {
+      "path": "/root/go/bin/github-subdomains",
+      "version": "flag provided but not defined: -version"
+    },
+    "subfinder": {
+      "path": "/usr/bin/subfinder",
+      "version": "[\u001b[34mINF\u001b[0m] Current Version: v2.17.0"
+    },
+    "tlsx": {
+      "path": "/root/go/bin/tlsx",
+      "version": "_____ _    _____  __"
+    }
+  },
+  "updated_at": "2026-12-12T15:14:09+05:30"
+}

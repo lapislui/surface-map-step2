@@ -1,0 +1,7 @@
+[14:20:50] Run folder: /mnt/tool/Vision/Project-Vision/results/real2
+[14:20:50] Target domain: gujaratuniversity.ac.in
+[14:20:50] Strict hostname checking: disabled
+[14:20:50] Tools checked: cdncheck, dnsx, github-subdomains, subfinder, tlsx
+[14:22:57] Run finished: completed_with_failures - Finished, but one or more sources or steps failed, so results are partial
+[14:22:57] Dashboard data: /mnt/tool/Vision/Project-Vision/results/real2/screen
+[14:22:57] Handoff files: /mnt/tool/Vision/Project-Vision/results/real2/handoff

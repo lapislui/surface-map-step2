@@ -1,0 +1,63 @@
+{
+  "count": 3,
+  "items": [
+    {
+      "dns": {
+        "a": [
+          "104.21.27.82",
+          "172.67.141.215"
+        ],
+        "aaaa": [],
+        "cname": [],
+        "state": "resolved",
+        "wildcard_suspect": false
+      },
+      "host": "autoconfig.jguni.edu.in",
+      "scope": "in_scope",
+      "sources": [
+        "certspotter,subfinder,virustotal",
+        "tls"
+      ],
+      "tls": {}
+    },
+    {
+      "dns": {
+        "a": [
+          "104.21.27.82",
+          "172.67.141.215"
+        ],
+        "aaaa": [],
+        "cname": [],
+        "state": "resolved",
+        "wildcard_suspect": false
+      },
+      "host": "jguni.edu.in",
+      "scope": "in_scope",
+      "sources": [
+        "certspotter,virustotal",
+        "tls"
+      ],
+      "tls": {}
+    },
+    {
+      "dns": {
+        "a": [
+          "104.21.27.82",
+          "172.67.141.215"
+        ],
+        "aaaa": [],
+        "cname": [],
+        "state": "resolved",
+        "wildcard_suspect": false
+      },
+      "host": "www.jguni.edu.in",
+      "scope": "in_scope",
+      "sources": [
+        "certspotter,subfinder,virustotal",
+        "tls"
+      ],
+      "tls": {}
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,7 @@
+[15:38:01] Run folder: /mnt/tool/Vision/Project-Vision/results/jguni
+[15:38:01] Target domain: jguni.edu.in
+[15:38:01] Strict hostname checking: disabled
+[15:38:01] Tools checked: cdncheck, dnsx, github-subdomains, subfinder, tlsx
+[15:38:59] Run finished: completed_with_failures - Finished, but one or more sources or steps failed, so results are partial
+[15:38:59] Dashboard data: /mnt/tool/Vision/Project-Vision/results/jguni/screen
+[15:38:59] Handoff files: /mnt/tool/Vision/Project-Vision/results/jguni/handoff

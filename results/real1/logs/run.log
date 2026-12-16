@@ -1,0 +1,7 @@
+[14:14:46] Run folder: /mnt/tool/Vision/Project-Vision/results/real1
+[14:14:46] Target domain: gujaratuniversity.ac.in
+[14:14:46] Strict hostname checking: disabled
+[14:14:46] Tools checked: cdncheck, dnsx, subfinder, tlsx
+[14:16:01] Run finished: completed - Finished and produced results
+[14:16:01] Dashboard data: /mnt/tool/Vision/Project-Vision/results/real1/screen
+[14:16:01] Handoff files: /mnt/tool/Vision/Project-Vision/results/real1/handoff

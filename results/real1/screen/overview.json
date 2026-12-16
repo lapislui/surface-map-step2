@@ -1,0 +1,107 @@
+{
+  "counts": {
+    "cname_targets": 4,
+    "hostnames_in_scope": 170,
+    "hostnames_not_under_root": 0,
+    "hostnames_out_of_scope": 0,
+    "invalid_names": 0,
+    "ip_addresses": 24,
+    "resolved_hosts": 71
+  },
+  "created_at": "2026-12-12T14:14:46+05:30",
+  "damaged_observation_lines": 0,
+  "domain": "gujaratuniversity.ac.in",
+  "run_description": "Finished and produced results",
+  "run_status": "completed",
+  "schema": 1,
+  "scope": "disabled",
+  "stages": [
+    {
+      "description": "Finished and produced results",
+      "detail": "Discovered 159 in-scope hostnames",
+      "ended_at": "2026-12-12T14:15:39+05:30",
+      "id": "1A",
+      "label": "Passive discovery",
+      "parts": {},
+      "started_at": "2026-12-12T14:14:46+05:30",
+      "status": "completed",
+      "summary": {
+        "host_count": 159,
+        "source_count": 3
+      }
+    },
+    {
+      "description": "Finished and produced results",
+      "detail": "Resolved 71 of 159 hostnames",
+      "ended_at": "2026-12-12T14:15:43+05:30",
+      "id": "1B",
+      "label": "DNS validation",
+      "parts": {
+        "dnsx": {
+          "description": "Finished and produced results",
+          "status": "completed",
+          "summary": {
+            "input": 159,
+            "parse_errors": 0,
+            "resolved": 71
+          }
+        }
+      },
+      "started_at": "2026-12-12T14:15:39+05:30",
+      "status": "completed",
+      "summary": {
+        "input_count": 159,
+        "resolved_count": 71
+      }
+    },
+    {
+      "description": "Finished and produced results",
+      "detail": "Mapped infrastructure for 71 resolved hostnames",
+      "ended_at": "2026-12-12T14:16:01+05:30",
+      "id": "1C",
+      "label": "Infrastructure mapping",
+      "parts": {
+        "cdncheck": {
+          "description": "Finished and produced results",
+          "status": "completed",
+          "summary": {
+            "ips": 3
+          }
+        },
+        "tlsx": {
+          "description": "Finished and produced results",
+          "status": "completed",
+          "summary": {
+            "discovered": 43,
+            "out_of_scope": 0
+          }
+        }
+      },
+      "started_at": "2026-12-12T14:15:43+05:30",
+      "status": "completed",
+      "summary": {
+        "observation_count": 161,
+        "resolved_hosts": 71
+      }
+    }
+  ],
+  "tools": {
+    "cdncheck": {
+      "path": "/root/go/bin/cdncheck",
+      "version": "__           __              __  "
+    },
+    "dnsx": {
+      "path": "/usr/bin/dnsx",
+      "version": "_             __  __"
+    },
+    "subfinder": {
+      "path": "/usr/bin/subfinder",
+      "version": "[\u001b[34mINF\u001b[0m] Current Version: v2.17.0"
+    },
+    "tlsx": {
+      "path": "/root/go/bin/tlsx",
+      "version": "_____ _    _____  __"
+    }
+  },
+  "updated_at": "2026-12-12T14:16:01+05:30"
+}

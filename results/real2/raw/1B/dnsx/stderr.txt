@@ -1,0 +1,10 @@
+
+      _             __  __
+   __| | _ __   ___ \ \/ /
+  / _' || '_ \ / __| \  / 
+ | (_| || | | |\__ \ /  \ 
+  \__,_||_| |_||___//_/\_\
+
+		projectdiscovery.io
+
+[WRN] 2 domains failed to resolve (consider increasing -retry or reducing -threads)

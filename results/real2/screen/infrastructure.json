@@ -1,0 +1,332 @@
+{
+  "cnames": [
+    {
+      "hosts": [
+        "autodiscover.gujaratuniversity.ac.in"
+      ],
+      "target": "acdcatm.autodiscover.mira.tm.svc.cloud.microsoft"
+    },
+    {
+      "hosts": [
+        "docchain.gujaratuniversity.ac.in"
+      ],
+      "target": "app.gu.print2block.in"
+    },
+    {
+      "hosts": [
+        "autodiscover.gujaratuniversity.ac.in"
+      ],
+      "target": "autod.ms-acdc-autod.office.com"
+    },
+    {
+      "hosts": [
+        "autodiscover.gujaratuniversity.ac.in"
+      ],
+      "target": "autodiscover.outlook.cloud.microsoft"
+    },
+    {
+      "hosts": [
+        "autodiscover.gujaratuniversity.ac.in"
+      ],
+      "target": "autodiscover.outlook.com"
+    },
+    {
+      "hosts": [
+        "www.gujaratuniversity.ac.in"
+      ],
+      "target": "gujaratuniversity.ac.in"
+    },
+    {
+      "hosts": [
+        "old.gujaratuniversity.ac.in"
+      ],
+      "target": "gujaratuniversity.org.in"
+    },
+    {
+      "hosts": [
+        "block.gujaratuniversity.ac.in"
+      ],
+      "target": "view.gu.print2block.in"
+    }
+  ],
+  "ips": [
+    {
+      "classification": "",
+      "hosts": [
+        "adminonline.gujaratuniversity.ac.in",
+        "admissiononline.gujaratuniversity.ac.in",
+        "apionline.gujaratuniversity.ac.in",
+        "dbfs.gujaratuniversity.ac.in",
+        "lmsonline.gujaratuniversity.ac.in",
+        "online.gujaratuniversity.ac.in"
+      ],
+      "ip": "103.118.16.128"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "acca.gujaratuniversity.ac.in",
+        "anusandhan.gujaratuniversity.ac.in",
+        "beta.gujaratuniversity.ac.in",
+        "diasvpcoe.gujaratuniversity.ac.in",
+        "eoc.gujaratuniversity.ac.in",
+        "files.gujaratuniversity.ac.in",
+        "gujaratuniversity.ac.in",
+        "hrdc.gujaratuniversity.ac.in",
+        "iqac.gujaratuniversity.ac.in",
+        "lms.gujaratuniversity.ac.in",
+        "nspti.gujaratuniversity.ac.in",
+        "sisd.gujaratuniversity.ac.in",
+        "staging.gujaratuniversity.ac.in",
+        "vidya.gujaratuniversity.ac.in",
+        "web.gujaratuniversity.ac.in",
+        "www.gujaratuniversity.ac.in"
+      ],
+      "ip": "14.139.122.18"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "ns1.gujaratuniversity.ac.in"
+      ],
+      "ip": "14.139.122.19"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "ns2.gujaratuniversity.ac.in",
+        "support.gujaratuniversity.ac.in"
+      ],
+      "ip": "14.139.122.20"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "csis.gujaratuniversity.ac.in",
+        "efcs.gujaratuniversity.ac.in",
+        "efespgreg.gujaratuniversity.ac.in",
+        "extform2.gujaratuniversity.ac.in",
+        "result.gujaratuniversity.ac.in",
+        "result3.gujaratuniversity.ac.in",
+        "tcis.gujaratuniversity.ac.in"
+      ],
+      "ip": "14.139.122.21"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "extenroll.gujaratuniversity.ac.in",
+        "extform.gujaratuniversity.ac.in",
+        "fees.gujaratuniversity.ac.in",
+        "imes.gujaratuniversity.ac.in",
+        "resultnep.gujaratuniversity.ac.in"
+      ],
+      "ip": "14.139.122.23"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "bootcamp.gujaratuniversity.ac.in",
+        "ccc2015.gujaratuniversity.ac.in",
+        "exams.gujaratuniversity.ac.in",
+        "exthall.gujaratuniversity.ac.in",
+        "gupc.gujaratuniversity.ac.in",
+        "online1.gujaratuniversity.ac.in",
+        "result2.gujaratuniversity.ac.in",
+        "sctcomplaint.gujaratuniversity.ac.in"
+      ],
+      "ip": "14.139.122.24"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "adm.gujaratuniversity.ac.in",
+        "admission.gujaratuniversity.ac.in",
+        "cguold010920.gujaratuniversity.ac.in",
+        "eform.gujaratuniversity.ac.in",
+        "nepresult.gujaratuniversity.ac.in",
+        "oas.gujaratuniversity.ac.in",
+        "oldcgu.gujaratuniversity.ac.in"
+      ],
+      "ip": "14.139.122.25"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "eccs.gujaratuniversity.ac.in",
+        "student.gujaratuniversity.ac.in",
+        "studexam.gujaratuniversity.ac.in"
+      ],
+      "ip": "14.139.122.26"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "cgu.gujaratuniversity.ac.in",
+        "election.gujaratuniversity.ac.in",
+        "event.gujaratuniversity.ac.in",
+        "examproc.gujaratuniversity.ac.in",
+        "recr.gujaratuniversity.ac.in",
+        "studyabroad.gujaratuniversity.ac.in"
+      ],
+      "ip": "14.139.122.27"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "onlinehrdc.gujaratuniversity.ac.in",
+        "testssl.gujaratuniversity.ac.in",
+        "wdc.gujaratuniversity.ac.in",
+        "webadmin.gujaratuniversity.ac.in",
+        "www1.gujaratuniversity.ac.in"
+      ],
+      "ip": "14.139.122.28"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "dummy.gujaratuniversity.ac.in"
+      ],
+      "ip": "14.139.122.29"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "oasphd.gujaratuniversity.ac.in"
+      ],
+      "ip": "143.110.241.104"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "onlineexam.gujaratuniversity.ac.in",
+        "onlineexam2.gujaratuniversity.ac.in"
+      ],
+      "ip": "143.110.252.1"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "docchain.gujaratuniversity.ac.in"
+      ],
+      "ip": "143.244.143.148"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "onlineexam3.gujaratuniversity.ac.in"
+      ],
+      "ip": "165.232.176.122"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "onlineexam5.gujaratuniversity.ac.in"
+      ],
+      "ip": "165.232.180.141"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "onlineexam4.gujaratuniversity.ac.in"
+      ],
+      "ip": "165.232.188.99"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "onlineexam1.gujaratuniversity.ac.in"
+      ],
+      "ip": "165.232.190.25"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "te.gujaratuniversity.ac.in"
+      ],
+      "ip": "167.71.237.149"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "covidcare.gujaratuniversity.ac.in"
+      ],
+      "ip": "182.50.132.19"
+    },
+    {
+      "classification": "[cloud] [azure]",
+      "hosts": [
+        "ksexam.gujaratuniversity.ac.in"
+      ],
+      "ip": "20.37.250.132"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "old.gujaratuniversity.ac.in"
+      ],
+      "ip": "203.77.200.33"
+    },
+    {
+      "classification": "[cloud] [google]",
+      "hosts": [
+        "block.gujaratuniversity.ac.in"
+      ],
+      "ip": "34.93.243.51"
+    },
+    {
+      "classification": "[cloud] [google]",
+      "hosts": [
+        "im.gujaratuniversity.ac.in"
+      ],
+      "ip": "35.240.188.16"
+    },
+    {
+      "classification": "[cloud] [office365]",
+      "hosts": [
+        "autodiscover.gujaratuniversity.ac.in"
+      ],
+      "ip": "40.104.66.120"
+    },
+    {
+      "classification": "[cloud] [office365]",
+      "hosts": [
+        "autodiscover.gujaratuniversity.ac.in"
+      ],
+      "ip": "40.104.68.72"
+    },
+    {
+      "classification": "[cloud] [office365]",
+      "hosts": [
+        "autodiscover.gujaratuniversity.ac.in"
+      ],
+      "ip": "40.99.9.168"
+    },
+    {
+      "classification": "[cloud] [aws]",
+      "hosts": [
+        "admission2021.gujaratuniversity.ac.in",
+        "oas2021.gujaratuniversity.ac.in"
+      ],
+      "ip": "52.66.101.188"
+    },
+    {
+      "classification": "[cloud] [office365]",
+      "hosts": [
+        "autodiscover.gujaratuniversity.ac.in"
+      ],
+      "ip": "52.98.58.56"
+    },
+    {
+      "classification": "",
+      "hosts": [
+        "alumni.gujaratuniversity.ac.in",
+        "conf.gujaratuniversity.ac.in",
+        "ilms.gujaratuniversity.ac.in",
+        "placement.gujaratuniversity.ac.in"
+      ],
+      "ip": "82.112.226.201"
+    }
+  ],
+  "schema": 1
+}

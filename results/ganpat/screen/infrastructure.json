@@ -1,0 +1,498 @@
+{
+  "cnames": [
+    {
+      "hosts": [
+        "international.ganpatuniversity.ac.in",
+        "study.ganpatuniversity.ac.in"
+      ],
+      "target": "d1f99o7jsput09.cloudfront.net"
+    },
+    {
+      "hosts": [
+        "blog.ganpatuniversity.ac.in"
+      ],
+      "target": "d22mbzray301u.cloudfront.net"
+    },
+    {
+      "hosts": [
+        "www.goa.ganpatuniversity.ac.in"
+      ],
+      "target": "d3sd0cqknmbs78.cloudfront.net"
+    },
+    {
+      "hosts": [
+        "delivery.ganpatuniversity.ac.in"
+      ],
+      "target": "eapi.sslind.netcorecloud.net"
+    },
+    {
+      "hosts": [
+        "gams.ganpatuniversity.ac.in",
+        "library.ganpatuniversity.ac.in",
+        "ncsp.ganpatuniversity.ac.in",
+        "www.library.ganpatuniversity.ac.in"
+      ],
+      "target": "ec2-35-154-251-128.ap-south-1.compute.amazonaws.com"
+    },
+    {
+      "hosts": [
+        "skill.ganpatuniversity.ac.in"
+      ],
+      "target": "exam.thinkexam.in"
+    },
+    {
+      "hosts": [
+        "admission.ganpatuniversity.ac.in"
+      ],
+      "target": "ganpatuni.nopaperforms.com"
+    },
+    {
+      "hosts": [
+        "admissiongoa.ganpatuniversity.ac.in"
+      ],
+      "target": "ganpatuniversity-6743.in6.nopaperforms.com"
+    },
+    {
+      "hosts": [
+        "calendar.ganpatuniversity.ac.in",
+        "docs.ganpatuniversity.ac.in",
+        "groups.ganpatuniversity.ac.in",
+        "mail.ganpatuniversity.ac.in",
+        "sites.ganpatuniversity.ac.in"
+      ],
+      "target": "ghs.google.com"
+    },
+    {
+      "hosts": [
+        "portal.ganpatuniversity.ac.in"
+      ],
+      "target": "odoo-guni-beyond-guni.odoo.com"
+    },
+    {
+      "hosts": [
+        "admissiongoa.ganpatuniversity.ac.in"
+      ],
+      "target": "prod-frontend-in6-lb5-1963570838.ap-south-1.elb.amazonaws.com"
+    },
+    {
+      "hosts": [
+        "admission.ganpatuniversity.ac.in"
+      ],
+      "target": "prodvpc-web-lb4-593721465.ap-south-1.elb.amazonaws.com"
+    },
+    {
+      "hosts": [
+        "enrol.ganpatuniversity.ac.in",
+        "join.ganpatuniversity.ac.in"
+      ],
+      "target": "secure.pageserve.co"
+    }
+  ],
+  "ips": [
+    {
+      "cdn_type": "waf",
+      "hosts": [
+        "enrol.ganpatuniversity.ac.in",
+        "join.ganpatuniversity.ac.in"
+      ],
+      "ip": "104.18.38.43",
+      "provider": "cloudflare"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "delivery.ganpatuniversity.ac.in"
+      ],
+      "ip": "107.178.250.77",
+      "provider": "google"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "www.ganpatuniversity.ac.in"
+      ],
+      "ip": "108.158.46.3",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "www.ganpatuniversity.ac.in"
+      ],
+      "ip": "108.158.46.42",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "www.ganpatuniversity.ac.in"
+      ],
+      "ip": "108.158.46.75",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "www.ganpatuniversity.ac.in"
+      ],
+      "ip": "108.158.46.96",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "ganpatuniversity.ac.in",
+        "international.ganpatuniversity.ac.in",
+        "study.ganpatuniversity.ac.in"
+      ],
+      "ip": "108.159.91.118",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "ganpatuniversity.ac.in",
+        "international.ganpatuniversity.ac.in",
+        "study.ganpatuniversity.ac.in"
+      ],
+      "ip": "108.159.91.123",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "ganpatuniversity.ac.in",
+        "international.ganpatuniversity.ac.in",
+        "study.ganpatuniversity.ac.in"
+      ],
+      "ip": "108.159.91.35",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "ganpatuniversity.ac.in",
+        "international.ganpatuniversity.ac.in",
+        "study.ganpatuniversity.ac.in"
+      ],
+      "ip": "108.159.91.59",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "admissiongoa.ganpatuniversity.ac.in"
+      ],
+      "ip": "13.201.213.101",
+      "provider": "aws"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "admissiongoa.ganpatuniversity.ac.in"
+      ],
+      "ip": "13.207.218.154",
+      "provider": "aws"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "betaict.ganpatuniversity.ac.in",
+        "betaion.ganpatuniversity.ac.in",
+        "betauvpce.ganpatuniversity.ac.in"
+      ],
+      "ip": "13.232.181.30",
+      "provider": "aws"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "admissiongoa.ganpatuniversity.ac.in"
+      ],
+      "ip": "13.233.202.159",
+      "provider": "aws"
+    },
+    {
+      "cdn_type": "",
+      "hosts": [
+        "host.ganpatuniversity.ac.in"
+      ],
+      "ip": "135.125.243.194",
+      "provider": ""
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "groups.ganpatuniversity.ac.in"
+      ],
+      "ip": "142.251.106.121",
+      "provider": "google"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "calendar.ganpatuniversity.ac.in"
+      ],
+      "ip": "142.251.175.121",
+      "provider": "google"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "admission.ganpatuniversity.ac.in"
+      ],
+      "ip": "15.252.32.78",
+      "provider": "aws"
+    },
+    {
+      "cdn_type": "",
+      "hosts": [
+        "gsc2020.ganpatuniversity.ac.in",
+        "ujr.ganpatuniversity.ac.in"
+      ],
+      "ip": "161.97.93.107",
+      "provider": ""
+    },
+    {
+      "cdn_type": "waf",
+      "hosts": [
+        "enrol.ganpatuniversity.ac.in",
+        "join.ganpatuniversity.ac.in"
+      ],
+      "ip": "172.64.149.213",
+      "provider": "cloudflare"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "blog.ganpatuniversity.ac.in"
+      ],
+      "ip": "18.161.125.109",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "blog.ganpatuniversity.ac.in"
+      ],
+      "ip": "18.161.125.116",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "blog.ganpatuniversity.ac.in"
+      ],
+      "ip": "18.161.125.27",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "blog.ganpatuniversity.ac.in"
+      ],
+      "ip": "18.161.125.8",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "convocation.ganpatuniversity.ac.in"
+      ],
+      "ip": "18.66.57.129",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "convocation.ganpatuniversity.ac.in"
+      ],
+      "ip": "18.66.57.42",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "convocation.ganpatuniversity.ac.in"
+      ],
+      "ip": "18.66.57.45",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "convocation.ganpatuniversity.ac.in"
+      ],
+      "ip": "18.66.57.49",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "docs.ganpatuniversity.ac.in"
+      ],
+      "ip": "192.178.174.121",
+      "provider": "google"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "sites.ganpatuniversity.ac.in"
+      ],
+      "ip": "192.178.211.121",
+      "provider": "google"
+    },
+    {
+      "cdn_type": "",
+      "hosts": [
+        "icrfcs.ganpatuniversity.ac.in",
+        "inquiry.ganpatuniversity.ac.in",
+        "www.icrfcs.ganpatuniversity.ac.in"
+      ],
+      "ip": "195.201.60.111",
+      "provider": ""
+    },
+    {
+      "cdn_type": "",
+      "hosts": [
+        "idp.ganpatuniversity.ac.in"
+      ],
+      "ip": "202.131.113.178",
+      "provider": ""
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "dev-api-goa.ganpatuniversity.ac.in",
+        "dev-goa-admin.ganpatuniversity.ac.in",
+        "dev-goa.ganpatuniversity.ac.in"
+      ],
+      "ip": "3.6.153.194",
+      "provider": "aws"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "skill.ganpatuniversity.ac.in"
+      ],
+      "ip": "34.111.248.157",
+      "provider": "google"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "portal.ganpatuniversity.ac.in"
+      ],
+      "ip": "34.166.72.251",
+      "provider": "google"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "admission.ganpatuniversity.ac.in"
+      ],
+      "ip": "35.154.18.53",
+      "provider": "aws"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "gams.ganpatuniversity.ac.in",
+        "library.ganpatuniversity.ac.in",
+        "ncsp.ganpatuniversity.ac.in",
+        "support.ganpatuniversity.ac.in",
+        "www.library.ganpatuniversity.ac.in"
+      ],
+      "ip": "35.154.251.128",
+      "provider": "aws"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "adm.ganpatuniversity.ac.in",
+        "demo-erp.ganpatuniversity.ac.in",
+        "erp.ganpatuniversity.ac.in",
+        "esat.ganpatuniversity.ac.in",
+        "event.ganpatuniversity.ac.in",
+        "npf.ganpatuniversity.ac.in",
+        "result.ganpatuniversity.ac.in"
+      ],
+      "ip": "52.172.10.250",
+      "provider": "azure"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "newbeta.ganpatuniversity.ac.in",
+        "newict.ganpatuniversity.ac.in"
+      ],
+      "ip": "52.237.72.57",
+      "provider": "azure"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "alumni.ganpatuniversity.ac.in"
+      ],
+      "ip": "52.74.41.140",
+      "provider": "aws"
+    },
+    {
+      "cdn_type": "cloud",
+      "hosts": [
+        "admission.ganpatuniversity.ac.in"
+      ],
+      "ip": "65.1.119.25",
+      "provider": "aws"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "ict.ganpatuniversity.ac.in"
+      ],
+      "ip": "65.9.168.125",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "ict.ganpatuniversity.ac.in"
+      ],
+      "ip": "65.9.168.33",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "ict.ganpatuniversity.ac.in"
+      ],
+      "ip": "65.9.168.44",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "ict.ganpatuniversity.ac.in"
+      ],
+      "ip": "65.9.168.61",
+      "provider": "cloudfront"
+    },
+    {
+      "cdn_type": "cdn",
+      "hosts": [
+        "mail.ganpatuniversity.ac.in"
+      ],
+      "ip": "74.125.200.121",
+      "provider": "google"
+    },
+    {
+      "cdn_type": "",
+      "hosts": [
+        "cce.ganpatuniversity.ac.in"
+      ],
+      "ip": "74.208.34.142",
+      "provider": ""
+    }
+  ],
+  "schema": 1
+}

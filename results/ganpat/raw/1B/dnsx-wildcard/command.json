@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "dnsx",
+    "-l",
+    "/mnt/tool/Vision/Project-Vision/results/ganpat/raw/1B/dnsx-wildcard/input.txt",
+    "-a",
+    "-cname",
+    "-resp",
+    "-duc",
+    "-j",
+    "-t",
+    "10",
+    "-rl",
+    "20",
+    "-retry",
+    "2"
+  ],
+  "finished_at": "2026-12-12T15:53:11+05:30",
+  "returncode": 0,
+  "seconds": 0.43,
+  "status": "completed",
+  "tool": "dnsx-wildcard"
+}

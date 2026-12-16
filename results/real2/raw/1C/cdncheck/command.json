@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "cdncheck",
+    "-resp",
+    "-silent"
+  ],
+  "finished_at": "2026-12-12T14:22:39+05:30",
+  "returncode": 0,
+  "seconds": 1.79,
+  "status": "completed",
+  "tool": "cdncheck"
+}

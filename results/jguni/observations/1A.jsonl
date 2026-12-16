@@ -1,0 +1,3 @@
+{"host": "autoconfig.jguni.edu.in", "kind": "hostname", "source": "certspotter,subfinder,virustotal", "status": "in_scope"}
+{"host": "jguni.edu.in", "kind": "hostname", "source": "certspotter,virustotal", "status": "in_scope"}
+{"host": "www.jguni.edu.in", "kind": "hostname", "source": "certspotter,subfinder,virustotal", "status": "in_scope"}

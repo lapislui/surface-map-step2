@@ -1,0 +1,2061 @@
+[
+  {
+    "data": [
+      {
+        "attributes": {
+          "categories": {},
+          "creation_date": 1769686506,
+          "expiration_date": 1927452906,
+          "first_seen_date": 1782960435,
+          "jarm": "27d40d40d00040d1dc42d43d00041d6183ff1bfae51ebd88d70384363d525c",
+          "last_analysis_date": 1797032632,
+          "last_analysis_results": {
+            "0xSI_f33d": {
+              "category": "undetected",
+              "engine_name": "0xSI_f33d",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "ADMINUSLabs": {
+              "category": "harmless",
+              "engine_name": "ADMINUSLabs",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "AILabs (MONITORAPP)": {
+              "category": "harmless",
+              "engine_name": "AILabs (MONITORAPP)",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Abusix": {
+              "category": "harmless",
+              "engine_name": "Abusix",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Acronis": {
+              "category": "harmless",
+              "engine_name": "Acronis",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "AlienVault": {
+              "category": "harmless",
+              "engine_name": "AlienVault",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "AlphaSOC": {
+              "category": "undetected",
+              "engine_name": "AlphaSOC",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Antiy-AVL": {
+              "category": "harmless",
+              "engine_name": "Antiy-AVL",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ArcSight Threat Intelligence": {
+              "category": "undetected",
+              "engine_name": "ArcSight Threat Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "AutoShun": {
+              "category": "undetected",
+              "engine_name": "AutoShun",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Axur": {
+              "category": "undetected",
+              "engine_name": "Axur",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Bfore.Ai PreCrime": {
+              "category": "undetected",
+              "engine_name": "Bfore.Ai PreCrime",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "BitDefender": {
+              "category": "harmless",
+              "engine_name": "BitDefender",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Bkav": {
+              "category": "undetected",
+              "engine_name": "Bkav",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Blueliv": {
+              "category": "harmless",
+              "engine_name": "Blueliv",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "CINS Army": {
+              "category": "harmless",
+              "engine_name": "CINS Army",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "CMC Threat Intelligence": {
+              "category": "undetected",
+              "engine_name": "CMC Threat Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "CRDF": {
+              "category": "harmless",
+              "engine_name": "CRDF",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "CSIS Security Group": {
+              "category": "undetected",
+              "engine_name": "CSIS Security Group",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "CTX AI": {
+              "category": "harmless",
+              "engine_name": "CTX AI",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Certego": {
+              "category": "harmless",
+              "engine_name": "Certego",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ChainPatrol": {
+              "category": "undetected",
+              "engine_name": "ChainPatrol",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Chong Lua Dao": {
+              "category": "harmless",
+              "engine_name": "Chong Lua Dao",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Criminal IP": {
+              "category": "undetected",
+              "engine_name": "Criminal IP",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "CyRadar": {
+              "category": "harmless",
+              "engine_name": "CyRadar",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Cyan": {
+              "category": "undetected",
+              "engine_name": "Cyan",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Cyble": {
+              "category": "harmless",
+              "engine_name": "Cyble",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "DNS8": {
+              "category": "undetected",
+              "engine_name": "DNS8",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Dr.Web": {
+              "category": "harmless",
+              "engine_name": "Dr.Web",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ESET": {
+              "category": "harmless",
+              "engine_name": "ESET",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ESTsecurity": {
+              "category": "harmless",
+              "engine_name": "ESTsecurity",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "EmergingThreats": {
+              "category": "harmless",
+              "engine_name": "EmergingThreats",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Emsisoft": {
+              "category": "harmless",
+              "engine_name": "Emsisoft",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Ermes": {
+              "category": "undetected",
+              "engine_name": "Ermes",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Forcepoint ThreatSeeker": {
+              "category": "harmless",
+              "engine_name": "Forcepoint ThreatSeeker",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Fortinet": {
+              "category": "harmless",
+              "engine_name": "Fortinet",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Fortra": {
+              "category": "undetected",
+              "engine_name": "Fortra",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "G-Data": {
+              "category": "harmless",
+              "engine_name": "G-Data",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "GCP Abuse Intelligence": {
+              "category": "undetected",
+              "engine_name": "GCP Abuse Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Google Safe Browsing": {
+              "category": "harmless",
+              "engine_name": "Google Safe Browsing",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "GreenSnow": {
+              "category": "harmless",
+              "engine_name": "GreenSnow",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "GreyNoise": {
+              "category": "undetected",
+              "engine_name": "GreyNoise",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Gridinsoft": {
+              "category": "undetected",
+              "engine_name": "Gridinsoft",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Guardpot": {
+              "category": "undetected",
+              "engine_name": "Guardpot",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Heimdal Security": {
+              "category": "harmless",
+              "engine_name": "Heimdal Security",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Hunt.io Intelligence": {
+              "category": "undetected",
+              "engine_name": "Hunt.io Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "IPsum": {
+              "category": "harmless",
+              "engine_name": "IPsum",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Juniper Networks": {
+              "category": "harmless",
+              "engine_name": "Juniper Networks",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Kaspersky": {
+              "category": "harmless",
+              "engine_name": "Kaspersky",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "LevelBlue": {
+              "category": "undetected",
+              "engine_name": "LevelBlue",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Lionic": {
+              "category": "harmless",
+              "engine_name": "Lionic",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Lumu": {
+              "category": "undetected",
+              "engine_name": "Lumu",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "MalwarePatrol": {
+              "category": "harmless",
+              "engine_name": "MalwarePatrol",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "MalwareURL": {
+              "category": "undetected",
+              "engine_name": "MalwareURL",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Malwared": {
+              "category": "harmless",
+              "engine_name": "Malwared",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Mimecast": {
+              "category": "undetected",
+              "engine_name": "Mimecast",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Netcraft": {
+              "category": "harmless",
+              "engine_name": "Netcraft",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "OpenPhish": {
+              "category": "harmless",
+              "engine_name": "OpenPhish",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Orcapot": {
+              "category": "undetected",
+              "engine_name": "Orcapot",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "PREBYTES": {
+              "category": "harmless",
+              "engine_name": "PREBYTES",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "PhishFort": {
+              "category": "undetected",
+              "engine_name": "PhishFort",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Phishing Database": {
+              "category": "harmless",
+              "engine_name": "Phishing Database",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Phishtank": {
+              "category": "harmless",
+              "engine_name": "Phishtank",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "PrecisionSec": {
+              "category": "undetected",
+              "engine_name": "PrecisionSec",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Quick Heal": {
+              "category": "harmless",
+              "engine_name": "Quick Heal",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Quttera": {
+              "category": "harmless",
+              "engine_name": "Quttera",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "SCUMWARE.org": {
+              "category": "harmless",
+              "engine_name": "SCUMWARE.org",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "SOCRadar": {
+              "category": "undetected",
+              "engine_name": "SOCRadar",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "SafeToOpen": {
+              "category": "undetected",
+              "engine_name": "SafeToOpen",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Sansec eComscan": {
+              "category": "undetected",
+              "engine_name": "Sansec eComscan",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Scantitan": {
+              "category": "harmless",
+              "engine_name": "Scantitan",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Seclookup": {
+              "category": "harmless",
+              "engine_name": "Seclookup",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "SecureBrain": {
+              "category": "undetected",
+              "engine_name": "SecureBrain",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Snort IP sample list": {
+              "category": "undetected",
+              "engine_name": "Snort IP sample list",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Sophos": {
+              "category": "harmless",
+              "engine_name": "Sophos",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "StopForumSpam": {
+              "category": "harmless",
+              "engine_name": "StopForumSpam",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Sucuri SiteCheck": {
+              "category": "harmless",
+              "engine_name": "Sucuri SiteCheck",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Synthient": {
+              "category": "undetected",
+              "engine_name": "Synthient",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "ThreatHive": {
+              "category": "harmless",
+              "engine_name": "ThreatHive",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "URLQuery": {
+              "category": "undetected",
+              "engine_name": "URLQuery",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "URLhaus": {
+              "category": "harmless",
+              "engine_name": "URLhaus",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "VIPRE": {
+              "category": "undetected",
+              "engine_name": "VIPRE",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "VX Vault": {
+              "category": "harmless",
+              "engine_name": "VX Vault",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Viettel Threat Intelligence": {
+              "category": "harmless",
+              "engine_name": "Viettel Threat Intelligence",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ViriBack": {
+              "category": "harmless",
+              "engine_name": "ViriBack",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Webroot": {
+              "category": "harmless",
+              "engine_name": "Webroot",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Xcitium Verdict Cloud": {
+              "category": "harmless",
+              "engine_name": "Xcitium Verdict Cloud",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Yandex Safebrowsing": {
+              "category": "harmless",
+              "engine_name": "Yandex Safebrowsing",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ZeroCERT": {
+              "category": "harmless",
+              "engine_name": "ZeroCERT",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ZeroFox": {
+              "category": "undetected",
+              "engine_name": "ZeroFox",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "alphaMountain.ai": {
+              "category": "undetected",
+              "engine_name": "alphaMountain.ai",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "desenmascara.me": {
+              "category": "harmless",
+              "engine_name": "desenmascara.me",
+              "method": "blacklist",
+              "result": "clean"
+            }
+          },
+          "last_analysis_stats": {
+            "harmless": 55,
+            "malicious": 0,
+            "suspicious": 0,
+            "timeout": 0,
+            "undetected": 37
+          },
+          "last_dns_records": [
+            {
+              "ttl": 300,
+              "type": "AAAA",
+              "value": "2606:4700:3037::ac43:8dd7"
+            },
+            {
+              "ttl": 300,
+              "type": "A",
+              "value": "172.67.141.215"
+            },
+            {
+              "ttl": 300,
+              "type": "AAAA",
+              "value": "2606:4700:3037::6815:1b52"
+            },
+            {
+              "ttl": 300,
+              "type": "A",
+              "value": "104.21.27.82"
+            }
+          ],
+          "last_dns_records_date": 1797033342,
+          "last_https_certificate": {
+            "cert_signature": {
+              "signature": "3045022100d6e689d96f9cbdf72f38e51e323f77123f405b23b70ad53c10af830d989fc2eb022028058403c4c29d79736458ca05bb6fab22561ef11c40ea0c25f30bb3ec9e134f",
+              "signature_algorithm": "1.2.840.10045.4.3.2"
+            },
+            "extensions": {
+              "1.3.6.1.4.1.11129.2.4.2": "0481fb00f90077004c63dc98e59c1dab88f61e8a3ddeae8fab44a3377b5f9b94",
+              "CA": false,
+              "authority_key_identifier": {
+                "keyid": "9077923567c4ffa8cca9e67bd980797bcc93f938"
+              },
+              "ca_information_access": {
+                "CA Issuers": "http://i.pki.goog/we1.crt"
+              },
+              "certificate_policies": [
+                "2.23.140.1.2.1"
+              ],
+              "crl_distribution_points": [
+                "http://c.pki.goog/we1/5GAziNdCjNE.crl"
+              ],
+              "extended_key_usage": [
+                "serverAuth"
+              ],
+              "key_usage": [
+                "digitalSignature"
+              ],
+              "subject_alternative_name": [
+                "jguni.edu.in",
+                "*.jguni.edu.in"
+              ],
+              "subject_key_identifier": "969a525b29d4759218facd3f5664c278e21f9007"
+            },
+            "issuer": {
+              "C": "US",
+              "CN": "WE1",
+              "O": "Google Trust Services"
+            },
+            "public_key": {
+              "algorithm": "EC",
+              "ec": {
+                "oid": "secp256r1",
+                "pub": "3059301306072a8648ce3d020106082a8648ce3d030107034200047f8e6265fc38672aa4c92c348aca6c3b8cf2f2d1db6a7a2894301f74f64769c46812426bd7a71931e1e8fa9fa4d597845adde99bbd7c3911e01d7538b316c4e7"
+              }
+            },
+            "serial_number": "8240b0e96d37ac14134ba32f61513599",
+            "size": 908,
+            "subject": {
+              "CN": "jguni.edu.in"
+            },
+            "thumbprint": "df98feb4b5139a468facec3a0c99df1a47e05529",
+            "thumbprint_sha256": "162f194489d5c1d9c7753ed5ae3160f737eedcde178f6de7381784d9d1a24e6c",
+            "validity": {
+              "not_after": "2027-03-08 21:37:23",
+              "not_before": "2026-12-08 20:37:37"
+            },
+            "version": "V3"
+          },
+          "last_https_certificate_date": 1797033342,
+          "last_modification_date": 1797039902,
+          "last_update_date": 1781413050,
+          "popularity_ranks": {},
+          "registrar": "ERNET India",
+          "reputation": 0,
+          "tags": [],
+          "tld": "edu.in",
+          "total_votes": {
+            "harmless": 0,
+            "malicious": 0
+          },
+          "whois": "Admin City: REDACTED FOR PRIVACY\nAdmin Country: REDACTED FOR PRIVACY\nAdmin Organization: REDACTED FOR PRIVACY\nAdmin Postal Code: REDACTED FOR PRIVACY\nAdmin State/Province: REDACTED FOR PRIVACY\nBilling City: REDACTED FOR PRIVACY\nBilling Country: REDACTED FOR PRIVACY\nBilling Organization: REDACTED FOR PRIVACY\nBilling Postal Code: REDACTED FOR PRIVACY\nBilling State/Province: REDACTED FOR PRIVACY\nCreation Date: 2026-01-29T11:35:06.887Z\nDNSSEC: unsigned\nDomain Name: jguni.edu.in\nDomain Status: ok https://icann.org/epp#ok\nName Server: paris.ns.cloudflare.com\nName Server: rodrigo.ns.cloudflare.com\nRegistrant City: 1f8f4166599d23ee\nRegistrant Country: IN\nRegistrant Email: f651612a2f356ad3s@\nRegistrant Fax: 1f8f4166599d23ee\nRegistrant Name: 1f8f4166599d23ee\nRegistrant Organization: 70281a882855453f\nRegistrant Phone: 1f8f4166599d23ee\nRegistrant Postal Code: 1f8f4166599d23ee\nRegistrant State/Province: 208311396288eec4\nRegistrant Street: 1f8f4166599d23ee\nRegistrar Abuse Contact Email: tejalt@eis.ernet.in\nRegistrar Abuse Contact Phone: +91.1123358248\nRegistrar IANA ID: 800068\nRegistrar URL: http://www.ernet.in\nRegistrar: ERNET India\nRegistry Admin ID: REDACTED FOR PRIVACY\nRegistry Billing ID: REDACTED FOR PRIVACY\nRegistry Domain ID: DO_5549f1df8f272bc559f77b0fedaa82f6-NIXI\nRegistry Expiry Date: 2031-01-29T11:35:06.887Z\nRegistry Registrant ID: REDACTED FOR PRIVACY\nRegistry Tech ID: REDACTED FOR PRIVACY\nTech City: REDACTED FOR PRIVACY\nTech Country: REDACTED FOR PRIVACY\nTech Organization: REDACTED FOR PRIVACY\nTech Postal Code: REDACTED FOR PRIVACY\nTech State/Province: REDACTED FOR PRIVACY\nUpdated Date: 2026-06-14T04:57:30.227Z"
+        },
+        "context_attributes": {
+          "timestamp": 1782960435
+        },
+        "id": "autoconfig.jguni.edu.in",
+        "links": {
+          "self": "https://www.virustotal.com/api/v3/domains/autoconfig.jguni.edu.in"
+        },
+        "type": "domain"
+      },
+      {
+        "attributes": {
+          "categories": {},
+          "creation_date": 1769686506,
+          "expiration_date": 1927452906,
+          "first_seen_date": 1778134678,
+          "jarm": "27d40d40d00040d1dc42d43d00041d6183ff1bfae51ebd88d70384363d525c",
+          "last_analysis_date": 1796753238,
+          "last_analysis_results": {
+            "0xSI_f33d": {
+              "category": "undetected",
+              "engine_name": "0xSI_f33d",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "ADMINUSLabs": {
+              "category": "harmless",
+              "engine_name": "ADMINUSLabs",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "AILabs (MONITORAPP)": {
+              "category": "harmless",
+              "engine_name": "AILabs (MONITORAPP)",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Abusix": {
+              "category": "harmless",
+              "engine_name": "Abusix",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Acronis": {
+              "category": "harmless",
+              "engine_name": "Acronis",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "AlienVault": {
+              "category": "harmless",
+              "engine_name": "AlienVault",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "AlphaSOC": {
+              "category": "undetected",
+              "engine_name": "AlphaSOC",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Antiy-AVL": {
+              "category": "harmless",
+              "engine_name": "Antiy-AVL",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ArcSight Threat Intelligence": {
+              "category": "undetected",
+              "engine_name": "ArcSight Threat Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "AutoShun": {
+              "category": "undetected",
+              "engine_name": "AutoShun",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Axur": {
+              "category": "undetected",
+              "engine_name": "Axur",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Bfore.Ai PreCrime": {
+              "category": "undetected",
+              "engine_name": "Bfore.Ai PreCrime",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "BitDefender": {
+              "category": "harmless",
+              "engine_name": "BitDefender",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Bkav": {
+              "category": "undetected",
+              "engine_name": "Bkav",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Blueliv": {
+              "category": "harmless",
+              "engine_name": "Blueliv",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "CINS Army": {
+              "category": "harmless",
+              "engine_name": "CINS Army",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "CMC Threat Intelligence": {
+              "category": "undetected",
+              "engine_name": "CMC Threat Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "CRDF": {
+              "category": "harmless",
+              "engine_name": "CRDF",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "CSIS Security Group": {
+              "category": "undetected",
+              "engine_name": "CSIS Security Group",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "CTX AI": {
+              "category": "harmless",
+              "engine_name": "CTX AI",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Certego": {
+              "category": "harmless",
+              "engine_name": "Certego",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ChainPatrol": {
+              "category": "undetected",
+              "engine_name": "ChainPatrol",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Chong Lua Dao": {
+              "category": "harmless",
+              "engine_name": "Chong Lua Dao",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Criminal IP": {
+              "category": "undetected",
+              "engine_name": "Criminal IP",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "CyRadar": {
+              "category": "harmless",
+              "engine_name": "CyRadar",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Cyan": {
+              "category": "undetected",
+              "engine_name": "Cyan",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Cyble": {
+              "category": "harmless",
+              "engine_name": "Cyble",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "DNS8": {
+              "category": "undetected",
+              "engine_name": "DNS8",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Dr.Web": {
+              "category": "harmless",
+              "engine_name": "Dr.Web",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ESET": {
+              "category": "harmless",
+              "engine_name": "ESET",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ESTsecurity": {
+              "category": "harmless",
+              "engine_name": "ESTsecurity",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "EmergingThreats": {
+              "category": "harmless",
+              "engine_name": "EmergingThreats",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Emsisoft": {
+              "category": "harmless",
+              "engine_name": "Emsisoft",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Ermes": {
+              "category": "undetected",
+              "engine_name": "Ermes",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Forcepoint ThreatSeeker": {
+              "category": "harmless",
+              "engine_name": "Forcepoint ThreatSeeker",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Fortinet": {
+              "category": "harmless",
+              "engine_name": "Fortinet",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Fortra": {
+              "category": "undetected",
+              "engine_name": "Fortra",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "G-Data": {
+              "category": "harmless",
+              "engine_name": "G-Data",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "GCP Abuse Intelligence": {
+              "category": "undetected",
+              "engine_name": "GCP Abuse Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Google Safe Browsing": {
+              "category": "harmless",
+              "engine_name": "Google Safe Browsing",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "GreenSnow": {
+              "category": "harmless",
+              "engine_name": "GreenSnow",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "GreyNoise": {
+              "category": "undetected",
+              "engine_name": "GreyNoise",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Gridinsoft": {
+              "category": "undetected",
+              "engine_name": "Gridinsoft",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Guardpot": {
+              "category": "undetected",
+              "engine_name": "Guardpot",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Heimdal Security": {
+              "category": "harmless",
+              "engine_name": "Heimdal Security",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Hunt.io Intelligence": {
+              "category": "undetected",
+              "engine_name": "Hunt.io Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "IPsum": {
+              "category": "harmless",
+              "engine_name": "IPsum",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Juniper Networks": {
+              "category": "harmless",
+              "engine_name": "Juniper Networks",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Kaspersky": {
+              "category": "harmless",
+              "engine_name": "Kaspersky",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "LevelBlue": {
+              "category": "undetected",
+              "engine_name": "LevelBlue",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Lionic": {
+              "category": "harmless",
+              "engine_name": "Lionic",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Lumu": {
+              "category": "undetected",
+              "engine_name": "Lumu",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "MalwarePatrol": {
+              "category": "harmless",
+              "engine_name": "MalwarePatrol",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "MalwareURL": {
+              "category": "undetected",
+              "engine_name": "MalwareURL",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Malwared": {
+              "category": "harmless",
+              "engine_name": "Malwared",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Mimecast": {
+              "category": "undetected",
+              "engine_name": "Mimecast",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Netcraft": {
+              "category": "harmless",
+              "engine_name": "Netcraft",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "OpenPhish": {
+              "category": "harmless",
+              "engine_name": "OpenPhish",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Orcapot": {
+              "category": "undetected",
+              "engine_name": "Orcapot",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "PREBYTES": {
+              "category": "harmless",
+              "engine_name": "PREBYTES",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "PhishFort": {
+              "category": "undetected",
+              "engine_name": "PhishFort",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Phishing Database": {
+              "category": "harmless",
+              "engine_name": "Phishing Database",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Phishtank": {
+              "category": "harmless",
+              "engine_name": "Phishtank",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "PrecisionSec": {
+              "category": "undetected",
+              "engine_name": "PrecisionSec",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Quick Heal": {
+              "category": "harmless",
+              "engine_name": "Quick Heal",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Quttera": {
+              "category": "harmless",
+              "engine_name": "Quttera",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "SCUMWARE.org": {
+              "category": "harmless",
+              "engine_name": "SCUMWARE.org",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "SOCRadar": {
+              "category": "undetected",
+              "engine_name": "SOCRadar",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "SafeToOpen": {
+              "category": "undetected",
+              "engine_name": "SafeToOpen",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Sansec eComscan": {
+              "category": "undetected",
+              "engine_name": "Sansec eComscan",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Scantitan": {
+              "category": "harmless",
+              "engine_name": "Scantitan",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Seclookup": {
+              "category": "harmless",
+              "engine_name": "Seclookup",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "SecureBrain": {
+              "category": "undetected",
+              "engine_name": "SecureBrain",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Snort IP sample list": {
+              "category": "undetected",
+              "engine_name": "Snort IP sample list",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Sophos": {
+              "category": "harmless",
+              "engine_name": "Sophos",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "StopForumSpam": {
+              "category": "harmless",
+              "engine_name": "StopForumSpam",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Sucuri SiteCheck": {
+              "category": "harmless",
+              "engine_name": "Sucuri SiteCheck",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Synthient": {
+              "category": "undetected",
+              "engine_name": "Synthient",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "ThreatHive": {
+              "category": "harmless",
+              "engine_name": "ThreatHive",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "URLQuery": {
+              "category": "undetected",
+              "engine_name": "URLQuery",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "URLhaus": {
+              "category": "harmless",
+              "engine_name": "URLhaus",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "VIPRE": {
+              "category": "undetected",
+              "engine_name": "VIPRE",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "VX Vault": {
+              "category": "harmless",
+              "engine_name": "VX Vault",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Viettel Threat Intelligence": {
+              "category": "harmless",
+              "engine_name": "Viettel Threat Intelligence",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ViriBack": {
+              "category": "harmless",
+              "engine_name": "ViriBack",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Webroot": {
+              "category": "harmless",
+              "engine_name": "Webroot",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Xcitium Verdict Cloud": {
+              "category": "harmless",
+              "engine_name": "Xcitium Verdict Cloud",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Yandex Safebrowsing": {
+              "category": "harmless",
+              "engine_name": "Yandex Safebrowsing",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ZeroCERT": {
+              "category": "harmless",
+              "engine_name": "ZeroCERT",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ZeroFox": {
+              "category": "undetected",
+              "engine_name": "ZeroFox",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "alphaMountain.ai": {
+              "category": "undetected",
+              "engine_name": "alphaMountain.ai",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "desenmascara.me": {
+              "category": "harmless",
+              "engine_name": "desenmascara.me",
+              "method": "blacklist",
+              "result": "clean"
+            }
+          },
+          "last_analysis_stats": {
+            "harmless": 55,
+            "malicious": 0,
+            "suspicious": 0,
+            "timeout": 0,
+            "undetected": 37
+          },
+          "last_dns_records": [
+            {
+              "ttl": 300,
+              "type": "A",
+              "value": "104.21.27.82"
+            },
+            {
+              "ttl": 300,
+              "type": "AAAA",
+              "value": "2606:4700:3037::6815:1b52"
+            },
+            {
+              "expire": 604800,
+              "minimum": 1800,
+              "refresh": 10000,
+              "retry": 2400,
+              "rname": "dns.cloudflare.com",
+              "serial": 2422235833,
+              "ttl": 1800,
+              "type": "SOA",
+              "value": "paris.ns.cloudflare.com"
+            },
+            {
+              "priority": 0,
+              "ttl": 300,
+              "type": "MX",
+              "value": "_dc-mx.395bea9546af.jguni.edu.in"
+            },
+            {
+              "ttl": 21600,
+              "type": "NS",
+              "value": "paris.ns.cloudflare.com"
+            },
+            {
+              "ttl": 300,
+              "type": "A",
+              "value": "172.67.141.215"
+            },
+            {
+              "ttl": 300,
+              "type": "TXT",
+              "value": "v=spf1 ip4:69.46.28.218 include:spf-c.mailbaby.net +a +mx ~all"
+            },
+            {
+              "ttl": 21600,
+              "type": "NS",
+              "value": "rodrigo.ns.cloudflare.com"
+            },
+            {
+              "ttl": 300,
+              "type": "AAAA",
+              "value": "2606:4700:3037::ac43:8dd7"
+            }
+          ],
+          "last_dns_records_date": 1796753969,
+          "last_https_certificate": {
+            "cert_signature": {
+              "signature": "304502201d939f5520934d29e50c6fb9c854b1d4aa4ea37fbd7f77374aac046a2afe446c0221009627f73cc75151ba4a69d2b5b8557e7756d8c75ee4b3a42f20e0442c7290f4d1",
+              "signature_algorithm": "1.2.840.10045.4.3.2"
+            },
+            "extensions": {
+              "1.3.6.1.4.1.11129.2.4.2": "0481fb00f90077004c63dc98e59c1dab88f61e8a3ddeae8fab44a3377b5f9b94",
+              "CA": false,
+              "authority_key_identifier": {
+                "keyid": "9077923567c4ffa8cca9e67bd980797bcc93f938"
+              },
+              "ca_information_access": {
+                "CA Issuers": "http://i.pki.goog/we1.crt"
+              },
+              "certificate_policies": [
+                "2.23.140.1.2.1"
+              ],
+              "crl_distribution_points": [
+                "http://c.pki.goog/we1/mNQX88VLf1w.crl"
+              ],
+              "extended_key_usage": [
+                "serverAuth"
+              ],
+              "key_usage": [
+                "digitalSignature"
+              ],
+              "subject_alternative_name": [
+                "jguni.edu.in",
+                "*.jguni.edu.in"
+              ],
+              "subject_key_identifier": "e91626e17f2e7a7e836060e4d78e54955f76ac9b"
+            },
+            "issuer": {
+              "C": "US",
+              "CN": "WE1",
+              "O": "Google Trust Services"
+            },
+            "public_key": {
+              "algorithm": "EC",
+              "ec": {
+                "oid": "secp256r1",
+                "pub": "3059301306072a8648ce3d020106082a8648ce3d030107034200045ab17ee990596fa84e6e0440c483161423aa61be83571e5c277c1676b027c4e13d1df4d70d845762c5998ce3c475ead40b8765a59b15eccfe20725a6e4cea68f"
+              }
+            },
+            "serial_number": "d2579ce05b91f52313878c8333b169cc",
+            "size": 908,
+            "subject": {
+              "CN": "jguni.edu.in"
+            },
+            "thumbprint": "892d015ce063a08dd39a63c46345dd96505b4687",
+            "thumbprint_sha256": "a4d2d6bba028e1cbbf20021ebd04c67ff5cb7b0e3a305dd9e1d1d5c7953794b7",
+            "validity": {
+              "not_after": "2027-03-08 17:13:39",
+              "not_before": "2026-12-08 16:15:18"
+            },
+            "version": "V3"
+          },
+          "last_https_certificate_date": 1796753969,
+          "last_modification_date": 1796769862,
+          "last_update_date": 1781413050,
+          "popularity_ranks": {},
+          "registrar": "ERNET India",
+          "reputation": 0,
+          "tags": [],
+          "tld": "edu.in",
+          "total_votes": {
+            "harmless": 0,
+            "malicious": 0
+          },
+          "whois": "Admin City: REDACTED FOR PRIVACY\nAdmin Country: REDACTED FOR PRIVACY\nAdmin Organization: REDACTED FOR PRIVACY\nAdmin Postal Code: REDACTED FOR PRIVACY\nAdmin State/Province: REDACTED FOR PRIVACY\nBilling City: REDACTED FOR PRIVACY\nBilling Country: REDACTED FOR PRIVACY\nBilling Organization: REDACTED FOR PRIVACY\nBilling Postal Code: REDACTED FOR PRIVACY\nBilling State/Province: REDACTED FOR PRIVACY\nCreation Date: 2026-01-29T11:35:06.887Z\nDNSSEC: unsigned\nDomain Name: jguni.edu.in\nDomain Status: ok https://icann.org/epp#ok\nName Server: paris.ns.cloudflare.com\nName Server: rodrigo.ns.cloudflare.com\nRegistrant City: 1f8f4166599d23ee\nRegistrant Country: IN\nRegistrant Email: f651612a2f356ad3s@\nRegistrant Fax: 1f8f4166599d23ee\nRegistrant Name: 1f8f4166599d23ee\nRegistrant Organization: 70281a882855453f\nRegistrant Phone: 1f8f4166599d23ee\nRegistrant Postal Code: 1f8f4166599d23ee\nRegistrant State/Province: 208311396288eec4\nRegistrant Street: 1f8f4166599d23ee\nRegistrar Abuse Contact Email: tejalt@eis.ernet.in\nRegistrar Abuse Contact Phone: +91.1123358248\nRegistrar IANA ID: 800068\nRegistrar URL: http://www.ernet.in\nRegistrar: ERNET India\nRegistry Admin ID: REDACTED FOR PRIVACY\nRegistry Billing ID: REDACTED FOR PRIVACY\nRegistry Domain ID: DO_5549f1df8f272bc559f77b0fedaa82f6-NIXI\nRegistry Expiry Date: 2031-01-29T11:35:06.887Z\nRegistry Registrant ID: REDACTED FOR PRIVACY\nRegistry Tech ID: REDACTED FOR PRIVACY\nTech City: REDACTED FOR PRIVACY\nTech Country: REDACTED FOR PRIVACY\nTech Organization: REDACTED FOR PRIVACY\nTech Postal Code: REDACTED FOR PRIVACY\nTech State/Province: REDACTED FOR PRIVACY\nUpdated Date: 2026-06-14T04:57:30.227Z",
+          "whois_date": 1794315793
+        },
+        "context_attributes": {
+          "timestamp": 1779930579
+        },
+        "id": "jguni.edu.in",
+        "links": {
+          "self": "https://www.virustotal.com/api/v3/domains/jguni.edu.in"
+        },
+        "type": "domain"
+      },
+      {
+        "attributes": {
+          "categories": {},
+          "creation_date": 1769686506,
+          "expiration_date": 1927452906,
+          "first_seen_date": 1778134678,
+          "jarm": "27d40d40d00040d1dc42d43d00041d6183ff1bfae51ebd88d70384363d525c",
+          "last_analysis_date": 1788238983,
+          "last_analysis_results": {
+            "0xSI_f33d": {
+              "category": "undetected",
+              "engine_name": "0xSI_f33d",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "ADMINUSLabs": {
+              "category": "harmless",
+              "engine_name": "ADMINUSLabs",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "AILabs (MONITORAPP)": {
+              "category": "harmless",
+              "engine_name": "AILabs (MONITORAPP)",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Abusix": {
+              "category": "harmless",
+              "engine_name": "Abusix",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Acronis": {
+              "category": "harmless",
+              "engine_name": "Acronis",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "AlienVault": {
+              "category": "harmless",
+              "engine_name": "AlienVault",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "AlphaSOC": {
+              "category": "undetected",
+              "engine_name": "AlphaSOC",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Antiy-AVL": {
+              "category": "harmless",
+              "engine_name": "Antiy-AVL",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ArcSight Threat Intelligence": {
+              "category": "undetected",
+              "engine_name": "ArcSight Threat Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "AutoShun": {
+              "category": "undetected",
+              "engine_name": "AutoShun",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Axur": {
+              "category": "undetected",
+              "engine_name": "Axur",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Bfore.Ai PreCrime": {
+              "category": "undetected",
+              "engine_name": "Bfore.Ai PreCrime",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "BitDefender": {
+              "category": "harmless",
+              "engine_name": "BitDefender",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Bkav": {
+              "category": "undetected",
+              "engine_name": "Bkav",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Blueliv": {
+              "category": "harmless",
+              "engine_name": "Blueliv",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "CINS Army": {
+              "category": "harmless",
+              "engine_name": "CINS Army",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "CMC Threat Intelligence": {
+              "category": "undetected",
+              "engine_name": "CMC Threat Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "CRDF": {
+              "category": "harmless",
+              "engine_name": "CRDF",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "CSIS Security Group": {
+              "category": "undetected",
+              "engine_name": "CSIS Security Group",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "CTX AI": {
+              "category": "harmless",
+              "engine_name": "CTX AI",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Certego": {
+              "category": "harmless",
+              "engine_name": "Certego",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ChainPatrol": {
+              "category": "undetected",
+              "engine_name": "ChainPatrol",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Chong Lua Dao": {
+              "category": "harmless",
+              "engine_name": "Chong Lua Dao",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Criminal IP": {
+              "category": "undetected",
+              "engine_name": "Criminal IP",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "CyRadar": {
+              "category": "harmless",
+              "engine_name": "CyRadar",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Cyan": {
+              "category": "undetected",
+              "engine_name": "Cyan",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Cyble": {
+              "category": "harmless",
+              "engine_name": "Cyble",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "DNS8": {
+              "category": "undetected",
+              "engine_name": "DNS8",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Dr.Web": {
+              "category": "harmless",
+              "engine_name": "Dr.Web",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ESET": {
+              "category": "harmless",
+              "engine_name": "ESET",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ESTsecurity": {
+              "category": "harmless",
+              "engine_name": "ESTsecurity",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "EmergingThreats": {
+              "category": "harmless",
+              "engine_name": "EmergingThreats",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Emsisoft": {
+              "category": "harmless",
+              "engine_name": "Emsisoft",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Ermes": {
+              "category": "undetected",
+              "engine_name": "Ermes",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Forcepoint ThreatSeeker": {
+              "category": "harmless",
+              "engine_name": "Forcepoint ThreatSeeker",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Fortinet": {
+              "category": "harmless",
+              "engine_name": "Fortinet",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Fortra": {
+              "category": "undetected",
+              "engine_name": "Fortra",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "G-Data": {
+              "category": "harmless",
+              "engine_name": "G-Data",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "GCP Abuse Intelligence": {
+              "category": "undetected",
+              "engine_name": "GCP Abuse Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Google Safe Browsing": {
+              "category": "harmless",
+              "engine_name": "Google Safe Browsing",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "GreenSnow": {
+              "category": "harmless",
+              "engine_name": "GreenSnow",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "GreyNoise": {
+              "category": "undetected",
+              "engine_name": "GreyNoise",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Gridinsoft": {
+              "category": "undetected",
+              "engine_name": "Gridinsoft",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Guardpot": {
+              "category": "undetected",
+              "engine_name": "Guardpot",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Heimdal Security": {
+              "category": "harmless",
+              "engine_name": "Heimdal Security",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Hunt.io Intelligence": {
+              "category": "undetected",
+              "engine_name": "Hunt.io Intelligence",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "IPsum": {
+              "category": "harmless",
+              "engine_name": "IPsum",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Juniper Networks": {
+              "category": "harmless",
+              "engine_name": "Juniper Networks",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Kaspersky": {
+              "category": "harmless",
+              "engine_name": "Kaspersky",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "LevelBlue": {
+              "category": "undetected",
+              "engine_name": "LevelBlue",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Lionic": {
+              "category": "harmless",
+              "engine_name": "Lionic",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Lumu": {
+              "category": "undetected",
+              "engine_name": "Lumu",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "MalwarePatrol": {
+              "category": "harmless",
+              "engine_name": "MalwarePatrol",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "MalwareURL": {
+              "category": "undetected",
+              "engine_name": "MalwareURL",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Malwared": {
+              "category": "harmless",
+              "engine_name": "Malwared",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Mimecast": {
+              "category": "undetected",
+              "engine_name": "Mimecast",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Netcraft": {
+              "category": "harmless",
+              "engine_name": "Netcraft",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "OpenPhish": {
+              "category": "harmless",
+              "engine_name": "OpenPhish",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Orcapot": {
+              "category": "undetected",
+              "engine_name": "Orcapot",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "PREBYTES": {
+              "category": "harmless",
+              "engine_name": "PREBYTES",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "PhishFort": {
+              "category": "undetected",
+              "engine_name": "PhishFort",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Phishing Database": {
+              "category": "harmless",
+              "engine_name": "Phishing Database",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Phishtank": {
+              "category": "harmless",
+              "engine_name": "Phishtank",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "PrecisionSec": {
+              "category": "undetected",
+              "engine_name": "PrecisionSec",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Quick Heal": {
+              "category": "harmless",
+              "engine_name": "Quick Heal",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Quttera": {
+              "category": "harmless",
+              "engine_name": "Quttera",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "SCUMWARE.org": {
+              "category": "harmless",
+              "engine_name": "SCUMWARE.org",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "SOCRadar": {
+              "category": "undetected",
+              "engine_name": "SOCRadar",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "SafeToOpen": {
+              "category": "undetected",
+              "engine_name": "SafeToOpen",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Sansec eComscan": {
+              "category": "undetected",
+              "engine_name": "Sansec eComscan",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Scantitan": {
+              "category": "harmless",
+              "engine_name": "Scantitan",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Seclookup": {
+              "category": "harmless",
+              "engine_name": "Seclookup",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "SecureBrain": {
+              "category": "undetected",
+              "engine_name": "SecureBrain",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Snort IP sample list": {
+              "category": "undetected",
+              "engine_name": "Snort IP sample list",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "Sophos": {
+              "category": "harmless",
+              "engine_name": "Sophos",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "StopForumSpam": {
+              "category": "harmless",
+              "engine_name": "StopForumSpam",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Sucuri SiteCheck": {
+              "category": "harmless",
+              "engine_name": "Sucuri SiteCheck",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Synthient": {
+              "category": "undetected",
+              "engine_name": "Synthient",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "ThreatHive": {
+              "category": "harmless",
+              "engine_name": "ThreatHive",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "URLQuery": {
+              "category": "undetected",
+              "engine_name": "URLQuery",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "URLhaus": {
+              "category": "harmless",
+              "engine_name": "URLhaus",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "VIPRE": {
+              "category": "undetected",
+              "engine_name": "VIPRE",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "VX Vault": {
+              "category": "harmless",
+              "engine_name": "VX Vault",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Viettel Threat Intelligence": {
+              "category": "harmless",
+              "engine_name": "Viettel Threat Intelligence",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ViriBack": {
+              "category": "harmless",
+              "engine_name": "ViriBack",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Webroot": {
+              "category": "harmless",
+              "engine_name": "Webroot",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Xcitium Verdict Cloud": {
+              "category": "harmless",
+              "engine_name": "Xcitium Verdict Cloud",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "Yandex Safebrowsing": {
+              "category": "harmless",
+              "engine_name": "Yandex Safebrowsing",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ZeroCERT": {
+              "category": "harmless",
+              "engine_name": "ZeroCERT",
+              "method": "blacklist",
+              "result": "clean"
+            },
+            "ZeroFox": {
+              "category": "undetected",
+              "engine_name": "ZeroFox",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "alphaMountain.ai": {
+              "category": "undetected",
+              "engine_name": "alphaMountain.ai",
+              "method": "blacklist",
+              "result": "unrated"
+            },
+            "desenmascara.me": {
+              "category": "harmless",
+              "engine_name": "desenmascara.me",
+              "method": "blacklist",
+              "result": "clean"
+            }
+          },
+          "last_analysis_stats": {
+            "harmless": 55,
+            "malicious": 0,
+            "suspicious": 0,
+            "timeout": 0,
+            "undetected": 37
+          },
+          "last_dns_records": [
+            {
+              "ttl": 300,
+              "type": "AAAA",
+              "value": "2606:4700:3037::ac43:8dd7"
+            },
+            {
+              "ttl": 300,
+              "type": "AAAA",
+              "value": "2606:4700:3037::6815:1b52"
+            },
+            {
+              "ttl": 300,
+              "type": "A",
+              "value": "172.67.141.215"
+            },
+            {
+              "ttl": 300,
+              "type": "A",
+              "value": "104.21.27.82"
+            }
+          ],
+          "last_dns_records_date": 1788238986,
+          "last_https_certificate": {
+            "cert_signature": {
+              "signature": "3045022100bce60093ad91cce30307e2fd28329966d8e9aad323e5343b2a7a94c910d69a9002205df9ada71e239800449f20e6f3f7df5573d4292f1d26fd2f32304656e988be93",
+              "signature_algorithm": "1.2.840.10045.4.3.2"
+            },
+            "extensions": {
+              "1.3.6.1.4.1.11129.2.4.2": "0481f300f1007600d76d7d10d1a7f577c2c7e95fd700bff982c9335a65e1d0b3",
+              "CA": false,
+              "authority_key_identifier": {
+                "keyid": "9077923567c4ffa8cca9e67bd980797bcc93f938"
+              },
+              "ca_information_access": {
+                "CA Issuers": "http://i.pki.goog/we1.crt"
+              },
+              "certificate_policies": [
+                "2.23.140.1.2.1"
+              ],
+              "crl_distribution_points": [
+                "http://c.pki.goog/we1/M33OnOmlXcY.crl"
+              ],
+              "extended_key_usage": [
+                "serverAuth"
+              ],
+              "key_usage": [
+                "digitalSignature"
+              ],
+              "subject_alternative_name": [
+                "jguni.edu.in",
+                "*.jguni.edu.in"
+              ],
+              "subject_key_identifier": "ec04da15469e15164ac7dac6d6d53956cf86ec8b"
+            },
+            "issuer": {
+              "C": "US",
+              "CN": "WE1",
+              "O": "Google Trust Services"
+            },
+            "public_key": {
+              "algorithm": "EC",
+              "ec": {
+                "oid": "secp256r1",
+                "pub": "3059301306072a8648ce3d020106082a8648ce3d030107034200043870faab69a0d120b9c4f8bdbbbee3548419d5f2c87e335bf70b77544e04fec3a45d431e6bc075fedd7628a1f535638f1be3445dd85796c2d65e8d6efd18578f"
+              }
+            },
+            "serial_number": "4ee29031ea082f830e39372548cd89ee",
+            "size": 899,
+            "subject": {
+              "CN": "jguni.edu.in"
+            },
+            "thumbprint": "fb2e9374e3b2d9d7a07f8af2c060320fc3bad582",
+            "thumbprint_sha256": "29af782bd0662e907d4b9332fbc2ff0d53a0b83e3a8882868a24987b07317b73",
+            "validity": {
+              "not_after": "2026-11-10 09:17:24",
+              "not_before": "2026-08-12 08:18:46"
+            },
+            "version": "V3"
+          },
+          "last_https_certificate_date": 1788238986,
+          "last_modification_date": 1788239990,
+          "last_update_date": 1781413050,
+          "popularity_ranks": {},
+          "registrar": "ERNET India",
+          "reputation": 0,
+          "tags": [],
+          "tld": "edu.in",
+          "total_votes": {
+            "harmless": 0,
+            "malicious": 0
+          },
+          "whois": "Admin City: REDACTED FOR PRIVACY\nAdmin Country: REDACTED FOR PRIVACY\nAdmin Organization: REDACTED FOR PRIVACY\nAdmin Postal Code: REDACTED FOR PRIVACY\nAdmin State/Province: REDACTED FOR PRIVACY\nBilling City: REDACTED FOR PRIVACY\nBilling Country: REDACTED FOR PRIVACY\nBilling Organization: REDACTED FOR PRIVACY\nBilling Postal Code: REDACTED FOR PRIVACY\nBilling State/Province: REDACTED FOR PRIVACY\nCreation Date: 2026-01-29T11:35:06.887Z\nDNSSEC: unsigned\nDomain Name: jguni.edu.in\nDomain Status: ok https://icann.org/epp#ok\nName Server: paris.ns.cloudflare.com\nName Server: rodrigo.ns.cloudflare.com\nRegistrant City: 1f8f4166599d23ee\nRegistrant Country: IN\nRegistrant Email: f651612a2f356ad3s@\nRegistrant Fax: 1f8f4166599d23ee\nRegistrant Name: 1f8f4166599d23ee\nRegistrant Organization: 70281a882855453f\nRegistrant Phone: 1f8f4166599d23ee\nRegistrant Postal Code: 1f8f4166599d23ee\nRegistrant State/Province: 208311396288eec4\nRegistrant Street: 1f8f4166599d23ee\nRegistrar Abuse Contact Email: tejalt@eis.ernet.in\nRegistrar Abuse Contact Phone: +91.1123358248\nRegistrar IANA ID: 800068\nRegistrar URL: http://www.ernet.in\nRegistrar: ERNET India\nRegistry Admin ID: REDACTED FOR PRIVACY\nRegistry Billing ID: REDACTED FOR PRIVACY\nRegistry Domain ID: DO_5549f1df8f272bc559f77b0fedaa82f6-NIXI\nRegistry Expiry Date: 2031-01-29T11:35:06.887Z\nRegistry Registrant ID: REDACTED FOR PRIVACY\nRegistry Tech ID: REDACTED FOR PRIVACY\nTech City: REDACTED FOR PRIVACY\nTech Country: REDACTED FOR PRIVACY\nTech Organization: REDACTED FOR PRIVACY\nTech Postal Code: REDACTED FOR PRIVACY\nTech State/Province: REDACTED FOR PRIVACY\nUpdated Date: 2026-06-14T04:57:30.227Z"
+        },
+        "context_attributes": {
+          "timestamp": 1778134678
+        },
+        "id": "www.jguni.edu.in",
+        "links": {
+          "self": "https://www.virustotal.com/api/v3/domains/www.jguni.edu.in"
+        },
+        "type": "domain"
+      }
+    ],
+    "links": {
+      "self": "https://www.virustotal.com/api/v3/domains/jguni.edu.in/subdomains?limit=40"
+    },
+    "meta": {
+      "count": 3
+    }
+  }
+]

@@ -1,0 +1,3 @@
+jguni.edu.in:443 [[36mjguni.edu.in[0m]
+www.jguni.edu.in:443 [[36mjguni.edu.in[0m]
+autoconfig.jguni.edu.in:443 [[36mjguni.edu.in[0m]

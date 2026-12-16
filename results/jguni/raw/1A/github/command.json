@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "github-subdomains",
+    "-d",
+    "jguni.edu.in",
+    "-t",
+    "<redacted>",
+    "-o",
+    "/mnt/tool/Vision/Project-Vision/results/jguni/raw/1A/github/names.txt"
+  ],
+  "finished_at": "2026-12-12T15:38:53+05:30",
+  "returncode": 0,
+  "seconds": 2.68,
+  "status": "completed",
+  "tool": "github-subdomains"
+}

@@ -46,4 +46,3 @@ next-env.d.ts
 .vercel
 .env*
 .claude/
-results/

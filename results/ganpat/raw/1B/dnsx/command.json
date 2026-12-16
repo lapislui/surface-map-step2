@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "dnsx",
+    "-l",
+    "/mnt/tool/Vision/Project-Vision/results/ganpat/raw/1B/dnsx/input.txt",
+    "-a",
+    "-cname",
+    "-resp",
+    "-duc",
+    "-j",
+    "-t",
+    "10",
+    "-rl",
+    "20",
+    "-retry",
+    "2"
+  ],
+  "finished_at": "2026-12-12T15:53:22+05:30",
+  "returncode": 0,
+  "seconds": 10.06,
+  "status": "completed",
+  "tool": "dnsx"
+}

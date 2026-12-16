@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "dnsx",
+    "-l",
+    "/mnt/tool/Vision/Project-Vision/results/real1/raw/1B/dnsx/input.txt",
+    "-a",
+    "-cname",
+    "-resp",
+    "-duc",
+    "-j"
+  ],
+  "finished_at": "2026-12-12T14:15:43+05:30",
+  "returncode": 0,
+  "seconds": 4.54,
+  "status": "completed",
+  "tool": "dnsx"
+}

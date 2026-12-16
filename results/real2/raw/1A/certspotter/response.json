@@ -1,0 +1,222 @@
+[
+  [
+    {
+      "cert_sha256": "22e32c76c64bbaecff349a38303540bfef287e130a3d53aaa1db60b8231bbb53",
+      "dns_names": [
+        "*.gujaratuniversity.ac.in",
+        "gujaratuniversity.ac.in"
+      ],
+      "id": "15227388659",
+      "not_after": "2026-12-20T23:59:59Z",
+      "not_before": "2026-06-05T00:00:00Z",
+      "pubkey_sha256": "0954d7f9bc657048d5a550bf2812d1e5a2e1c08150e2a4e0cadd584493d8ee95",
+      "revoked": false,
+      "tbs_sha256": "ee4535ccca7203c438cc28b899c1e9def74fdd09fae981644a610eb22cd4ec68"
+    },
+    {
+      "cert_sha256": "57a466b16e3e34284aa9c5dfaf21e48ecac27ce70834d6fcecbcacfd27ca934f",
+      "dns_names": [
+        "online.gujaratuniversity.ac.in"
+      ],
+      "id": "17421639379",
+      "not_after": "2026-12-25T06:25:45Z",
+      "not_before": "2026-09-26T06:25:46Z",
+      "pubkey_sha256": "bda95cc4ffecd1f384dbead5538e393dcb59ace62bce233e9a4dfae84daf0035",
+      "revoked": false,
+      "tbs_sha256": "654d43b34623e818578995483cacd717898b9c8e6cb6590850195fbdc105e27b"
+    },
+    {
+      "cert_sha256": "b78c2b05ba519bcb7d5cad2b1ef907c65112ecb890314b950b94cba0bbd172da",
+      "dns_names": [
+        "admissiononline.gujaratuniversity.ac.in"
+      ],
+      "id": "17554342184",
+      "not_after": "2027-01-01T03:13:08Z",
+      "not_before": "2026-10-03T03:13:09Z",
+      "pubkey_sha256": "b9e85346c630a35f221ca9b4840d0b9aa5eaa41b840f1f7b15143af6c5cc7796",
+      "revoked": false,
+      "tbs_sha256": "eea46b00dd5c4d315cf8e6a2fd6a0b83c26ab0288c65eceded336db0470c5a7c"
+    },
+    {
+      "cert_sha256": "ab0566ce4ccd54309664afcd3305ff683d1bc14a6e9fd2470172c179f3d4706a",
+      "dns_names": [
+        "lmsonline.gujaratuniversity.ac.in"
+      ],
+      "id": "17554346861",
+      "not_after": "2027-01-01T03:13:29Z",
+      "not_before": "2026-10-03T03:13:30Z",
+      "pubkey_sha256": "7946f2f547a568fa5bf258b67bdc5484d7810b34d48470d9b12c8e8c6fc050d4",
+      "revoked": false,
+      "tbs_sha256": "6447af338d2e1e26fcffbd83a1c5389295c5fd9bb4093774520e8b7c0473b1ce"
+    },
+    {
+      "cert_sha256": "0d0990f7541c2244c19c93de500d393b10a0371c6ec6361a64370a964a9aed43",
+      "dns_names": [
+        "adminonline.gujaratuniversity.ac.in"
+      ],
+      "id": "17554349607",
+      "not_after": "2027-01-01T03:13:52Z",
+      "not_before": "2026-10-03T03:13:53Z",
+      "pubkey_sha256": "792cd68c15410a81880992072ac8942c5ce5a201daaa96cf4458072dfc12c321",
+      "revoked": false,
+      "tbs_sha256": "58ed09f11cd453ec6e50410b175108ad6c2b2a3d424776e1c979b248d4481f25"
+    },
+    {
+      "cert_sha256": "f6a02b752f40b210a93f4a148da0c7f7a0b4afa2c706e3884b39282da97babdd",
+      "dns_names": [
+        "apionline.gujaratuniversity.ac.in"
+      ],
+      "id": "17572426985",
+      "not_after": "2027-01-02T03:15:46Z",
+      "not_before": "2026-10-04T03:15:47Z",
+      "pubkey_sha256": "0f564a0055a4cb66b1ed6fa2344b40e89a244ad75c05b0cb62a12087db732186",
+      "revoked": false,
+      "tbs_sha256": "72cfedadabcc51a8acf70b436c286be12de33f54bb65dcaab2614d8fab6c31ad"
+    },
+    {
+      "cert_sha256": "ee1b268a42b1acdffff91c0a211ae7a49e946010ed949e419782dc265e3c43dd",
+      "dns_names": [
+        "dbfs.gujaratuniversity.ac.in"
+      ],
+      "id": "17573839152",
+      "not_after": "2027-01-02T05:27:02Z",
+      "not_before": "2026-10-04T05:27:03Z",
+      "pubkey_sha256": "1caf00275463e5f11d49e5ec14dbe0a69aadb1d9a226f6c67206470a38043fcb",
+      "revoked": false,
+      "tbs_sha256": "73ceae9dfa941338747f30aaaab8165f630a65016acb32fc53dcf3eb0f6591eb"
+    },
+    {
+      "cert_sha256": "07418d52822e58044ac886402ca7dd5c1045c2977e72d61af8221caea8efd1d6",
+      "dns_names": [
+        "placement.gujaratuniversity.ac.in"
+      ],
+      "id": "17734415647",
+      "not_after": "2027-01-10T04:17:01Z",
+      "not_before": "2026-10-12T04:17:02Z",
+      "pubkey_sha256": "a57ea9d8e0d529680b4f7339c1c8ae503f70e40bd9e2af639cc77f3083d30a70",
+      "revoked": false,
+      "tbs_sha256": "23493cbe9831439feb43b74f06c8f67aebe0321718c583ed59ec147b5c62a9be"
+    },
+    {
+      "cert_sha256": "d9650c56bd53e91ebfae1437cd9ef24761a5843e0b02dfe606a6c6ceaed3f30e",
+      "dns_names": [
+        "te.gujaratuniversity.ac.in"
+      ],
+      "id": "17963148373",
+      "not_after": "2027-01-22T16:10:53Z",
+      "not_before": "2026-10-24T16:10:54Z",
+      "pubkey_sha256": "8a0274a4138b28616449227c24174aa32f252594160aeffa3b3dd613df5b43b6",
+      "revoked": false,
+      "tbs_sha256": "7b8581e3da249ef63b1030932a24de26ac2fa70b863b4181f4096cdbfd7eb766"
+    },
+    {
+      "cert_sha256": "fc841248228fb588f0fbd0906cc125dfb395477967f5cfa060be63fece144fcb",
+      "dns_names": [
+        "ilms.gujaratuniversity.ac.in"
+      ],
+      "id": "18083821488",
+      "not_after": "2027-01-29T04:16:56Z",
+      "not_before": "2026-10-31T04:16:57Z",
+      "pubkey_sha256": "b577510d6a94b8c8811496813246930dbd7f7f3e89828f754ca4646baf9cff03",
+      "revoked": false,
+      "tbs_sha256": "d8c24bb5c825d0c7a7ab7d62663657a9afbd6c01315a9e9fea521175c371f666"
+    },
+    {
+      "cert_sha256": "17e5d8f245f34399759398d2a3dfcc31253e1526d0e19b3954ed718e832a5a99",
+      "dns_names": [
+        "alumni.gujaratuniversity.ac.in"
+      ],
+      "id": "18093901407",
+      "not_after": "2027-01-29T17:01:33Z",
+      "not_before": "2026-10-31T17:01:34Z",
+      "pubkey_sha256": "e9fe6553199a7943d0828f73d6863e36bcdbd809b3b6f44e9e00ae47f44324b4",
+      "revoked": false,
+      "tbs_sha256": "4b2c24754a89b002ef64252243a0f33f78a1674772388f191a38609e2d8d2578"
+    },
+    {
+      "cert_sha256": "4a5d1db59297d0a75554a3590c706ddbbbe8b50bad5e89cd82f957663e419dc8",
+      "dns_names": [
+        "conf.gujaratuniversity.ac.in"
+      ],
+      "id": "18346854114",
+      "not_after": "2027-02-11T04:16:49Z",
+      "not_before": "2026-11-13T04:16:50Z",
+      "pubkey_sha256": "4ec693b4c271589f9f25da793df452678b583e176036c1be2c98b7c6dd90c54a",
+      "revoked": false,
+      "tbs_sha256": "3a04d9ab07bbca33fc13b8b3dae0eb4e4539172ba154b5e7e783db151ad33fa0"
+    },
+    {
+      "cert_sha256": "90cf9b66a854b042300b9f0cb53d3895751971b61f63b7091f4991b1c196403d",
+      "dns_names": [
+        "*.gujaratuniversity.ac.in",
+        "gujaratuniversity.ac.in"
+      ],
+      "id": "18458639261",
+      "not_after": "2027-06-04T23:59:59Z",
+      "not_before": "2026-11-18T00:00:00Z",
+      "pubkey_sha256": "fc77cf0acbaaab6f2ff9e114f221d860e1c58679e8fd3ac214b05e08b759d0f3",
+      "revoked": false,
+      "tbs_sha256": "69f0fdbfcb0215b62f267877529b1d7b1c02cb63faf554700bd1565821fc3806"
+    },
+    {
+      "cert_sha256": "b7645beb56ed60ac393c0aa9ca0a0c942fb29899e5c40c5c962f146972210b3e",
+      "dns_names": [
+        "online.gujaratuniversity.ac.in"
+      ],
+      "id": "18504540289",
+      "not_after": "2027-02-18T05:03:25Z",
+      "not_before": "2026-11-20T05:03:26Z",
+      "pubkey_sha256": "3e5333db3a74dbe3d483bdfec0123167ffd611b50b88f2202ff1c1aafea404f1",
+      "revoked": false,
+      "tbs_sha256": "d80f50f98b63c9b0f7fd0bcf80fb6f20666dac99c52d69f0c1b0becd6677b410"
+    },
+    {
+      "cert_sha256": "246ba03f74800b8e2595a20fc5b5a95ede14d5230578f1f20f1a79fa8861a81b",
+      "dns_names": [
+        "admissiononline.gujaratuniversity.ac.in"
+      ],
+      "id": "18653584751",
+      "not_after": "2027-02-25T04:49:34Z",
+      "not_before": "2026-11-27T04:49:35Z",
+      "pubkey_sha256": "dcdf7470ce34c66401ed60c6d8e5ba837a8633ca2ee992c6b3e09f449f6ae417",
+      "revoked": false,
+      "tbs_sha256": "a5425dabc1b598dbd8d316753a036b3335b76ef3225d2277371d461c32e193ee"
+    },
+    {
+      "cert_sha256": "32ef265c7fd72bf08ab60780cdba2a6e96b5fa4ae2d108642964de87ae66dc3d",
+      "dns_names": [
+        "lmsonline.gujaratuniversity.ac.in"
+      ],
+      "id": "18653601260",
+      "not_after": "2027-02-25T04:50:02Z",
+      "not_before": "2026-11-27T04:50:03Z",
+      "pubkey_sha256": "77fa1ab53c4a78255008788715e1bf38473df651f952032a752268b22d645f2a",
+      "revoked": false,
+      "tbs_sha256": "58c94ffea64954677a356757623db09b27cc79c73ad5b5e99b8108454a55456e"
+    },
+    {
+      "cert_sha256": "f5f053896899f159dba603f1a96e48c4406333a929b5f1b1bb3d5f880f8c36f7",
+      "dns_names": [
+        "adminonline.gujaratuniversity.ac.in"
+      ],
+      "id": "18653603063",
+      "not_after": "2027-02-25T04:50:24Z",
+      "not_before": "2026-11-27T04:50:25Z",
+      "pubkey_sha256": "8714b9d44c6e558eb5847c048c08209d81ca111f1ae345e199637777a0b0589a",
+      "revoked": false,
+      "tbs_sha256": "84b61cf2651c17e073ce3064bcd6b3334dd92a27681e6f57a98268f61bd7cb1b"
+    },
+    {
+      "cert_sha256": "4957ddaca52fbd70622e0f2b02bda9fbe2eb51b707ec508b0689cb8e252369b4",
+      "dns_names": [
+        "apionline.gujaratuniversity.ac.in"
+      ],
+      "id": "18673930385",
+      "not_after": "2027-02-26T03:59:00Z",
+      "not_before": "2026-11-28T03:59:01Z",
+      "pubkey_sha256": "f8e017fe7410bade48b2c56b7d3ee1e93d84504d397b654c1af69a2c3173e938",
+      "revoked": false,
+      "tbs_sha256": "662f484b3c4e01b9fe8d9352a415bb83d91d2e6fe8407ef7f18a4692cd2a4e31"
+    }
+  ]
+]

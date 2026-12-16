@@ -1,0 +1,13 @@
+{
+  "domain": "jguni.edu.in",
+  "resolved_hosts": [
+    "autoconfig.jguni.edu.in",
+    "jguni.edu.in",
+    "www.jguni.edu.in"
+  ],
+  "tls_discovered_hosts": [
+    "autoconfig.jguni.edu.in",
+    "jguni.edu.in",
+    "www.jguni.edu.in"
+  ]
+}

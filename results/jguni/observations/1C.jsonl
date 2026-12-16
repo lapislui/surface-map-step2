@@ -1,0 +1,12 @@
+{"data": {"cdn_type": "waf", "provider": "cloudflare"}, "host": "autoconfig.jguni.edu.in", "ip": "104.21.27.82", "kind": "ip"}
+{"data": {"cdn_type": "waf", "provider": "cloudflare"}, "host": "autoconfig.jguni.edu.in", "ip": "172.67.141.215", "kind": "ip"}
+{"data": {"cdn_type": "waf", "provider": "cloudflare"}, "host": "jguni.edu.in", "ip": "104.21.27.82", "kind": "ip"}
+{"data": {"cdn_type": "waf", "provider": "cloudflare"}, "host": "jguni.edu.in", "ip": "172.67.141.215", "kind": "ip"}
+{"data": {"cdn_type": "waf", "provider": "cloudflare"}, "host": "www.jguni.edu.in", "ip": "104.21.27.82", "kind": "ip"}
+{"data": {"cdn_type": "waf", "provider": "cloudflare"}, "host": "www.jguni.edu.in", "ip": "172.67.141.215", "kind": "ip"}
+{"host": "autoconfig.jguni.edu.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "autoconfig.jguni.edu.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "jguni.edu.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "jguni.edu.in", "kind": "tls", "source": "tlsx", "status": "observed"}
+{"host": "www.jguni.edu.in", "kind": "hostname", "source": "tls", "status": "in_scope"}
+{"data": {}, "host": "www.jguni.edu.in", "kind": "tls", "source": "tlsx", "status": "observed"}

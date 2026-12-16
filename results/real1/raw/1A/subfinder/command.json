@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "subfinder",
+    "-d",
+    "gujaratuniversity.ac.in",
+    "-all",
+    "-recursive",
+    "-silent"
+  ],
+  "finished_at": "2026-12-12T14:15:18+05:30",
+  "returncode": 0,
+  "seconds": 32.05,
+  "status": "completed",
+  "tool": "subfinder"
+}
