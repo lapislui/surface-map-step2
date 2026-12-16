@@ -6,9 +6,10 @@ import { AnimatePresence, motion } from "motion/react";
 import { useMemo, useState } from "react";
 import type { Severity, SurfaceModel } from "@/lib/converter/types";
 import type { NodeKind } from "@/lib/surface/graph";
-import { SEVERITIES, type GroupKind } from "@/lib/surface/view";
+import type { GroupKind, TechView } from "@/lib/surface/view";
 import { KIND_META } from "./graph/kinds";
-import { Bar, CountUp, EASE, Eyebrow, SEV_COLOR, SeverityBadge, fmtDate, hostHref, sevColor } from "./ui";
+import { TechStack } from "./tech-stack";
+import { Bar, CountUp, EASE, Eyebrow, fmtDate, hostHref, sevColor } from "./ui";
 
 interface Props {
   id: string;
@@ -17,7 +18,9 @@ interface Props {
   stats: SurfaceModel["stats"];
   /** False when the scan has no web-probing phase yet: zero then means "not tested". */
   webProbed: boolean;
-  findings: { id: string; title: string; severity: Severity; assets: number }[];
+  tech: TechView[];
+  ipRanges: { cidr: string; addresses: number }[];
+  totalIps: number;
   radar: { name: string; severity: Severity | null; live: boolean }[];
   inventory: Record<NodeKind, number>;
   groups: { label: string; kind: GroupKind; count: number }[];
@@ -30,11 +33,6 @@ interface Props {
 
 export function Overview(p: Props) {
   const { stats } = p;
-  const sev = stats.findingsBySeverity;
-  const worstLine = SEVERITIES.filter((s) => sev[s] > 0)
-    .slice(0, 2)
-    .map((s) => `${sev[s]} ${s}`)
-    .join(", ");
   const funnel = [
     { label: "names found", sub: "subdomains seen by any source", value: stats.subdomainsFound },
     { label: "resolve", sub: "point at a real server", value: stats.subdomainsResolved },
@@ -76,9 +74,7 @@ export function Overview(p: Props) {
                 {stats.subdomainsResolved} point at a real server. The websites themselves have not been checked yet:{" "}
                 <Link href={`${base}/check`} className="text-signal underline underline-offset-4">run the web check</Link>.
               </>
-            )}{" "}
-            Reviewing them turned up{" "}
-            {p.findings.length} issue{p.findings.length === 1 ? "" : "s"}{worstLine && <> ({worstLine})</>}.
+            )}
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -93,10 +89,10 @@ export function Overview(p: Props) {
               Open the full map <span className="transition-transform group-hover:translate-x-0.5">→</span>
             </Link>
             <Link
-              href={`${base}/findings`}
+              href={`${base}/hosts`}
               className="inline-flex items-center gap-2 rounded-full border border-line-2 px-5 py-2.5 text-sm transition-colors hover:border-paper"
             >
-              Read the findings
+              Browse hosts
             </Link>
           </motion.div>
         </div>
@@ -119,43 +115,19 @@ export function Overview(p: Props) {
         </div>
       </section>
 
-      <div className="mx-auto grid max-w-7xl gap-14 px-4 py-16 sm:px-6 lg:grid-cols-[1.2fr_1fr]">
-        {/* Findings */}
-        <section>
-          <SectionTitle eyebrow="Top findings" title="What to fix first" href={`${base}/findings`} cta="All findings" />
-          <ol className="space-y-2">
-            {p.findings.slice(0, 6).map((f, i) => (
-              <motion.li
-                key={f.id}
-                initial={{ opacity: 0, x: -16 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: i * 0.05, ease: EASE }}
-              >
-                <Link
-                  href={`${base}/findings#finding-${f.id}`}
-                  className="group flex items-center gap-4 rounded-xl border border-line bg-panel/50 px-4 py-3.5 transition-colors hover:border-line-2 hover:bg-panel"
-                >
-                  <span className="h-8 w-1 rounded-full" style={{ background: SEV_COLOR[f.severity] }} />
-                  <span className="min-w-0 flex-1">
-                    <span className="block truncate">{f.title}</span>
-                    <span className="text-xs text-faint">
-                      {f.assets} asset{f.assets === 1 ? "" : "s"}
-                    </span>
-                  </span>
-                  <SeverityBadge severity={f.severity} />
-                </Link>
-              </motion.li>
-            ))}
-          </ol>
-        </section>
+      {/* Stack */}
+      <section className="mx-auto max-w-7xl px-4 pt-16 sm:px-6">
+        <SectionTitle eyebrow="Stack" title="Technology & address space" />
+        <TechStack id={p.id} tech={p.tech} ipRanges={p.ipRanges} totalIps={p.totalIps} />
+      </section>
 
+      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
         {/* Inventory */}
         <section>
           <SectionTitle eyebrow="Inventory" title="Everything on the map" href={`${base}/map`} cta="Open map" />
-          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
             {(Object.keys(KIND_META) as NodeKind[])
-              .filter((k) => k !== "target" && p.inventory[k] > 0)
+              .filter((k) => k !== "target" && k !== "finding" && p.inventory[k] > 0)
               .map((k, i) => (
                 <motion.div
                   key={k}
@@ -200,16 +172,18 @@ export function Overview(p: Props) {
   );
 }
 
-function SectionTitle({ eyebrow, title, href, cta }: { eyebrow: string; title: string; href: string; cta: string }) {
+function SectionTitle({ eyebrow, title, href, cta }: { eyebrow: string; title: string; href?: string; cta?: string }) {
   return (
     <div className="mb-5 flex items-end justify-between gap-4">
       <div>
         <Eyebrow>{eyebrow}</Eyebrow>
         <h2 className="mt-2 font-display text-3xl">{title}</h2>
       </div>
-      <Link href={href} className="shrink-0 text-sm text-signal hover:underline">
-        {cta} →
-      </Link>
+      {href && cta && (
+        <Link href={href} className="shrink-0 text-sm text-signal hover:underline">
+          {cta} →
+        </Link>
+      )}
     </div>
   );
 }

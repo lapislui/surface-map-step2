@@ -3,16 +3,14 @@
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { useState, type ReactNode } from "react";
-import type { Finding } from "@/lib/converter/types";
 import type { EdgeRel, NodeKind } from "@/lib/surface/graph";
 import type { HostView, UrlView } from "@/lib/surface/view";
-import { EASE, Eyebrow, SEV_COLOR, SeverityBadge, fmtDate, hostHref, shotUrl } from "./ui";
+import { EASE, Eyebrow, SeverityBadge, fmtDate, hostHref, shotUrl } from "./ui";
 
 interface Props {
   id: string;
   host: HostView;
   mapNode: string;
-  findings: Finding[];
   related: { rel: EdgeRel; label: string; kind: NodeKind; host?: string }[];
   prev?: string;
   next?: string;
@@ -25,7 +23,7 @@ const item = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: EASE } },
 };
 
-export function HostDetail({ id, host, mapNode, findings, related, prev, next }: Props) {
+export function HostDetail({ id, host, mapNode, related, prev, next }: Props) {
   const [urlIdx, setUrlIdx] = useState(0);
   const url = host.urls[urlIdx];
   const status = host.live ? "live" : host.resolved ? "resolves, no web server" : "does not resolve";
@@ -111,28 +109,6 @@ export function HostDetail({ id, host, mapNode, findings, related, prev, next }:
         </div>
 
         <aside className="space-y-8">
-          {findings.length > 0 && (
-            <motion.section variants={item}>
-              <H>Issues · {findings.length}</H>
-              <ul className="space-y-2">
-                {findings.map((f) => (
-                  <li key={f.id}>
-                    <Link
-                      href={`/targets/${id}/findings#finding-${f.id}`}
-                      className="flex items-start gap-3 rounded-xl border border-line bg-panel/50 p-3.5 transition-colors hover:border-line-2"
-                    >
-                      <span className="mt-1.5 size-2 shrink-0 rounded-full" style={{ background: SEV_COLOR[f.severity] }} />
-                      <span>
-                        <span className="block text-sm">{f.title}</span>
-                        <span className="mt-1 block text-xs text-muted">{f.recommendation}</span>
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </motion.section>
-          )}
-
           <motion.section variants={item}>
             <H>Network</H>
             <dl className="space-y-3 rounded-2xl border border-line bg-panel/40 p-4 text-sm">

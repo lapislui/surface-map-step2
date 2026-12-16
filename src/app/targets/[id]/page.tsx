@@ -25,7 +25,9 @@ async function Content({ params }: Pick<PageProps<"/targets/[id]">, "params">) {
       scannedAt={model.meta.scannedAt}
       stats={model.stats}
       webProbed={model.urls.length > 0 || model.meta.plugins.some((p) => p.plugin === "web-check")}
-      findings={view.findings.map((f) => ({ id: f.id, title: f.title, severity: f.severity, assets: f.assets.length }))}
+      tech={view.tech}
+      ipRanges={view.ipRanges}
+      totalIps={view.totalIps}
       radar={view.hosts
         .filter((h) => h.resolved)
         .map((h) => ({ name: h.name, severity: h.severity, live: h.live }))}

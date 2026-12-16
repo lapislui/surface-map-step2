@@ -35,7 +35,6 @@ async function Content({ params }: Pick<PageProps<"/targets/[id]/hosts/[host]">,
       id={id}
       host={h}
       mapNode={nodeId}
-      findings={t.view.findings.filter((f) => h.findingIds.includes(f.id))}
       related={related}
       prev={sorted[i - 1]?.name}
       next={sorted[i + 1]?.name}

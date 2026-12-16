@@ -973,11 +973,6 @@ function Inspector({
                 Open host page →
               </Link>
             )}
-            {node.kind === "finding" && (
-              <Link href={`/targets/${id}/findings#finding-${node.sub}`} className="rounded-full bg-signal px-4 py-1.5 text-xs font-medium text-ink">
-                Read finding →
-              </Link>
-            )}
             {node.kind === "url" && node.sub && (
               <a
                 href={node.id.slice(2)}

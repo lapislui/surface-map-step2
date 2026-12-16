@@ -117,7 +117,6 @@ export function WebCheck({ id, target, own, outside, initial }: Props) {
             {check.total} names checked, {check.live} answered, {check.screenshots} screenshots taken. Everything is on the map.
           </p>
           <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-signal">
-            <Link href={`/targets/${id}/findings`} className="hover:underline">Findings →</Link>
             <Link href={`/targets/${id}/screens`} className="hover:underline">Screens →</Link>
             <Link href={`/targets/${id}/map`} className="hover:underline">Map →</Link>
           </div>

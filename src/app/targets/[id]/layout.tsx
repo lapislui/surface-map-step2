@@ -25,7 +25,6 @@ async function TargetHeader({ params }: Pick<LayoutProps<"/targets/[id]">, "para
   const t = await getTarget(id);
   if (!t) notFound();
   const { stats } = t.model;
-  const findings = t.view.findings.length;
 
   return (
     <>
@@ -38,7 +37,7 @@ async function TargetHeader({ params }: Pick<LayoutProps<"/targets/[id]">, "para
       </div>
       <TargetTabs
         id={id}
-        counts={{ "/map": t.graph.nodes.length, "/findings": findings, "/hosts": t.view.hosts.length, "/screens": stats.screenshots, "/stack": stats.technologies }}
+        counts={{ "/map": t.graph.nodes.length, "/hosts": t.view.hosts.length, "/screens": stats.screenshots }}
       />
     </>
   );

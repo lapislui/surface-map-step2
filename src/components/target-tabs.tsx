@@ -7,10 +7,8 @@ import { motion } from "motion/react";
 const TABS = [
   ["", "Overview"],
   ["/map", "Map"],
-  ["/findings", "Findings"],
   ["/hosts", "Hosts"],
   ["/screens", "Screens"],
-  ["/stack", "Stack"],
   ["/check", "Web check"],
 ] as const;
 
