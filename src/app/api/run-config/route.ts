@@ -14,7 +14,6 @@ interface RunConfigBody {
   runName?: string;
   apiKeys?: {
     VT_API_KEY?: string;
-    CERTSPOTTER_API_KEY?: string;
     GITHUB_TOKEN?: string;
   };
 }
@@ -35,7 +34,6 @@ export async function POST(req: Request) {
       run_name: runName,
       api_keys: {
         VT_API_KEY: (body.apiKeys?.VT_API_KEY || "").trim(),
-        CERTSPOTTER_API_KEY: (body.apiKeys?.CERTSPOTTER_API_KEY || "").trim(),
         GITHUB_TOKEN: (body.apiKeys?.GITHUB_TOKEN || "").trim(),
       },
     };

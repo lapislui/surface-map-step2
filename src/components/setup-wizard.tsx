@@ -1,7 +1,9 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+
+const API_KEYS_STORAGE_KEY = "surface-map:api-keys";
 
 const DOMAIN_REGEX = /^(?=.{1,253}$)(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[a-zA-Z]{2,63}$/;
 const RUN_NAME_REGEX = /^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/;
@@ -89,16 +91,50 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
 
   const [apiKeys, setApiKeys] = useState({
     VT_API_KEY: "",
-    CERTSPOTTER_API_KEY: "",
     GITHUB_TOKEN: "",
   });
   const [showApiKeys, setShowApiKeys] = useState({
     VT_API_KEY: false,
-    CERTSPOTTER_API_KEY: false,
     GITHUB_TOKEN: false,
   });
   const [isStarting, setIsStarting] = useState(false);
   const [startError, setStartError] = useState("");
+
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(API_KEYS_STORAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw) as Partial<typeof apiKeys>;
+      setApiKeys({
+        VT_API_KEY: typeof parsed.VT_API_KEY === "string" ? parsed.VT_API_KEY : "",
+        GITHUB_TOKEN: typeof parsed.GITHUB_TOKEN === "string" ? parsed.GITHUB_TOKEN : "",
+      });
+    } catch {
+      // Ignore malformed localStorage entries
+    }
+  }, []);
+
+  const updateApiKey = (key: "VT_API_KEY" | "GITHUB_TOKEN", value: string) => {
+    setApiKeys((prev) => {
+      const next = { ...prev, [key]: value };
+      try {
+        window.localStorage.setItem(API_KEYS_STORAGE_KEY, JSON.stringify(next));
+      } catch {
+        // Ignore storage quota errors
+      }
+      return next;
+    });
+  };
+
+  const clearSavedApiKeys = () => {
+    const empty = { VT_API_KEY: "", GITHUB_TOKEN: "" };
+    setApiKeys(empty);
+    try {
+      window.localStorage.removeItem(API_KEYS_STORAGE_KEY);
+    } catch {
+      // Ignore storage errors
+    }
+  };
 
   const [runOrigin, setRunOrigin] = useState<"simulated" | "saved">("simulated");
   const [savedFolderLabel, setSavedFolderLabel] = useState("");
@@ -794,13 +830,23 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
             {/* STEP 4: API KEYS */}
             {step === 4 && (
               <article className="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
-                <header className="flex flex-col gap-gutter-xs">
-                  <h1 className="font-headline text-headline-lg text-light-on-surface">4. Configure API keys</h1>
-                  <p className="font-body text-body-md text-light-on-surface-variant">
-                    Provide optional API keys to save in{" "}
-                    <span className="font-mono text-mono-sm text-light-primary">results/{runName}/config.json</span>{" "}
-                    under <span className="font-mono text-mono-sm">api_keys</span>.
-                  </p>
+                <header className="flex flex-wrap items-start justify-between gap-gutter-md">
+                  <div className="flex flex-col gap-gutter-xs">
+                    <h1 className="font-headline text-headline-lg text-light-on-surface">4. Default API keys</h1>
+                    <p className="font-body text-body-md text-light-on-surface-variant">
+                      Saved per user in this browser so you don&apos;t have to re-enter them for future runs, and applied to{" "}
+                      <span className="font-mono text-mono-sm text-light-primary">results/{runName}/config.json</span>.
+                    </p>
+                  </div>
+                  {(apiKeys.VT_API_KEY || apiKeys.GITHUB_TOKEN) && (
+                    <button
+                      type="button"
+                      onClick={clearSavedApiKeys}
+                      className="px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container text-light-on-surface-variant hover:text-light-error hover:border-light-error font-label text-label-md transition-colors cursor-pointer"
+                    >
+                      Clear saved keys
+                    </button>
+                  )}
                 </header>
 
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
@@ -811,11 +857,6 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
                           key: "VT_API_KEY",
                           label: "VirusTotal API Key",
                           placeholder: "Enter VT_API_KEY (optional)",
-                        },
-                        {
-                          key: "CERTSPOTTER_API_KEY",
-                          label: "CertSpotter API Key",
-                          placeholder: "Enter CERTSPOTTER_API_KEY (optional)",
                         },
                         {
                           key: "GITHUB_TOKEN",
@@ -852,9 +893,7 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
                             autoComplete="off"
                             spellCheck={false}
                             placeholder={field.placeholder}
-                            onChange={(e) =>
-                              setApiKeys((prev) => ({ ...prev, [field.key]: e.target.value }))
-                            }
+                            onChange={(e) => updateApiKey(field.key, e.target.value)}
                             className="w-full px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-light-primary"
                           />
                         </div>
@@ -874,7 +913,6 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
                         {
                           api_keys: {
                             VT_API_KEY: apiKeys.VT_API_KEY ? "••••••••" : "",
-                            CERTSPOTTER_API_KEY: apiKeys.CERTSPOTTER_API_KEY ? "••••••••" : "",
                             GITHUB_TOKEN: apiKeys.GITHUB_TOKEN ? "••••••••" : "",
                           },
                         },
@@ -946,7 +984,7 @@ export function SetupWizard({ availableTargets }: { availableTargets: string[] }
                       <div className="flex flex-col gap-gutter-xs">
                         <dt className="font-label text-label-md text-light-on-surface-variant">API keys</dt>
                         <dd className="font-mono text-mono-sm text-light-on-surface">
-                          {(["VT_API_KEY", "CERTSPOTTER_API_KEY", "GITHUB_TOKEN"] as const)
+                          {(["VT_API_KEY", "GITHUB_TOKEN"] as const)
                             .filter((k) => apiKeys[k].trim().length > 0)
                             .join(", ") || "None configured"}
                         </dd>
